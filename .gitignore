@@ -3,7 +3,7 @@
 .vscode/
 .开发记录文档/*
 __pycache__/
-./openarm_description/
-./openarm_can/
-./log/
-./install
+.openarm_description/*
+.openarm_can/*
+.log/*
+.install/*
