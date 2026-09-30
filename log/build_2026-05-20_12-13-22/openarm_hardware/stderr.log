@@ -1,0 +1,6 @@
+[33mCMake Warning:
+  Manually-specified variables were not used by the project:
+
+    OPENARM_CAN_BUILD_CLI
+
+[0m

@@ -1,0 +1,416 @@
+[0.000000] (-) TimerEvent: {}
+[0.000223] (-) JobUnselected: {'identifier': 'openarm'}
+[0.000255] (-) JobUnselected: {'identifier': 'openarm_bimanual_moveit_config'}
+[0.000274] (-) JobUnselected: {'identifier': 'openarm_bringup'}
+[0.000298] (-) JobUnselected: {'identifier': 'openarm_can'}
+[0.000322] (-) JobUnselected: {'identifier': 'openarm_description'}
+[0.000352] (openarm_hardware) JobQueued: {'identifier': 'openarm_hardware', 'dependencies': OrderedDict([('openarm_can', '/home/hexmovr02/openarm_ros2/install/openarm_can')])}
+[0.000476] (openarm_hardware) JobStarted: {'identifier': 'openarm_hardware'}
+[0.099499] (-) TimerEvent: {}
+[0.199884] (-) TimerEvent: {}
+[0.300345] (-) TimerEvent: {}
+[0.400798] (-) TimerEvent: {}
+[0.501304] (-) TimerEvent: {}
+[0.601735] (-) TimerEvent: {}
+[0.702133] (-) TimerEvent: {}
+[0.802431] (-) TimerEvent: {}
+[0.902817] (-) TimerEvent: {}
+[1.003222] (-) TimerEvent: {}
+[1.103677] (-) TimerEvent: {}
+[1.204056] (-) TimerEvent: {}
+[1.304466] (-) TimerEvent: {}
+[1.405029] (-) TimerEvent: {}
+[1.505453] (-) TimerEvent: {}
+[1.605855] (-) TimerEvent: {}
+[1.706347] (-) TimerEvent: {}
+[1.806761] (-) TimerEvent: {}
+[1.907170] (-) TimerEvent: {}
+[2.007579] (-) TimerEvent: {}
+[2.107898] (-) TimerEvent: {}
+[2.208203] (-) TimerEvent: {}
+[2.308616] (-) TimerEvent: {}
+[2.409016] (-) TimerEvent: {}
+[2.509478] (-) TimerEvent: {}
+[2.609903] (-) TimerEvent: {}
+[2.710327] (-) TimerEvent: {}
+[2.810630] (-) TimerEvent: {}
+[2.911039] (-) TimerEvent: {}
+[3.011517] (-) TimerEvent: {}
+[3.111976] (-) TimerEvent: {}
+[3.212327] (-) TimerEvent: {}
+[3.312723] (-) TimerEvent: {}
+[3.413233] (-) TimerEvent: {}
+[3.513532] (-) TimerEvent: {}
+[3.613982] (-) TimerEvent: {}
+[3.714486] (-) TimerEvent: {}
+[3.814936] (-) TimerEvent: {}
+[3.915311] (-) TimerEvent: {}
+[4.015729] (-) TimerEvent: {}
+[4.116225] (-) TimerEvent: {}
+[4.216741] (-) TimerEvent: {}
+[4.317177] (-) TimerEvent: {}
+[4.417571] (-) TimerEvent: {}
+[4.518076] (-) TimerEvent: {}
+[4.618511] (-) TimerEvent: {}
+[4.719024] (-) TimerEvent: {}
+[4.819403] (-) TimerEvent: {}
+[4.919862] (-) TimerEvent: {}
+[5.020283] (-) TimerEvent: {}
+[5.120699] (-) TimerEvent: {}
+[5.221181] (-) TimerEvent: {}
+[5.321517] (-) TimerEvent: {}
+[5.421890] (-) TimerEvent: {}
+[5.522300] (-) TimerEvent: {}
+[5.622646] (-) TimerEvent: {}
+[5.723135] (-) TimerEvent: {}
+[5.823541] (-) TimerEvent: {}
+[5.924022] (-) TimerEvent: {}
+[6.024361] (-) TimerEvent: {}
+[6.124617] (-) TimerEvent: {}
+[6.224943] (-) TimerEvent: {}
+[6.325332] (-) TimerEvent: {}
+[6.425717] (-) TimerEvent: {}
+[6.526228] (-) TimerEvent: {}
+[6.626472] (-) TimerEvent: {}
+[6.726757] (-) TimerEvent: {}
+[6.827115] (-) TimerEvent: {}
+[6.927420] (-) TimerEvent: {}
+[7.027705] (-) TimerEvent: {}
+[7.127957] (-) TimerEvent: {}
+[7.228268] (-) TimerEvent: {}
+[7.328550] (-) TimerEvent: {}
+[7.428795] (-) TimerEvent: {}
+[7.529146] (-) TimerEvent: {}
+[7.629684] (-) TimerEvent: {}
+[7.730064] (-) TimerEvent: {}
+[7.830362] (-) TimerEvent: {}
+[7.930649] (-) TimerEvent: {}
+[8.030918] (-) TimerEvent: {}
+[8.131294] (-) TimerEvent: {}
+[8.231728] (-) TimerEvent: {}
+[8.332034] (-) TimerEvent: {}
+[8.432449] (-) TimerEvent: {}
+[8.532803] (-) TimerEvent: {}
+[8.633018] (-) TimerEvent: {}
+[8.733325] (-) TimerEvent: {}
+[8.833631] (-) TimerEvent: {}
+[8.933984] (-) TimerEvent: {}
+[9.034357] (-) TimerEvent: {}
+[9.134650] (-) TimerEvent: {}
+[9.234915] (-) TimerEvent: {}
+[9.335272] (-) TimerEvent: {}
+[9.435633] (-) TimerEvent: {}
+[9.536046] (-) TimerEvent: {}
+[9.636367] (-) TimerEvent: {}
+[9.736520] (-) TimerEvent: {}
+[9.836711] (-) TimerEvent: {}
+[9.936993] (-) TimerEvent: {}
+[10.037290] (-) TimerEvent: {}
+[10.137547] (-) TimerEvent: {}
+[10.237893] (-) TimerEvent: {}
+[10.338253] (-) TimerEvent: {}
+[10.438418] (-) TimerEvent: {}
+[10.538643] (-) TimerEvent: {}
+[10.638955] (-) TimerEvent: {}
+[10.739304] (-) TimerEvent: {}
+[10.839621] (-) TimerEvent: {}
+[10.939977] (-) TimerEvent: {}
+[11.040383] (-) TimerEvent: {}
+[11.140729] (-) TimerEvent: {}
+[11.241087] (-) TimerEvent: {}
+[11.341411] (-) TimerEvent: {}
+[11.441734] (-) TimerEvent: {}
+[11.542274] (-) TimerEvent: {}
+[11.642659] (-) TimerEvent: {}
+[11.743165] (-) TimerEvent: {}
+[11.843480] (-) TimerEvent: {}
+[11.943747] (-) TimerEvent: {}
+[12.044088] (-) TimerEvent: {}
+[12.144557] (-) TimerEvent: {}
+[12.244914] (-) TimerEvent: {}
+[12.345288] (-) TimerEvent: {}
+[12.445640] (-) TimerEvent: {}
+[12.545947] (-) TimerEvent: {}
+[12.646343] (-) TimerEvent: {}
+[12.746622] (-) TimerEvent: {}
+[12.846907] (-) TimerEvent: {}
+[12.947364] (-) TimerEvent: {}
+[13.047744] (-) TimerEvent: {}
+[13.148251] (-) TimerEvent: {}
+[13.248556] (-) TimerEvent: {}
+[13.348961] (-) TimerEvent: {}
+[13.449329] (-) TimerEvent: {}
+[13.549734] (-) TimerEvent: {}
+[13.650075] (-) TimerEvent: {}
+[13.750403] (-) TimerEvent: {}
+[13.850781] (-) TimerEvent: {}
+[13.951149] (-) TimerEvent: {}
+[14.051512] (-) TimerEvent: {}
+[14.151777] (-) TimerEvent: {}
+[14.252144] (-) TimerEvent: {}
+[14.352503] (-) TimerEvent: {}
+[14.452904] (-) TimerEvent: {}
+[14.553316] (-) TimerEvent: {}
+[14.653684] (-) TimerEvent: {}
+[14.754173] (-) TimerEvent: {}
+[14.854669] (-) TimerEvent: {}
+[14.955062] (-) TimerEvent: {}
+[15.055613] (-) TimerEvent: {}
+[15.156031] (-) TimerEvent: {}
+[15.256329] (-) TimerEvent: {}
+[15.356523] (-) TimerEvent: {}
+[15.456796] (-) TimerEvent: {}
+[15.557148] (-) TimerEvent: {}
+[15.657393] (-) TimerEvent: {}
+[15.757786] (-) TimerEvent: {}
+[15.858320] (-) TimerEvent: {}
+[15.958639] (-) TimerEvent: {}
+[16.058942] (-) TimerEvent: {}
+[16.159374] (-) TimerEvent: {}
+[16.259803] (-) TimerEvent: {}
+[16.360475] (-) TimerEvent: {}
+[16.460953] (-) TimerEvent: {}
+[16.561439] (-) TimerEvent: {}
+[16.661884] (-) TimerEvent: {}
+[16.762263] (-) TimerEvent: {}
+[16.862494] (-) TimerEvent: {}
+[16.962739] (-) TimerEvent: {}
+[17.063061] (-) TimerEvent: {}
+[17.163407] (-) TimerEvent: {}
+[17.263740] (-) TimerEvent: {}
+[17.364319] (-) TimerEvent: {}
+[17.464823] (-) TimerEvent: {}
+[17.565178] (-) TimerEvent: {}
+[17.665548] (-) TimerEvent: {}
+[17.766000] (-) TimerEvent: {}
+[17.866433] (-) TimerEvent: {}
+[17.966824] (-) TimerEvent: {}
+[18.067310] (-) TimerEvent: {}
+[18.167521] (-) TimerEvent: {}
+[18.267754] (-) TimerEvent: {}
+[18.368095] (-) TimerEvent: {}
+[18.468391] (-) TimerEvent: {}
+[18.568685] (-) TimerEvent: {}
+[18.669084] (-) TimerEvent: {}
+[18.769467] (-) TimerEvent: {}
+[18.869830] (-) TimerEvent: {}
+[18.970175] (-) TimerEvent: {}
+[19.070464] (-) TimerEvent: {}
+[19.170691] (-) TimerEvent: {}
+[19.271007] (-) TimerEvent: {}
+[19.371412] (-) TimerEvent: {}
+[19.471784] (-) TimerEvent: {}
+[19.572212] (-) TimerEvent: {}
+[19.672554] (-) TimerEvent: {}
+[19.772945] (-) TimerEvent: {}
+[19.873368] (-) TimerEvent: {}
+[19.973690] (-) TimerEvent: {}
+[20.074009] (-) TimerEvent: {}
+[20.174471] (-) TimerEvent: {}
+[20.274745] (-) TimerEvent: {}
+[20.375142] (-) TimerEvent: {}
+[20.475451] (-) TimerEvent: {}
+[20.575710] (-) TimerEvent: {}
+[20.676094] (-) TimerEvent: {}
+[20.776337] (-) TimerEvent: {}
+[20.876589] (-) TimerEvent: {}
+[20.976893] (-) TimerEvent: {}
+[21.077317] (-) TimerEvent: {}
+[21.177655] (-) TimerEvent: {}
+[21.278256] (-) TimerEvent: {}
+[21.378570] (-) TimerEvent: {}
+[21.478910] (-) TimerEvent: {}
+[21.579377] (-) TimerEvent: {}
+[21.679658] (-) TimerEvent: {}
+[21.780072] (-) TimerEvent: {}
+[21.880456] (-) TimerEvent: {}
+[21.980812] (-) TimerEvent: {}
+[22.081219] (-) TimerEvent: {}
+[22.181446] (-) TimerEvent: {}
+[22.281657] (-) TimerEvent: {}
+[22.382155] (-) TimerEvent: {}
+[22.482445] (-) TimerEvent: {}
+[22.582856] (-) TimerEvent: {}
+[22.683328] (-) TimerEvent: {}
+[22.783627] (-) TimerEvent: {}
+[22.884026] (-) TimerEvent: {}
+[22.984346] (-) TimerEvent: {}
+[23.084603] (-) TimerEvent: {}
+[23.184888] (-) TimerEvent: {}
+[23.285349] (-) TimerEvent: {}
+[23.385741] (-) TimerEvent: {}
+[23.486207] (-) TimerEvent: {}
+[23.586502] (-) TimerEvent: {}
+[23.686972] (-) TimerEvent: {}
+[23.787437] (-) TimerEvent: {}
+[23.887762] (-) TimerEvent: {}
+[23.988195] (-) TimerEvent: {}
+[24.088673] (-) TimerEvent: {}
+[24.189063] (-) TimerEvent: {}
+[24.289430] (-) TimerEvent: {}
+[24.389872] (-) TimerEvent: {}
+[24.490365] (-) TimerEvent: {}
+[24.590742] (-) TimerEvent: {}
+[24.691096] (-) TimerEvent: {}
+[24.791560] (-) TimerEvent: {}
+[24.891978] (-) TimerEvent: {}
+[24.992383] (-) TimerEvent: {}
+[25.092715] (-) TimerEvent: {}
+[25.192954] (-) TimerEvent: {}
+[25.293237] (-) TimerEvent: {}
+[25.393534] (-) TimerEvent: {}
+[25.493840] (-) TimerEvent: {}
+[25.594153] (-) TimerEvent: {}
+[25.694384] (-) TimerEvent: {}
+[25.794705] (-) TimerEvent: {}
+[25.895018] (-) TimerEvent: {}
+[25.995339] (-) TimerEvent: {}
+[26.095620] (-) TimerEvent: {}
+[26.196179] (-) TimerEvent: {}
+[26.296674] (-) TimerEvent: {}
+[26.397107] (-) TimerEvent: {}
+[26.497417] (-) TimerEvent: {}
+[26.597823] (-) TimerEvent: {}
+[26.698176] (-) TimerEvent: {}
+[26.798485] (-) TimerEvent: {}
+[26.898818] (-) TimerEvent: {}
+[26.999220] (-) TimerEvent: {}
+[27.099456] (-) TimerEvent: {}
+[27.199669] (-) TimerEvent: {}
+[27.299976] (-) TimerEvent: {}
+[27.400421] (-) TimerEvent: {}
+[27.500792] (-) TimerEvent: {}
+[27.601301] (-) TimerEvent: {}
+[27.701672] (-) TimerEvent: {}
+[27.802126] (-) TimerEvent: {}
+[27.902462] (-) TimerEvent: {}
+[28.002699] (-) TimerEvent: {}
+[28.102950] (-) TimerEvent: {}
+[28.203215] (-) TimerEvent: {}
+[28.303523] (-) TimerEvent: {}
+[28.403816] (-) TimerEvent: {}
+[28.504356] (-) TimerEvent: {}
+[28.604708] (-) TimerEvent: {}
+[28.705070] (-) TimerEvent: {}
+[28.805554] (-) TimerEvent: {}
+[28.905898] (-) TimerEvent: {}
+[29.006240] (-) TimerEvent: {}
+[29.106507] (-) TimerEvent: {}
+[29.206879] (-) TimerEvent: {}
+[29.307332] (-) TimerEvent: {}
+[29.407728] (-) TimerEvent: {}
+[29.508200] (-) TimerEvent: {}
+[29.608488] (-) TimerEvent: {}
+[29.708990] (-) TimerEvent: {}
+[29.809375] (-) TimerEvent: {}
+[29.909753] (-) TimerEvent: {}
+[30.007373] (openarm_hardware) JobProgress: {'identifier': 'openarm_hardware', 'progress': 'cmake'}
+[30.010451] (openarm_hardware) Command: {'cmd': ['/usr/bin/cmake', '/home/hexmovr02/openarm_ros2/openarm_hardware', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_hardware'], 'cwd': '/home/hexmovr02/openarm_ros2/build/openarm_hardware', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/hexmovr02'), ('ANTHROPIC_MODEL', 'deepseek-chat'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'hexmovr02'), ('SNAP_COMMON', '/var/snap/code/common'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/snap/code/264/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","messagesFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/7debcd0e2acdea1c52de81bf9ee1620444407dda/nls.messages.json","corruptMarkerFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"75539731208fa508a5b042c8fe051beb.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","_cacheRoot":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn","_resolvedLanguagePackCoreLocation":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/7debcd0e2acdea1c52de81bf9ee1620444407dda","_corruptedFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"}'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hexmovr02/snap/code/common/.cache/gio-modules'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('DEBUG', 'release'), ('SNAP_UID', '1000'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs/lib:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hexmovr02'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('SNAP_LIBRARY_PATH', '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('SNAP_USER_DATA', '/home/hexmovr02/snap/code/264'), ('GTK_PATH', '/snap/code/264/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-84c7d16a-1.13-main.sock'), ('GTK_IM_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '2702'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '3061'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('SNAP_REVISION', '264'), ('COLORTERM', ''), ('_CONDA_ROOT', '/home/hexmovr02/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11591'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('COLCON_PREFIX_PATH', '/home/hexmovr02/hexmovr_manager/install:/home/hexmovr02/rebotarm_ros2/install:/home/hexmovr02/seeed/rebotarm_ros2/install:/home/hexmovr02/test/install'), ('CODEX_PERMISSION_PROFILE', ':workspace'), ('API_TIMEOUT_MS', '60000'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'hexmovr02'), ('SNAP_CONTEXT', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('JOURNAL_STREAM', '8:6716'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('SNAP_VERSION', '7debcd0e'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('RUST_LOG', 'warn'), ('PKG_CONFIG_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig'), ('USERNAME', 'hexmovr02'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('SNAP_INSTANCE_NAME', 'code'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can/bin:/opt/ros/humble/bin:/home/hexmovr02/.local/bin:/home/hexmovr02/.codex/tmp/arg0/codex-arg0pr8HtR:/home/hexmovr02/.cargo/bin:/home/hexmovr02/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hexmovr02/.vscode/extensions/openai.chatgpt-26.908.40401-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/hexmovr02:@/tmp/.ICE-unix/3032,unix/hexmovr02:/tmp/.ICE-unix/3032'), ('CODEX_VERSION', '0.154.0-alpha.6.2'), ('GTK_EXE_PREFIX', '/snap/code/264/usr'), ('CODEX_SESSION_ID', '01a0af39-65b6-77c3-b565-ba6e76be8112'), ('INVOCATION_ID', '13e540e8b964421b96b3dc7d9ab01f0f'), ('XDG_MENU_PREFIX', 'gnome-'), ('SNAP_DATA', '/var/snap/code/264'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/264/usr/lib/locale'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XDG_DATA_HOME', '/home/hexmovr02/snap/code/264/.local/share'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SNAP_USER_COMMON', '/home/hexmovr02/snap/code/common'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hexmovr02/snap/code/264/.local/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '1'), ('SNAP_ARCH', 'amd64'), ('AMENT_PREFIX_PATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_config:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs:/home/hexmovr02/hexmovr_manager/install/hexmovr_ros2_control:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge:/opt/ros/humble'), ('SNAP_COOKIE', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('CONDA_PYTHON_EXE', '/home/hexmovr02/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('GDK_PIXBUF_MODULEDIR', '/snap/code/264/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders'), ('ANTHROPIC_AUTH_TOKEN', 'sk-82088b48fad2403399800cac7138085b'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('SNAP_NAME', 'code'), ('CODEX_THREAD_ID', '01a0af39-65b6-77c3-b565-ba6e76be8112'), ('GDK_PIXBUF_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/gdk-pixbuf-loaders.cache'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/hexmovr02/miniconda3/bin/conda'), ('SNAP_LAUNCHER_ARCH_TRIPLET', 'x86_64-linux-gnu'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hexmovr02/openarm_ros2/build/openarm_hardware'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/hexmovr02/miniconda3/bin/conda'), ('SNAP_REAL_HOME', '/home/hexmovr02'), ('VSCODE_CODE_CACHE_PATH', '/home/hexmovr02/.config/Code/CachedData/7debcd0e2acdea1c52de81bf9ee1620444407dda'), ('XDG_DATA_DIRS', '/home/hexmovr02/snap/code/264/.local/share:/home/hexmovr02/snap/code/264:/snap/code/264/usr/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('SNAP_EUID', '1000'), ('PYTHONPATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/build/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/build/rebotarmcontroller:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs/local/lib/python3.10/dist-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example/lib/python3.10/site-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager/lib/python3.10/site-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_bridge:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('SNAP', '/snap/code/264'), ('COLCON', '1'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('CMAKE_PREFIX_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_config:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs:/home/hexmovr02/hexmovr_manager/install/hexmovr_ros2_control:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge:/opt/ros/humble'), ('VSCODE_PID', '6536')]), 'shell': False}
+[30.012398] (-) TimerEvent: {}
+[30.022773] (openarm_hardware) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[30.112656] (-) TimerEvent: {}
+[30.123362] (openarm_hardware) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[30.128507] (openarm_hardware) StdoutLine: {'line': b'-- Found hardware_interface: 2.54.0 (/opt/ros/humble/share/hardware_interface/cmake)\n'}
+[30.159247] (openarm_hardware) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[30.162132] (openarm_hardware) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[30.169084] (openarm_hardware) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[30.178261] (openarm_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[30.189344] (openarm_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[30.212839] (-) TimerEvent: {}
+[30.313202] (-) TimerEvent: {}
+[30.350710] (openarm_hardware) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[30.352650] (openarm_hardware) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[30.372924] (openarm_hardware) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[30.386171] (openarm_hardware) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[30.408536] (openarm_hardware) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[30.413467] (-) TimerEvent: {}
+[30.417729] (openarm_hardware) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[30.430016] (openarm_hardware) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[30.513685] (-) TimerEvent: {}
+[30.548380] (openarm_hardware) StdoutLine: {'line': b'-- Configuring done\n'}
+[30.559888] (openarm_hardware) StdoutLine: {'line': b'-- Generating done\n'}
+[30.563228] (openarm_hardware) StdoutLine: {'line': b'-- Build files have been written to: /home/hexmovr02/openarm_ros2/build/openarm_hardware\n'}
+[30.573232] (openarm_hardware) CommandEnded: {'returncode': 0}
+[30.573837] (openarm_hardware) JobProgress: {'identifier': 'openarm_hardware', 'progress': 'build'}
+[30.573859] (openarm_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hexmovr02/openarm_ros2/build/openarm_hardware', '--', '-j32', '-l32'], 'cwd': '/home/hexmovr02/openarm_ros2/build/openarm_hardware', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/hexmovr02'), ('ANTHROPIC_MODEL', 'deepseek-chat'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'hexmovr02'), ('SNAP_COMMON', '/var/snap/code/common'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/snap/code/264/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","messagesFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/7debcd0e2acdea1c52de81bf9ee1620444407dda/nls.messages.json","corruptMarkerFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"75539731208fa508a5b042c8fe051beb.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","_cacheRoot":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn","_resolvedLanguagePackCoreLocation":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/7debcd0e2acdea1c52de81bf9ee1620444407dda","_corruptedFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"}'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hexmovr02/snap/code/common/.cache/gio-modules'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('DEBUG', 'release'), ('SNAP_UID', '1000'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs/lib:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hexmovr02'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('SNAP_LIBRARY_PATH', '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('SNAP_USER_DATA', '/home/hexmovr02/snap/code/264'), ('GTK_PATH', '/snap/code/264/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-84c7d16a-1.13-main.sock'), ('GTK_IM_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '2702'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '3061'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('SNAP_REVISION', '264'), ('COLORTERM', ''), ('_CONDA_ROOT', '/home/hexmovr02/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11591'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('COLCON_PREFIX_PATH', '/home/hexmovr02/hexmovr_manager/install:/home/hexmovr02/rebotarm_ros2/install:/home/hexmovr02/seeed/rebotarm_ros2/install:/home/hexmovr02/test/install'), ('CODEX_PERMISSION_PROFILE', ':workspace'), ('API_TIMEOUT_MS', '60000'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'hexmovr02'), ('SNAP_CONTEXT', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('JOURNAL_STREAM', '8:6716'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('SNAP_VERSION', '7debcd0e'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('RUST_LOG', 'warn'), ('PKG_CONFIG_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig'), ('USERNAME', 'hexmovr02'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('SNAP_INSTANCE_NAME', 'code'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can/bin:/opt/ros/humble/bin:/home/hexmovr02/.local/bin:/home/hexmovr02/.codex/tmp/arg0/codex-arg0pr8HtR:/home/hexmovr02/.cargo/bin:/home/hexmovr02/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hexmovr02/.vscode/extensions/openai.chatgpt-26.908.40401-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/hexmovr02:@/tmp/.ICE-unix/3032,unix/hexmovr02:/tmp/.ICE-unix/3032'), ('CODEX_VERSION', '0.154.0-alpha.6.2'), ('GTK_EXE_PREFIX', '/snap/code/264/usr'), ('CODEX_SESSION_ID', '01a0af39-65b6-77c3-b565-ba6e76be8112'), ('INVOCATION_ID', '13e540e8b964421b96b3dc7d9ab01f0f'), ('XDG_MENU_PREFIX', 'gnome-'), ('SNAP_DATA', '/var/snap/code/264'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/264/usr/lib/locale'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XDG_DATA_HOME', '/home/hexmovr02/snap/code/264/.local/share'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SNAP_USER_COMMON', '/home/hexmovr02/snap/code/common'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hexmovr02/snap/code/264/.local/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '1'), ('SNAP_ARCH', 'amd64'), ('AMENT_PREFIX_PATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_config:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs:/home/hexmovr02/hexmovr_manager/install/hexmovr_ros2_control:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge:/opt/ros/humble'), ('SNAP_COOKIE', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('CONDA_PYTHON_EXE', '/home/hexmovr02/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('GDK_PIXBUF_MODULEDIR', '/snap/code/264/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders'), ('ANTHROPIC_AUTH_TOKEN', 'sk-82088b48fad2403399800cac7138085b'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('SNAP_NAME', 'code'), ('CODEX_THREAD_ID', '01a0af39-65b6-77c3-b565-ba6e76be8112'), ('GDK_PIXBUF_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/gdk-pixbuf-loaders.cache'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/hexmovr02/miniconda3/bin/conda'), ('SNAP_LAUNCHER_ARCH_TRIPLET', 'x86_64-linux-gnu'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hexmovr02/openarm_ros2/build/openarm_hardware'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/hexmovr02/miniconda3/bin/conda'), ('SNAP_REAL_HOME', '/home/hexmovr02'), ('VSCODE_CODE_CACHE_PATH', '/home/hexmovr02/.config/Code/CachedData/7debcd0e2acdea1c52de81bf9ee1620444407dda'), ('XDG_DATA_DIRS', '/home/hexmovr02/snap/code/264/.local/share:/home/hexmovr02/snap/code/264:/snap/code/264/usr/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('SNAP_EUID', '1000'), ('PYTHONPATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/build/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/build/rebotarmcontroller:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs/local/lib/python3.10/dist-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example/lib/python3.10/site-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager/lib/python3.10/site-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_bridge:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('SNAP', '/snap/code/264'), ('COLCON', '1'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('CMAKE_PREFIX_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_config:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs:/home/hexmovr02/hexmovr_manager/install/hexmovr_ros2_control:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge:/opt/ros/humble'), ('VSCODE_PID', '6536')]), 'shell': False}
+[30.613931] (-) TimerEvent: {}
+[30.621044] (openarm_hardware) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target openarm_hardware\n'}
+[30.635740] (openarm_hardware) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/openarm_hardware.dir/src/hexmovr_backend.cpp.o\n'}
+[30.635884] (openarm_hardware) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/openarm_hardware.dir/src/damiao_backend.cpp.o\n'}
+[30.653814] (openarm_hardware) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/openarm_hardware.dir/src/openarm_simple_hardware.cpp.o\n'}
+[30.714271] (-) TimerEvent: {}
+[30.814835] (-) TimerEvent: {}
+[30.915245] (-) TimerEvent: {}
+[31.015543] (-) TimerEvent: {}
+[31.115966] (-) TimerEvent: {}
+[31.216412] (-) TimerEvent: {}
+[31.316851] (-) TimerEvent: {}
+[31.417325] (-) TimerEvent: {}
+[31.517722] (-) TimerEvent: {}
+[31.618316] (-) TimerEvent: {}
+[31.718654] (-) TimerEvent: {}
+[31.818981] (-) TimerEvent: {}
+[31.919463] (-) TimerEvent: {}
+[32.019750] (-) TimerEvent: {}
+[32.120356] (-) TimerEvent: {}
+[32.220799] (-) TimerEvent: {}
+[32.321337] (-) TimerEvent: {}
+[32.421741] (-) TimerEvent: {}
+[32.522340] (-) TimerEvent: {}
+[32.622672] (-) TimerEvent: {}
+[32.722950] (-) TimerEvent: {}
+[32.823354] (-) TimerEvent: {}
+[32.923876] (-) TimerEvent: {}
+[33.024467] (-) TimerEvent: {}
+[33.124883] (-) TimerEvent: {}
+[33.225313] (-) TimerEvent: {}
+[33.325810] (-) TimerEvent: {}
+[33.426310] (-) TimerEvent: {}
+[33.526741] (-) TimerEvent: {}
+[33.627296] (-) TimerEvent: {}
+[33.727714] (-) TimerEvent: {}
+[33.828117] (-) TimerEvent: {}
+[33.928513] (-) TimerEvent: {}
+[34.028890] (-) TimerEvent: {}
+[34.129250] (-) TimerEvent: {}
+[34.229674] (-) TimerEvent: {}
+[34.329928] (-) TimerEvent: {}
+[34.398854] (openarm_hardware) StdoutLine: {'line': b'[100%] Linking CXX shared library libopenarm_hardware.so\n'}
+[34.430305] (-) TimerEvent: {}
+[34.530777] (-) TimerEvent: {}
+[34.631247] (-) TimerEvent: {}
+[34.648024] (openarm_hardware) StdoutLine: {'line': b'[100%] Built target openarm_hardware\n'}
+[34.662046] (openarm_hardware) CommandEnded: {'returncode': 0}
+[34.663972] (openarm_hardware) JobProgress: {'identifier': 'openarm_hardware', 'progress': 'install'}
+[34.672934] (openarm_hardware) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hexmovr02/openarm_ros2/build/openarm_hardware'], 'cwd': '/home/hexmovr02/openarm_ros2/build/openarm_hardware', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/hexmovr02'), ('ANTHROPIC_MODEL', 'deepseek-chat'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'hexmovr02'), ('SNAP_COMMON', '/var/snap/code/common'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/snap/code/264/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","messagesFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/7debcd0e2acdea1c52de81bf9ee1620444407dda/nls.messages.json","corruptMarkerFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"75539731208fa508a5b042c8fe051beb.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","_cacheRoot":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn","_resolvedLanguagePackCoreLocation":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/7debcd0e2acdea1c52de81bf9ee1620444407dda","_corruptedFile":"/home/hexmovr02/.config/Code/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"}'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hexmovr02/snap/code/common/.cache/gio-modules'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('DEBUG', 'release'), ('SNAP_UID', '1000'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs/lib:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hexmovr02'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('SNAP_LIBRARY_PATH', '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('SNAP_USER_DATA', '/home/hexmovr02/snap/code/264'), ('GTK_PATH', '/snap/code/264/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-84c7d16a-1.13-main.sock'), ('GTK_IM_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '2702'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '3061'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('SNAP_REVISION', '264'), ('COLORTERM', ''), ('_CONDA_ROOT', '/home/hexmovr02/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11591'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('COLCON_PREFIX_PATH', '/home/hexmovr02/hexmovr_manager/install:/home/hexmovr02/rebotarm_ros2/install:/home/hexmovr02/seeed/rebotarm_ros2/install:/home/hexmovr02/test/install'), ('CODEX_PERMISSION_PROFILE', ':workspace'), ('API_TIMEOUT_MS', '60000'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'hexmovr02'), ('SNAP_CONTEXT', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('JOURNAL_STREAM', '8:6716'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('SNAP_VERSION', '7debcd0e'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('RUST_LOG', 'warn'), ('PKG_CONFIG_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig'), ('USERNAME', 'hexmovr02'), ('ANTHROPIC_BASE_URL', 'https://api.deepseek.com/anthropic'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('SNAP_INSTANCE_NAME', 'code'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can/bin:/opt/ros/humble/bin:/home/hexmovr02/.local/bin:/home/hexmovr02/.codex/tmp/arg0/codex-arg0pr8HtR:/home/hexmovr02/.cargo/bin:/home/hexmovr02/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hexmovr02/.vscode/extensions/openai.chatgpt-26.908.40401-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/hexmovr02:@/tmp/.ICE-unix/3032,unix/hexmovr02:/tmp/.ICE-unix/3032'), ('CODEX_VERSION', '0.154.0-alpha.6.2'), ('GTK_EXE_PREFIX', '/snap/code/264/usr'), ('CODEX_SESSION_ID', '01a0af39-65b6-77c3-b565-ba6e76be8112'), ('INVOCATION_ID', '13e540e8b964421b96b3dc7d9ab01f0f'), ('XDG_MENU_PREFIX', 'gnome-'), ('SNAP_DATA', '/var/snap/code/264'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/264/usr/lib/locale'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XDG_DATA_HOME', '/home/hexmovr02/snap/code/264/.local/share'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SNAP_USER_COMMON', '/home/hexmovr02/snap/code/common'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hexmovr02/snap/code/264/.local/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '1'), ('SNAP_ARCH', 'amd64'), ('AMENT_PREFIX_PATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_config:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs:/home/hexmovr02/hexmovr_manager/install/hexmovr_ros2_control:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge:/opt/ros/humble'), ('SNAP_COOKIE', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('CONDA_PYTHON_EXE', '/home/hexmovr02/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('GDK_PIXBUF_MODULEDIR', '/snap/code/264/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders'), ('ANTHROPIC_AUTH_TOKEN', 'sk-82088b48fad2403399800cac7138085b'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('SNAP_NAME', 'code'), ('CODEX_THREAD_ID', '01a0af39-65b6-77c3-b565-ba6e76be8112'), ('GDK_PIXBUF_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/gdk-pixbuf-loaders.cache'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/hexmovr02/miniconda3/bin/conda'), ('SNAP_LAUNCHER_ARCH_TRIPLET', 'x86_64-linux-gnu'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hexmovr02/openarm_ros2/build/openarm_hardware'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/hexmovr02/miniconda3/bin/conda'), ('SNAP_REAL_HOME', '/home/hexmovr02'), ('VSCODE_CODE_CACHE_PATH', '/home/hexmovr02/.config/Code/CachedData/7debcd0e2acdea1c52de81bf9ee1620444407dda'), ('XDG_DATA_DIRS', '/home/hexmovr02/snap/code/264/.local/share:/home/hexmovr02/snap/code/264:/snap/code/264/usr/share:/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('SNAP_EUID', '1000'), ('PYTHONPATH', '/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/build/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/build/rebotarmcontroller:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller/lib/python3.10/site-packages:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs/local/lib/python3.10/dist-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example/lib/python3.10/site-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager/lib/python3.10/site-packages:/home/hexmovr02/hexmovr_manager/build/hexmovr_bridge:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('SNAP', '/snap/code/264'), ('COLCON', '1'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('CMAKE_PREFIX_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_can:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_config:/home/hexmovr02/rebotarm_ros2/install/rebotarm_msgs:/home/hexmovr02/hexmovr_manager/install/hexmovr_ros2_control:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_panel:/home/hexmovr02/rebotarm_ros2/install/rebotarm_moveit_demos:/home/hexmovr02/rebotarm_ros2/install/rebotarm_bringup:/home/hexmovr02/rebotarm_ros2/install/rebotarmcontroller:/home/hexmovr02/hexmovr_manager/install/hexmovr_motor_example:/home/hexmovr02/hexmovr_manager/install/hexmovr_moto_manager:/home/hexmovr02/hexmovr_manager/install/hexmovr_bridge:/opt/ros/humble'), ('VSCODE_PID', '6536')]), 'shell': False}
+[34.681670] (openarm_hardware) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[34.682113] (openarm_hardware) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[34.682190] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware//openarm_hardware.xml\n'}
+[34.682289] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/lib/libopenarm_hardware.so\n'}
+[34.682739] (openarm_hardware) StdoutLine: {'line': b'-- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_hardware/include/openarm_hardware/motor_backend.hpp\n'}
+[34.694088] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp\n'}
+[34.694388] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/include/openarm_hardware/visibility_control.h\n'}
+[34.694494] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/library_path.sh\n'}
+[34.694563] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/library_path.dsv\n'}
+[34.694625] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/ament_index/resource_index/package_run_dependencies/openarm_hardware\n'}
+[34.695008] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/ament_index/resource_index/parent_prefix_path/openarm_hardware\n'}
+[34.695118] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.sh\n'}
+[34.695209] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.dsv\n'}
+[34.695567] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/path.sh\n'}
+[34.695624] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/path.dsv\n'}
+[34.695657] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/local_setup.bash\n'}
+[34.695687] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/local_setup.sh\n'}
+[34.695717] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/local_setup.zsh\n'}
+[34.695744] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/local_setup.dsv\n'}
+[34.695770] (openarm_hardware) StdoutLine: {'line': b'-- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.dsv\n'}
+[34.707774] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/ament_index/resource_index/packages/openarm_hardware\n'}
+[34.708040] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/openarm_hardware\n'}
+[34.708079] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[34.708119] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[34.708151] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[34.708183] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig.cmake\n'}
+[34.708212] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig-version.cmake\n'}
+[34.708243] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.xml\n'}
+[34.709957] (openarm_hardware) CommandEnded: {'returncode': 0}
+[34.724854] (openarm_hardware) JobEnded: {'identifier': 'openarm_hardware', 'rc': 0}
+[34.725686] (-) EventReactorShutdown: {}

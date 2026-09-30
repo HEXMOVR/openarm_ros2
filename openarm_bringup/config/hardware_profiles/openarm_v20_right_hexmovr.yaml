@@ -1,0 +1,58 @@
+# Right-arm HexMovr profile for OpenArm v2.0.
+#
+# This profile keeps the v2.0 right-arm HexMovr configuration isolated while
+# following the standard profile entrypoints.
+launch_arguments:
+  use_fake_hardware: false
+  arm_type: openarm_v2.0
+  robot_preset: right_arm_with_pinch_gripper
+  controllers_file: openarm_right_arm_hexmovr_controllers.yaml
+  can_interface: can0
+  motor_protocol: hexmovr
+  hand: true
+  can_fd: false
+  arm_prefix: right_
+  return_to_zero_on_activate: false
+  enable_motor_output: false
+  launch_rviz: false
+
+  moveit_srdf: config/moveit/openarm_v20_right_single.srdf
+  moveit_joint_limits: config/moveit/openarm_v20_right_single_joint_limits.yaml
+  moveit_kinematics: config/moveit/openarm_v20_right_single_kinematics.yaml
+  moveit_ompl_planning: config/moveit/openarm_v20_right_single_ompl_planning.yaml
+  moveit_controllers: config/moveit/openarm_v20_right_single_moveit_controllers.yaml
+  rviz_config_package: openarm_bimanual_moveit_config
+  rviz_config: config/openarm_v2.0/moveit.rviz
+
+  joint1_send_can_id: 0x01
+  joint1_recv_can_id: 0x01
+  joint2_send_can_id: 0x02
+  joint2_recv_can_id: 0x02
+  joint3_send_can_id: 0x03
+  joint3_recv_can_id: 0x03
+  joint4_send_can_id: 0x04
+  joint4_recv_can_id: 0x04
+  joint5_send_can_id: 0x05
+  joint5_recv_can_id: 0x05
+  joint6_send_can_id: 0x06
+  joint6_recv_can_id: 0x06
+  joint7_send_can_id: 0x07
+  joint7_recv_can_id: 0x07
+
+  gripper_send_can_id: 0x08
+  gripper_recv_can_id: 0x08
+
+  kp1: 12
+  kd1: 0.5
+  kp2: 10
+  kd2: 0.4
+  kp3: 8
+  kd3: 0.3
+  kp4: 5
+  kd4: 0.2
+  kp5: 5
+  kd5: 0.2
+  kp6: 5
+  kd6: 0.2
+  kp7: 5
+  kd7: 0.2

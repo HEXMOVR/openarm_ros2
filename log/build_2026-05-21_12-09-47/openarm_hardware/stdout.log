@@ -1,0 +1,2 @@
+Consolidate compiler generated dependencies of target openarm_hardware
+[ 50%] Building CXX object CMakeFiles/openarm_hardware.dir/src/openarm_simple_hardware.cpp.o

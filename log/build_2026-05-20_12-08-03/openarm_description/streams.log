@@ -1,0 +1,192 @@
+[0.007s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_description
+[0.070s] -- The C compiler identification is GNU 11.4.0
+[0.125s] -- The CXX compiler identification is GNU 11.4.0
+[0.139s] -- Detecting C compiler ABI info
+[0.228s] -- Detecting C compiler ABI info - done
+[0.236s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.237s] -- Detecting C compile features
+[0.237s] -- Detecting C compile features - done
+[0.241s] -- Detecting CXX compiler ABI info
+[0.328s] -- Detecting CXX compiler ABI info - done
+[0.337s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.337s] -- Detecting CXX compile features
+[0.338s] -- Detecting CXX compile features - done
+[0.340s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.477s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.521s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.551s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.622s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.626s] -- Added test 'lint_cmake' to check CMake code style
+[0.629s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.644s] -- Added test 'xmllint' to check XML markup files
+[0.645s] -- Configuring done
+[0.647s] -- Generating done
+[0.648s] -- Build files have been written to: /home/hexmovr02/openarm_ros2/build/openarm_description
+[0.652s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_description
+[0.653s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_description -- -j32 -l32
+[0.690s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_description -- -j32 -l32
+[0.702s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_description
+[0.715s] -- Install configuration: ""
+[0.716s] -- Execute custom install script
+[0.720s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/__init__.py
+[0.735s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/config/inertials.yaml
+[0.751s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/config/joint_limits.yaml
+[0.761s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/config/kinematics.yaml
+[0.770s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/config/kinematics_link.yaml
+[0.778s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/meshes/collision/finger.stl
+[0.784s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/meshes/collision/hand.stl
+[0.790s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/meshes/visual/finger.dae
+[0.796s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/meshes/visual/finger.stl
+[0.803s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/meshes/visual/hand.dae
+[0.818s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/parallel_link/urdf/parallel_link_standalone.urdf.xacro
+[0.832s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/inertials/nominal.yaml
+[0.843s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/joint/joint_axes.yaml
+[0.850s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/joint/joint_limits.yaml
+[0.856s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/joint/joint_mimics.yaml
+[0.864s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/joint/joint_origins.yaml
+[0.869s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/link/collisions.yaml
+[0.880s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/link/visuals.yaml
+[0.885s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/old/inertials.yaml
+[0.892s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/old/joint_limits.yaml
+[0.898s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/old/kinematics.yaml
+[0.908s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/old/kinematics_link.yaml
+[0.915s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/struct/name_mapping.yaml
+[0.920s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/struct/reference_points.yaml
+[0.929s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/config/struct/topology.yaml
+[0.934s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/ee_base_link.stl
+[0.941s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/finger_inner.stl
+[0.949s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/finger_outter.stl
+[0.959s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/splited/finger_inner/finger_inner_00.stl
+[0.967s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/splited/finger_inner/finger_inner_01.stl
+[0.979s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/splited/finger_inner/finger_inner_02.stl
+[0.987s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/splited/finger_outter/finger_outter_00.stl
+[0.996s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/splited/finger_outter/finger_outter_01.stl
+[1.004s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/collision/splited/finger_outter/finger_outter_02.stl
+[1.017s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae
+[1.032s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae
+[1.047s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_outter.dae
+[1.058s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/end_effector/pinch_gripper/urdf/pinch_gripper_standalone.urdf.xacro
+[1.065s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/arm/control_gains.yaml
+[1.072s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/arm/inertials.yaml
+[1.080s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/arm/joint_limits.yaml
+[1.088s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/arm/kinematics.yaml
+[1.095s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/arm/kinematics_link.yaml
+[1.108s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/arm/kinematics_offset.yaml
+[1.121s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/body/inertials.yaml
+[1.126s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/body/kinematics.yaml
+[1.134s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/config/body/kinematics_link.yaml
+[1.141s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision/link0_symp.stl
+[1.148s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision/link1_symp.stl
+[1.155s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision/link2_symp.stl
+[1.163s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision/link3_symp.stl
+[1.174s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision/link4_symp.stl
+[1.185s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision/link5_symp.stl
+[1.197s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision/link6_symp.stl
+[1.208s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision/link7_symp.stl
+[1.221s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link0.dae
+[1.228s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link0.stl
+[1.236s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link1.dae
+[1.242s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link1.stl
+[1.251s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link2.dae
+[1.257s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link2.stl
+[1.265s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link3.dae
+[1.273s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link3.stl
+[1.286s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link4.dae
+[1.298s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link4.stl
+[1.306s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link5.dae
+[1.315s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link5.stl
+[1.325s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link6.dae
+[1.333s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link6.stl
+[1.341s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link7.dae
+[1.348s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual/link7.stl
+[1.354s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision/body_link0_symp.stl
+[1.362s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual/body_link0.dae
+[1.371s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual/body_link0.stl
+[1.381s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/arm/openarm_arm.xacro
+[1.393s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/arm/openarm_macro.xacro
+[1.404s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/body/openarm_body.xacro
+[1.415s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/body/openarm_body_macro.xacro
+[1.424s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/ee/ee_dispatcher.xacro
+[1.432s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/ee/openarm_ee_macro.xacro
+[1.440s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link/openarm_parallel_gripper.xacro
+[1.446s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper/openarm_v20_pinch_gripper.xacro
+[1.454s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/example/v1.urdf
+[1.462s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/openarm_v10.urdf.xacro
+[1.468s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/robot/openarm_robot.xacro
+[1.477s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control/openarm.bimanual.ros2_control.xacro
+[1.488s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control/openarm.ros2_control.xacro
+[1.496s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/control/control_gains.yaml
+[1.503s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/control/friction.yaml
+[1.509s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/inertials/nominal.yaml
+[1.519s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/joint/joint_axes.yaml
+[1.526s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/joint/joint_limits.yaml
+[1.533s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/joint/joint_origins.yaml
+[1.541s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/link/collisions.yaml
+[1.549s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/link/visuals.yaml
+[1.557s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/meta.md
+[1.566s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/struct/name_mapping.yaml
+[1.574s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/struct/reference_points.yaml
+[1.583s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/arm/struct/topology.yaml
+[1.591s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/body/inertials/nominal.yaml
+[1.598s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/body/link/collisions.yaml
+[1.608s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/body/link/visuals.yaml
+[1.620s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/body/meta.md
+[1.628s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/body/struct/reference_points.yaml
+[1.635s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/body/struct/topology.yaml
+[1.643s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/meta.md
+[1.651s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/robot_presets/default_bimanual.yaml
+[1.659s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/robot_presets/left_arm.yaml
+[1.665s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/robot_presets/left_arm_with_pinch_gripper.yaml
+[1.671s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/robot_presets/right_arm.yaml
+[1.678s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/config/robot_presets/right_arm_with_pinch_gripper.yaml
+[1.685s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/base_link.stl
+[1.692s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/link1.stl
+[1.698s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/link2.stl
+[1.705s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/link3.stl
+[1.718s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/link4.stl
+[1.726s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/link5.stl
+[1.732s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/link6.stl
+[1.740s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/splited/link5/link5_00.stl
+[1.748s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/splited/link5/link5_01.stl
+[1.756s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/collision/splited/link5/link5_02.stl
+[1.764s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/meta.md
+[1.774s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/visual/base_link.dae
+[1.787s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/visual/link1.dae
+[1.798s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/visual/link2.dae
+[1.810s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/visual/link3.dae
+[1.822s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/visual/link4.dae
+[1.829s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/visual/link5.dae
+[1.836s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/arm/visual/link6.dae
+[1.843s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/body/collision/body_link0_symp.stl
+[1.851s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/body/meta.md
+[1.858s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/body/visual/body_link0.dae
+[1.864s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/meshes/body/visual/body_link0.stl
+[1.871s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/example/v2.urdf
+[1.876s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/openarm_v20.urdf.xacro
+[1.888s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/ros2_control/openarm.bimanual.ros2_control.xacro
+[1.899s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/ros2_control/openarm.ros2_control.xacro
+[1.909s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/utils/openarm_v20_arm.xacro
+[1.921s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/utils/openarm_v20_ee.xacro
+[1.929s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/utils/openarm_v20_robot.xacro
+[1.937s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/utils/openarm_v20_sensor.xacro
+[1.943s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/robot/openarm_v2.0/urdf/utils/openarm_v20_utils.xacro
+[1.951s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/assets/sensor/zed/urdf_wrapper/openarm_zed_wrapper.xacro
+[1.960s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/launch/display_openarm.launch.py
+[1.972s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/rviz/arm_only.rviz
+[1.985s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/rviz/bimanual.rviz
+[1.995s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/ament_index/resource_index/package_run_dependencies/openarm_description
+[2.008s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/ament_index/resource_index/parent_prefix_path/openarm_description
+[2.021s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/environment/ament_prefix_path.sh
+[2.029s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/environment/ament_prefix_path.dsv
+[2.037s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/environment/path.sh
+[2.044s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/environment/path.dsv
+[2.052s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/local_setup.bash
+[2.062s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/local_setup.sh
+[2.072s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/local_setup.zsh
+[2.077s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/local_setup.dsv
+[2.088s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.dsv
+[2.102s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/ament_index/resource_index/packages/openarm_description
+[2.113s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig.cmake
+[2.128s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig-version.cmake
+[2.143s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.xml
+[2.163s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_description

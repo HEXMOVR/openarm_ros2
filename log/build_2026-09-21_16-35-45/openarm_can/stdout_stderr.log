@@ -1,0 +1,68 @@
+Consolidate compiler generated dependencies of target openarm_can
+[  4%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/arm_component.cpp.o
+[  9%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor.cpp.o
+[ 18%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_device.cpp.o
+[ 18%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/gripper_component.cpp.o
+[ 22%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/openarm.cpp.o
+[ 27%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/canbus/can_device_collection.cpp.o
+[ 31%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/canbus/can_socket.cpp.o
+[ 36%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/hexmovr_motor/hexmovr_motor_device.cpp.o
+[ 40%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_device_collection.cpp.o
+[ 45%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/hexmovr_motor/hexmovr_motor_device_collection.cpp.o
+[ 50%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_control.cpp.o
+[ 54%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/hexmovr_motor/hexmovr_motor.cpp.o
+[ 59%] Building CXX object CMakeFiles/openarm_can.dir/src/openarm/hexmovr_motor/hexmovr_motor_control.cpp.o
+[ 63%] Linking CXX static library libopenarm_can.a
+[ 63%] Built target openarm_can
+[ 68%] Building CXX object CMakeFiles/hexmovr-openarm-demo.dir/examples/hexmovr_openarm_demo.cpp.o
+[ 72%] Building CXX object CMakeFiles/openarm-can-demo.dir/examples/demo.cpp.o
+[ 77%] Building CXX object CMakeFiles/hexmovr-can-demo.dir/examples/hexmovr_demo.cpp.o
+[ 81%] Building CXX object CMakeFiles/openarm-can-motor-sampling-check.dir/setup/motor_sampling_check.cpp.o
+/home/hexmovr02/openarm_ros2/openarm_can/setup/motor_sampling_check.cpp: In function ‘void {anonymous}::signal_handler(int)’:
+/home/hexmovr02/openarm_ros2/openarm_can/setup/motor_sampling_check.cpp:28:25: warning: unused parameter ‘signum’ [-Wunused-parameter]
+   28 | void signal_handler(int signum) { keep_running = 0; }
+      |                     ~~~~^~~~~~
+[ 86%] Linking CXX executable hexmovr-openarm-demo
+[ 90%] Linking CXX executable openarm-can-demo
+[ 90%] Built target hexmovr-openarm-demo
+[ 95%] Linking CXX executable hexmovr-can-demo
+[ 95%] Built target openarm-can-demo
+[100%] Linking CXX executable openarm-can-motor-sampling-check
+[100%] Built target hexmovr-can-demo
+[100%] Built target openarm-can-motor-sampling-check
+-- Install configuration: ""
+-- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/libopenarm_can.a
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor_control.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor_device.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor_constants.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor_device_collection.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/canbus
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/canbus/can_socket.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/canbus/can_device_collection.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/canbus/can_device.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor_device_collection.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor_constants.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor_control.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor_device.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can/socket
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can/socket/openarm.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can/socket/gripper_component.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can/socket/arm_component.hpp
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets.cmake
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets-noconfig.cmake
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANConfig.cmake
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANConfigVersion.cmake
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig/openarm-can.pc
+-- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/openarm-can-motor-sampling-check
+-- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/openarm-can-demo
+-- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/hexmovr-can-demo
+-- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/hexmovr-openarm-demo
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/openarm-can-configure-socketcan-4-arms
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/openarm-can-zero-position-calibration
+-- Up-to-date: /home/hexmovr02/openarm_ros2/install/openarm_can/share/bash-completion/completions/openarm-can-cli

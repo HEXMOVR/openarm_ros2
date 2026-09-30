@@ -1,0 +1,1 @@
+/home/hexmovr02/openarm_ros2/openarm_bringup/scripts/openarm_publish_fixed_joint_state.py

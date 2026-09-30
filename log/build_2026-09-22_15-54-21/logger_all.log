@@ -1,0 +1,658 @@
+[0.067s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'openarm_bringup']
+[0.067s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['openarm_bringup'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x788331669390>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x78833176a7a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x78833176a7a0>>)
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.186s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hexmovr02/openarm_ros2'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ignore_ament_install'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['colcon_pkg']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'colcon_pkg'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['colcon_meta']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'colcon_meta'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ros'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['cmake', 'python']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'cmake'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'python'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['python_setup_py']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'python_setup_py'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ros'
+[0.196s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm' with type 'ros.ament_cmake' and name 'openarm'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ros'
+[0.196s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_bimanual_moveit_config' with type 'ros.ament_cmake' and name 'openarm_bimanual_moveit_config'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ros'
+[0.197s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_bringup' with type 'ros.ament_cmake' and name 'openarm_bringup'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'colcon_meta'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['ros']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ros'
+[0.198s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_can' with type 'ros.cmake' and name 'openarm_can'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'ignore'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'ignore_ament_install'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extensions ['colcon_pkg']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'colcon_pkg'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extensions ['colcon_meta']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'colcon_meta'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extensions ['ros']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'ros'
+[0.199s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_description' with type 'ros.ament_cmake' and name 'openarm_description'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ignore_ament_install'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['colcon_pkg']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'colcon_pkg'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['colcon_meta']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'colcon_meta'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['ros']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ros'
+[0.199s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_hardware' with type 'ros.ament_cmake' and name 'openarm_hardware'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extensions ['python_setup_py']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extensions ['python_setup_py']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/config) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/collision) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/meshes/visual) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/end_effector/parallel_link/urdf) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/arm) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/config/body) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/collision) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/arm/visual) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/collision) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/mesh/body/visual) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf) by extension 'python_setup_py'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/arm) by extension 'python_setup_py'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/body) by extension 'python_setup_py'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extension 'ros'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extensions ['cmake', 'python']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extension 'cmake'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extension 'python'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extensions ['python_setup_py']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee) by extension 'python_setup_py'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extension 'ros'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extensions ['cmake', 'python']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extension 'cmake'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extension 'python'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extensions ['python_setup_py']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/parallel_link) by extension 'python_setup_py'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extension 'ros'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extensions ['cmake', 'python']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extension 'cmake'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extension 'python'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extensions ['python_setup_py']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ee/pinch_gripper) by extension 'python_setup_py'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extension 'ros'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extensions ['cmake', 'python']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extension 'cmake'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extension 'python'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extensions ['python_setup_py']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/example) by extension 'python_setup_py'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extension 'ros'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extensions ['cmake', 'python']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extension 'cmake'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extension 'python'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extensions ['python_setup_py']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/robot) by extension 'python_setup_py'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extension 'ros'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extensions ['cmake', 'python']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extension 'cmake'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extension 'python'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extensions ['python_setup_py']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/openarm_description/assets/robot/openarm_v1.0/urdf/ros2_control) by extension 'python_setup_py'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extension 'ros'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extensions ['cmake', 'python']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extension 'cmake'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extension 'python'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extensions ['python_setup_py']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(开发记录文档/openarm_v1_0_urdf_preview_bundle/source_refs) by extension 'python_setup_py'
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.237s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openarm_can' in 'openarm_can'
+[0.237s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openarm_description' in 'openarm_description'
+[0.237s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openarm_bimanual_moveit_config' in 'openarm_bimanual_moveit_config'
+[0.237s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openarm_hardware' in 'openarm_hardware'
+[0.237s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openarm' in 'openarm'
+[0.237s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.237s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.239s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 367 installed packages in /opt/ros/humble
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_target' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.264s] DEBUG:colcon.colcon_core.verb:Building package 'openarm_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm_bringup', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.264s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.265s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.265s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hexmovr02/openarm_ros2/openarm_bringup' with build type 'ament_cmake'
+[0.265s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hexmovr02/openarm_ros2/openarm_bringup'
+[0.267s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.267s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.267s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.275s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bringup -- -j32 -l32
+[0.314s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup' returned '0': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bringup -- -j32 -l32
+[0.323s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bringup
+[30.296s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_bringup)
+[30.297s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup' returned '0': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bringup
+[30.299s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake module files
+[30.299s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake config files
+[30.299s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_bringup', 'cmake_prefix_path')
+[30.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.ps1'
+[30.300s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.dsv'
+[30.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.sh'
+[30.301s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib'
+[30.301s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[30.301s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/pkgconfig/openarm_bringup.pc'
+[30.302s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/python3.10/site-packages'
+[30.302s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[30.302s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.ps1'
+[30.303s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.dsv'
+[30.303s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.sh'
+[30.304s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.bash'
+[30.304s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.zsh'
+[30.304s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/colcon-core/packages/openarm_bringup)
+[30.305s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_bringup)
+[30.305s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake module files
+[30.305s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake config files
+[30.306s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_bringup', 'cmake_prefix_path')
+[30.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.ps1'
+[30.306s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.dsv'
+[30.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.sh'
+[30.306s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib'
+[30.306s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[30.306s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/pkgconfig/openarm_bringup.pc'
+[30.307s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/python3.10/site-packages'
+[30.307s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[30.307s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.ps1'
+[30.307s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.dsv'
+[30.307s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.sh'
+[30.308s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.bash'
+[30.308s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.zsh'
+[30.308s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/colcon-core/packages/openarm_bringup)
+[30.308s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[30.308s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[30.308s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[30.308s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[30.312s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[30.312s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[30.312s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[30.312s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.AccessDenied: Failed to connect to socket /run/user/1000/bus: Operation not permitted
+[30.312s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[30.312s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.ps1'
+[30.313s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hexmovr02/openarm_ros2/install/_local_setup_util_ps1.py'
+[30.313s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.ps1'
+[30.314s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.sh'
+[30.314s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hexmovr02/openarm_ros2/install/_local_setup_util_sh.py'
+[30.314s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.sh'
+[30.315s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.bash'
+[30.315s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.bash'
+[30.315s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.zsh'
+[30.316s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.zsh'

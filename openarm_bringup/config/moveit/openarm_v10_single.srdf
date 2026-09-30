@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="openarm">
+  <virtual_joint name="world_joint" type="fixed" parent_frame="world" child_link="openarm_body_link0"/>
+
+  <group name="arm">
+    <joint name="openarm_joint1"/>
+    <joint name="openarm_joint2"/>
+    <joint name="openarm_joint3"/>
+    <joint name="openarm_joint4"/>
+    <joint name="openarm_joint5"/>
+    <joint name="openarm_joint6"/>
+    <joint name="openarm_joint7"/>
+  </group>
+
+  <group name="gripper">
+    <joint name="openarm_finger_joint1"/>
+  </group>
+
+  <group_state name="home" group="arm">
+    <joint name="openarm_joint1" value="0"/>
+    <joint name="openarm_joint2" value="0"/>
+    <joint name="openarm_joint3" value="0"/>
+    <joint name="openarm_joint4" value="0"/>
+    <joint name="openarm_joint5" value="0"/>
+    <joint name="openarm_joint6" value="0"/>
+    <joint name="openarm_joint7" value="0"/>
+  </group_state>
+
+  <group_state name="closed" group="gripper">
+    <joint name="openarm_finger_joint1" value="0"/>
+  </group_state>
+
+  <group_state name="open" group="gripper">
+    <joint name="openarm_finger_joint1" value="0.044"/>
+  </group_state>
+
+  <passive_joint name="openarm_right_joint1"/>
+  <passive_joint name="openarm_right_joint2"/>
+  <passive_joint name="openarm_right_joint3"/>
+  <passive_joint name="openarm_right_joint4"/>
+  <passive_joint name="openarm_right_joint5"/>
+  <passive_joint name="openarm_right_joint6"/>
+  <passive_joint name="openarm_right_joint7"/>
+  <passive_joint name="openarm_right_finger_joint1"/>
+  <passive_joint name="openarm_right_finger_joint2"/>
+
+  <disable_collisions link1="openarm_body_link0" link2="openarm_link0" reason="Adjacent"/>
+  <disable_collisions link1="openarm_body_link0" link2="openarm_right_link0" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link0" link2="openarm_link1" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link1" link2="openarm_link2" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link2" link2="openarm_link3" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link3" link2="openarm_link4" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link4" link2="openarm_link5" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link5" link2="openarm_link6" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link6" link2="openarm_link7" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link7" link2="openarm_left_finger" reason="Adjacent"/>
+  <disable_collisions link1="openarm_link7" link2="openarm_right_finger" reason="Adjacent"/>
+  <disable_collisions link1="openarm_left_finger" link2="openarm_right_finger" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link0" link2="openarm_right_link1" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link1" link2="openarm_right_link2" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link2" link2="openarm_right_link3" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link3" link2="openarm_right_link4" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link4" link2="openarm_right_link5" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link5" link2="openarm_right_link6" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link6" link2="openarm_right_link7" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link7" link2="openarm_right_left_finger" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_link7" link2="openarm_right_right_finger" reason="Adjacent"/>
+  <disable_collisions link1="openarm_right_left_finger" link2="openarm_right_right_finger" reason="Adjacent"/>
+</robot>

@@ -1,0 +1,21 @@
+{
+  "arm": "v10",
+  "joint_names": [
+    "openarm_joint1",
+    "openarm_joint2",
+    "openarm_joint3",
+    "openarm_joint4",
+    "openarm_joint5",
+    "openarm_joint6",
+    "openarm_joint7"
+  ],
+  "positions": [
+    0.5786942522298582,
+    -0.049470880409311926,
+    -0.7228884462911084,
+    1.242140942990398,
+    -0.0011504855909142309,
+    -0.3374757733348411,
+    0.6619127099726542
+  ]
+}

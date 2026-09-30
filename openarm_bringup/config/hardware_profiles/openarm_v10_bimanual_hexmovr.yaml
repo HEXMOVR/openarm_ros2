@@ -1,0 +1,29 @@
+# Bimanual HexMovr hardware profile for OpenArm v1.0/v10.
+#
+# This is the standard two-arm profile. It assumes each arm is on a separate
+# CAN bus and both buses use the same HexMovr motor IDs 1-7 plus gripper ID 8.
+launch_arguments:
+  use_fake_hardware: false
+  arm_type: v10
+  controllers_file: openarm_bimanual_hexmovr_controllers.yaml
+  right_can_interface: can0
+  left_can_interface: can1
+  motor_protocol: hexmovr
+  hand: true
+  can_fd: false
+  enable_motor_output: false
+
+  kp1: 12
+  kd1: 0.5
+  kp2: 10
+  kd2: 0.4
+  kp3: 8
+  kd3: 0.3
+  kp4: 5
+  kd4: 0.2
+  kp5: 5
+  kd5: 0.2
+  kp6: 5
+  kd6: 0.2
+  kp7: 5
+  kd7: 0.2

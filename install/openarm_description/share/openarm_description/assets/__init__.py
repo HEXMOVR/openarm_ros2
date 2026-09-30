@@ -1,0 +1,1 @@
+/home/hexmovr02/openarm_ros2/openarm_description/assets/__init__.py

@@ -1,0 +1,33 @@
+[0.007s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_can': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_can -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_can
+[0.058s] -- The C compiler identification is GNU 11.4.0
+[0.104s] -- The CXX compiler identification is GNU 11.4.0
+[0.113s] -- Detecting C compiler ABI info
+[0.176s] -- Detecting C compiler ABI info - done
+[0.181s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.181s] -- Detecting C compile features
+[0.181s] -- Detecting C compile features - done
+[0.183s] -- Detecting CXX compiler ABI info
+[0.274s] -- Detecting CXX compiler ABI info - done
+[0.281s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.281s] -- Detecting CXX compile features
+[0.281s] -- Detecting CXX compile features - done
+[0.297s] [31mCMake Error at CMakeLists.txt:149 (find_package):
+[0.297s]   By not providing "FindCLI11.cmake" in CMAKE_MODULE_PATH this project has
+[0.297s]   asked CMake to find a package configuration file provided by "CLI11", but
+[0.298s]   CMake did not find one.
+[0.298s] 
+[0.298s]   Could not find a package configuration file provided by "CLI11" with any of
+[0.298s]   the following names:
+[0.298s] 
+[0.298s]     CLI11Config.cmake
+[0.298s]     cli11-config.cmake
+[0.298s] 
+[0.298s]   Add the installation prefix of "CLI11" to CMAKE_PREFIX_PATH or set
+[0.298s]   "CLI11_DIR" to a directory containing one of the above files.  If "CLI11"
+[0.298s]   provides a separate development package or SDK, be sure it has been
+[0.299s]   installed.
+[0.299s] 
+[0.299s] [0m
+[0.299s] -- Configuring incomplete, errors occurred!
+[0.299s] See also "/home/hexmovr02/openarm_ros2/build/openarm_can/CMakeFiles/CMakeOutput.log".
+[0.300s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_can' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_can -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_can

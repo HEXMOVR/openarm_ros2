@@ -1,0 +1,2 @@
+Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_can': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_can -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_can
+Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_can' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_can -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_can

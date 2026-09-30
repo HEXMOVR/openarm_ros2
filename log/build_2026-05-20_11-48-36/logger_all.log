@@ -1,0 +1,330 @@
+[0.063s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--cmake-args', '-DOPENARM_CAN_BUILD_CLI=OFF']
+[0.063s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DOPENARM_CAN_BUILD_CLI=OFF'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x718f67f0fdf0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x718f6804d150>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x718f6804d150>>)
+[0.162s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.162s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.162s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.162s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.162s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.162s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.162s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hexmovr02/openarm_ros2'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ignore_ament_install'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['colcon_pkg']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'colcon_pkg'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['colcon_meta']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ros'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['cmake', 'python']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'cmake'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'python'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['python_setup_py']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'python_setup_py'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['colcon_meta']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'colcon_meta'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['ros']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ros'
+[0.173s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm' with type 'ros.ament_cmake' and name 'openarm'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ignore_ament_install'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['colcon_pkg']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'colcon_pkg'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['colcon_meta']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'colcon_meta'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['ros']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ros'
+[0.173s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_bimanual_moveit_config' with type 'ros.ament_cmake' and name 'openarm_bimanual_moveit_config'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ros'
+[0.174s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_bringup' with type 'ros.ament_cmake' and name 'openarm_bringup'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ros'
+[0.175s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_can' with type 'ros.cmake' and name 'openarm_can'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ros'
+[0.175s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_hardware' with type 'ros.ament_cmake' and name 'openarm_hardware'
+[0.175s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.176s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.176s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.176s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.176s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.197s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/hexmovr02/openarm_ros2/install
+[0.198s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 315 installed packages in /opt/ros/humble
+[0.199s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'cmake_args' from command line to '['-DOPENARM_CAN_BUILD_CLI=OFF']'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'cmake_target' from command line to 'None'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_bimanual_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.222s] DEBUG:colcon.colcon_core.verb:Building package 'openarm_bimanual_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DOPENARM_CAN_BUILD_CLI=OFF'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm_bimanual_moveit_config', 'symlink_install': True, 'test_result_base': None}
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'cmake_args' from command line to '['-DOPENARM_CAN_BUILD_CLI=OFF']'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'cmake_target' from command line to 'None'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'cmake_clean_cache' from command line to 'False'
+[0.222s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'cmake_clean_first' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'cmake_force_configure' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'ament_cmake_args' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'catkin_cmake_args' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_can' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.223s] DEBUG:colcon.colcon_core.verb:Building package 'openarm_can' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm_can', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DOPENARM_CAN_BUILD_CLI=OFF'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm_can', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm_can', 'symlink_install': True, 'test_result_base': None}
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_args' from command line to '['-DOPENARM_CAN_BUILD_CLI=OFF']'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_target' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.223s] DEBUG:colcon.colcon_core.verb:Building package 'openarm_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DOPENARM_CAN_BUILD_CLI=OFF'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm_bringup', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_args' from command line to '['-DOPENARM_CAN_BUILD_CLI=OFF']'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_target' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.223s] DEBUG:colcon.colcon_core.verb:Building package 'openarm_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DOPENARM_CAN_BUILD_CLI=OFF'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm_hardware', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm_hardware', 'symlink_install': True, 'test_result_base': None}
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'cmake_args' from command line to '['-DOPENARM_CAN_BUILD_CLI=OFF']'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'cmake_target' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'cmake_clean_cache' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'cmake_clean_first' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'cmake_force_configure' from command line to 'False'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'ament_cmake_args' from command line to 'None'
+[0.223s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'catkin_cmake_args' from command line to 'None'
+[0.224s] Level 5:colcon.colcon_core.verb:set package 'openarm' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.224s] DEBUG:colcon.colcon_core.verb:Building package 'openarm' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DOPENARM_CAN_BUILD_CLI=OFF'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm', 'symlink_install': True, 'test_result_base': None}
+[0.224s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.224s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.225s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hexmovr02/openarm_ros2/openarm_bimanual_moveit_config' with build type 'ament_cmake'
+[0.225s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hexmovr02/openarm_ros2/openarm_bimanual_moveit_config'
+[0.226s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.226s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.226s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.228s] INFO:colcon.colcon_ros.task.cmake.build:Building ROS package in '/home/hexmovr02/openarm_ros2/openarm_can' with build type 'cmake'
+[0.228s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hexmovr02/openarm_ros2/openarm_can'
+[0.228s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.228s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.234s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_bimanual_moveit_config -DOPENARM_CAN_BUILD_CLI=OFF -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config
+[0.236s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_can': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_can -DOPENARM_CAN_BUILD_CLI=OFF -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_can
+[0.404s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_bimanual_moveit_config -DOPENARM_CAN_BUILD_CLI=OFF -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config
+[0.406s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config -- -j32 -l32
+[0.436s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config -- -j32 -l32
+[0.446s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config
+[0.469s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_bimanual_moveit_config)
+[0.470s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config
+[0.472s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config' for CMake module files
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config' for CMake config files
+[0.473s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_bimanual_moveit_config', 'cmake_prefix_path')
+[0.473s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/hook/cmake_prefix_path.ps1'
+[0.474s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/hook/cmake_prefix_path.dsv'
+[0.474s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/hook/cmake_prefix_path.sh'
+[0.475s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/bin'
+[0.475s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/lib/pkgconfig/openarm_bimanual_moveit_config.pc'
+[0.476s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/lib/python3.10/site-packages'
+[0.476s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/bin'
+[0.476s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.ps1'
+[0.477s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.dsv'
+[0.478s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.sh'
+[0.479s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.bash'
+[0.480s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.zsh'
+[0.480s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/colcon-core/packages/openarm_bimanual_moveit_config)
+[0.481s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_bimanual_moveit_config)
+[0.482s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config' for CMake module files
+[0.482s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config' for CMake config files
+[0.483s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_bimanual_moveit_config', 'cmake_prefix_path')
+[0.483s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/hook/cmake_prefix_path.ps1'
+[0.483s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/hook/cmake_prefix_path.dsv'
+[0.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/hook/cmake_prefix_path.sh'
+[0.484s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/bin'
+[0.484s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/lib/pkgconfig/openarm_bimanual_moveit_config.pc'
+[0.484s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/lib/python3.10/site-packages'
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/bin'
+[0.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.ps1'
+[0.486s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.dsv'
+[0.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.sh'
+[0.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.bash'
+[0.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/openarm_bimanual_moveit_config/package.zsh'
+[0.488s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config/share/colcon-core/packages/openarm_bimanual_moveit_config)
+[0.488s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hexmovr02/openarm_ros2/openarm_bringup' with build type 'ament_cmake'
+[0.488s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hexmovr02/openarm_ros2/openarm_bringup'
+[0.488s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.488s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.497s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_bringup -DOPENARM_CAN_BUILD_CLI=OFF -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_bringup
+[0.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_can' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_can -DOPENARM_CAN_BUILD_CLI=OFF -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_can
+[0.506s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_can': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_can -- -j32 -l32
+[0.739s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup' returned '0': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_bringup -DOPENARM_CAN_BUILD_CLI=OFF -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_bringup
+[0.740s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bringup -- -j32 -l32
+[0.787s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup' returned '0': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bringup -- -j32 -l32
+[0.789s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bringup
+[0.818s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_bringup)
+[0.818s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake module files
+[0.819s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup' returned '0': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bringup
+[0.819s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake config files
+[0.820s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_bringup', 'cmake_prefix_path')
+[0.820s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.ps1'
+[0.821s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.dsv'
+[0.821s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.sh'
+[0.822s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[0.822s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/pkgconfig/openarm_bringup.pc'
+[0.822s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/python3.10/site-packages'
+[0.823s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[0.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.ps1'
+[0.824s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.dsv'
+[0.825s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.sh'
+[0.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.bash'
+[0.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.zsh'
+[0.827s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/colcon-core/packages/openarm_bringup)
+[0.828s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_bringup)
+[0.828s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake module files
+[0.829s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake config files
+[0.829s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_bringup', 'cmake_prefix_path')
+[0.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.ps1'
+[0.830s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.dsv'
+[0.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.sh'
+[0.831s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[0.831s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/pkgconfig/openarm_bringup.pc'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/python3.10/site-packages'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.ps1'
+[0.834s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.dsv'
+[0.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.sh'
+[0.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.bash'
+[0.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.zsh'
+[0.836s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/colcon-core/packages/openarm_bringup)
+[1.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_can' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_can -- -j32 -l32
+[1.910s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_can': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_can
+[1.924s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_can' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_can
+[1.924s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_can', 'pkg_config_path')
+[1.925s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pkg_config_path.ps1'
+[1.925s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pkg_config_path.dsv'
+[1.925s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pkg_config_path.sh'
+[1.927s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_can', 'pkg_config_path_multiarch')
+[1.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pkg_config_path_multiarch.ps1'
+[1.928s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pkg_config_path_multiarch.dsv'
+[1.929s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pkg_config_path_multiarch.sh'
+[1.929s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_can)
+[1.929s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_can' for CMake module files
+[1.930s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_can' for CMake config files
+[1.930s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_can', 'cmake_prefix_path')
+[1.930s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/cmake_prefix_path.ps1'
+[1.930s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/cmake_prefix_path.dsv'
+[1.931s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/cmake_prefix_path.sh'
+[1.931s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_can/lib'
+[1.932s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_can/bin'
+[1.932s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_can', 'path')
+[1.932s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/path.ps1'
+[1.932s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/path.dsv'
+[1.932s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/path.sh'
+[1.933s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig/openarm_can.pc'
+[1.933s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_can/lib/python3.10/site-packages'
+[1.933s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_can/bin'
+[1.933s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_can', 'pythonscriptspath')
+[1.934s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pythonscriptspath.ps1'
+[1.934s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pythonscriptspath.dsv'
+[1.934s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/hook/pythonscriptspath.sh'
+[1.934s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/package.ps1'
+[1.935s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/package.dsv'
+[1.935s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/package.sh'
+[1.935s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/package.bash'
+[1.935s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_can/share/openarm_can/package.zsh'
+[1.936s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_can/share/colcon-core/packages/openarm_can)
+[1.936s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hexmovr02/openarm_ros2/openarm_hardware' with build type 'ament_cmake'
+[1.936s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hexmovr02/openarm_ros2/openarm_hardware'
+[1.936s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.936s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.948s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_hardware -DOPENARM_CAN_BUILD_CLI=OFF -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_hardware
+[2.386s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_hardware -DOPENARM_CAN_BUILD_CLI=OFF -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_hardware
+[2.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_hardware -- -j32 -l32
+[2.518s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware' returned '2': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_hardware -- -j32 -l32
+[2.518s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_hardware)
+[2.518s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware' for CMake module files
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware' for CMake config files
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/bin'
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/lib/pkgconfig/openarm_hardware.pc'
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/lib/python3.10/site-packages'
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/bin'
+[2.519s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.ps1'
+[2.520s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.dsv'
+[2.520s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.sh'
+[2.520s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.bash'
+[2.520s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.zsh'
+[2.521s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/colcon-core/packages/openarm_hardware)
+[2.531s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.531s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.531s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[2.531s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.536s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.536s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.536s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.545s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.545s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.ps1'
+[2.546s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hexmovr02/openarm_ros2/install/_local_setup_util_ps1.py'
+[2.547s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.ps1'
+[2.547s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.sh'
+[2.548s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hexmovr02/openarm_ros2/install/_local_setup_util_sh.py'
+[2.548s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.sh'
+[2.548s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.bash'
+[2.549s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.bash'
+[2.549s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.zsh'
+[2.549s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.zsh'

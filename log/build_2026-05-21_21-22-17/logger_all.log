@@ -1,0 +1,629 @@
+[0.065s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'openarm_description', 'openarm_hardware', 'openarm_bringup']
+[0.065s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['openarm_description', 'openarm_hardware', 'openarm_bringup'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x71d9305646a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x71d9306619c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x71d9306619c0>>)
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.160s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hexmovr02/openarm_ros2'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'ros'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['cmake', 'python']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'cmake'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'python'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extensions ['python_setup_py']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(dev) by extension 'python_setup_py'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(openarm) by extension 'ros'
+[0.170s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm' with type 'ros.ament_cmake' and name 'openarm'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ignore_ament_install'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['colcon_pkg']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'colcon_pkg'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['colcon_meta']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bimanual_moveit_config) by extension 'ros'
+[0.171s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_bimanual_moveit_config' with type 'ros.ament_cmake' and name 'openarm_bimanual_moveit_config'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['colcon_meta']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'colcon_meta'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extensions ['ros']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_bringup) by extension 'ros'
+[0.171s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_bringup' with type 'ros.ament_cmake' and name 'openarm_bringup'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ignore_ament_install'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['colcon_pkg']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'colcon_pkg'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['colcon_meta']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'colcon_meta'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extensions ['ros']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_can) by extension 'ros'
+[0.172s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_can' with type 'ros.cmake' and name 'openarm_can'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'ignore_ament_install'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extensions ['colcon_pkg']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'colcon_pkg'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extensions ['colcon_meta']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'colcon_meta'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extensions ['ros']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_description) by extension 'ros'
+[0.173s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_description' with type 'ros.ament_cmake' and name 'openarm_description'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ignore_ament_install'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['colcon_pkg']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'colcon_pkg'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['colcon_meta']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'colcon_meta'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extensions ['ros']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_hardware) by extension 'ros'
+[0.174s] DEBUG:colcon.colcon_core.package_identification:Package 'openarm_hardware' with type 'ros.ament_cmake' and name 'openarm_hardware'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/media) by extension 'python_setup_py'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extension 'ros'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extensions ['cmake', 'python']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extension 'cmake'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extension 'python'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extensions ['python_setup_py']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3) by extension 'python_setup_py'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extension 'ros'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extensions ['cmake', 'python']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extension 'cmake'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extension 'python'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extensions ['python_setup_py']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v0.3/meshes) by extension 'python_setup_py'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extension 'ros'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extensions ['cmake', 'python']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extension 'cmake'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extension 'python'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extensions ['python_setup_py']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1) by extension 'python_setup_py'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extension 'ros'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extensions ['cmake', 'python']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extension 'cmake'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extension 'python'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extensions ['python_setup_py']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes) by extension 'python_setup_py'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extension 'ros'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extensions ['cmake', 'python']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extension 'cmake'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extension 'python'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extensions ['python_setup_py']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision) by extension 'python_setup_py'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extensions ['ros']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extension 'ros'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extensions ['cmake', 'python']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extension 'cmake'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extension 'python'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extensions ['python_setup_py']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/arm) by extension 'python_setup_py'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extensions ['ignore', 'ignore_ament_install']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extension 'ignore'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extension 'ignore_ament_install'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extensions ['colcon_pkg']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extension 'colcon_pkg'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extensions ['colcon_meta']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extension 'colcon_meta'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extensions ['ros']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extension 'ros'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extensions ['cmake', 'python']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extension 'cmake'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extension 'python'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extensions ['python_setup_py']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/body) by extension 'python_setup_py'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extensions ['ignore', 'ignore_ament_install']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extension 'ignore'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extension 'ignore_ament_install'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extensions ['colcon_pkg']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extension 'colcon_pkg'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extensions ['colcon_meta']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extension 'colcon_meta'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extensions ['ros']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extension 'ros'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extensions ['cmake', 'python']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extension 'cmake'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extension 'python'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extensions ['python_setup_py']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/collision/gripper) by extension 'python_setup_py'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extensions ['ignore', 'ignore_ament_install']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extension 'ignore'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extension 'ignore_ament_install'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extensions ['colcon_pkg']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extension 'colcon_pkg'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extensions ['colcon_meta']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extension 'colcon_meta'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extensions ['ros']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extension 'ros'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extensions ['cmake', 'python']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extension 'cmake'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extension 'python'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extensions ['python_setup_py']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual) by extension 'python_setup_py'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extensions ['ignore', 'ignore_ament_install']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extension 'ignore'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extension 'ignore_ament_install'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extensions ['colcon_pkg']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extension 'colcon_pkg'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extensions ['colcon_meta']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extension 'colcon_meta'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extensions ['ros']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extension 'ros'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extensions ['cmake', 'python']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extension 'cmake'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extension 'python'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extensions ['python_setup_py']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/arm) by extension 'python_setup_py'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extensions ['ignore', 'ignore_ament_install']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extension 'ignore'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extension 'ignore_ament_install'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extensions ['colcon_pkg']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extension 'colcon_pkg'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extensions ['colcon_meta']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extension 'colcon_meta'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extensions ['ros']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extension 'ros'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extensions ['cmake', 'python']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extension 'cmake'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extension 'python'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extensions ['python_setup_py']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/body) by extension 'python_setup_py'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extensions ['ignore', 'ignore_ament_install']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extension 'ignore'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extension 'ignore_ament_install'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extensions ['colcon_pkg']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extension 'colcon_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extensions ['colcon_meta']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extension 'colcon_meta'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extensions ['ros']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extension 'ros'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extensions ['cmake', 'python']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extension 'cmake'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extension 'python'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extensions ['python_setup_py']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v1/meshes/visual/gripper) by extension 'python_setup_py'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extensions ['ignore', 'ignore_ament_install']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extension 'ignore'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extension 'ignore_ament_install'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extensions ['colcon_pkg']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extension 'colcon_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extensions ['colcon_meta']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extension 'colcon_meta'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extensions ['ros']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extension 'ros'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extensions ['cmake', 'python']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extension 'cmake'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extension 'python'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extensions ['python_setup_py']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2) by extension 'python_setup_py'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extensions ['ignore', 'ignore_ament_install']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extension 'ignore'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extension 'ignore_ament_install'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extensions ['colcon_pkg']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extension 'colcon_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extensions ['colcon_meta']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extension 'colcon_meta'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extensions ['ros']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extension 'ros'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extensions ['cmake', 'python']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extension 'cmake'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extension 'python'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extensions ['python_setup_py']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2) by extension 'python_setup_py'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extension 'colcon_meta'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extension 'ros'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extensions ['cmake', 'python']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extension 'cmake'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extension 'python'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extensions ['python_setup_py']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets) by extension 'python_setup_py'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extension 'colcon_meta'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extension 'ros'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extensions ['cmake', 'python']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extension 'cmake'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extension 'python'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extensions ['python_setup_py']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/collision) by extension 'python_setup_py'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extension 'colcon_meta'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extension 'ros'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extensions ['cmake', 'python']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extension 'cmake'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extension 'python'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extensions ['python_setup_py']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual) by extension 'python_setup_py'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extensions ['ignore', 'ignore_ament_install']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extension 'ignore'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extension 'ignore_ament_install'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extensions ['colcon_pkg']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extension 'colcon_pkg'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extensions ['colcon_meta']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extension 'ros'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extensions ['cmake', 'python']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extension 'cmake'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extension 'python'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extensions ['python_setup_py']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/arm) by extension 'python_setup_py'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extensions ['ignore', 'ignore_ament_install']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extension 'ignore'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extension 'ignore_ament_install'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extensions ['colcon_pkg']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extension 'colcon_pkg'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extensions ['colcon_meta']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extension 'ros'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extensions ['cmake', 'python']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extension 'cmake'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extension 'python'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extensions ['python_setup_py']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/body) by extension 'python_setup_py'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extensions ['ignore', 'ignore_ament_install']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extension 'ignore'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extension 'ignore_ament_install'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extensions ['colcon_pkg']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extension 'colcon_pkg'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extensions ['colcon_meta']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extension 'ros'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extensions ['cmake', 'python']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extension 'cmake'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extension 'python'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extensions ['python_setup_py']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/cell) by extension 'python_setup_py'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extensions ['ignore', 'ignore_ament_install']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extension 'ignore'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extension 'ignore_ament_install'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extensions ['colcon_pkg']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extension 'colcon_pkg'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extensions ['colcon_meta']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extension 'colcon_meta'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extensions ['ros']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extension 'ros'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extensions ['cmake', 'python']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extension 'cmake'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extension 'python'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extensions ['python_setup_py']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(openarm_mujoco/v2/openarm_mujoco_v2/assets/visual/gripper) by extension 'python_setup_py'
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.201s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openarm_can' in 'openarm_can'
+[0.201s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openarm_bimanual_moveit_config' in 'openarm_bimanual_moveit_config'
+[0.201s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'openarm' in 'openarm'
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.203s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 316 installed packages in /opt/ros/humble
+[0.204s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.228s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'cmake_target' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.229s] DEBUG:colcon.colcon_core.verb:Building package 'openarm_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm_description', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm_description', 'symlink_install': True, 'test_result_base': None}
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_target' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.229s] DEBUG:colcon.colcon_core.verb:Building package 'openarm_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm_hardware', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm_hardware', 'symlink_install': True, 'test_result_base': None}
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_target' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.229s] Level 5:colcon.colcon_core.verb:set package 'openarm_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.229s] DEBUG:colcon.colcon_core.verb:Building package 'openarm_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hexmovr02/openarm_ros2/build/openarm_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hexmovr02/openarm_ros2/install/openarm_bringup', 'merge_install': False, 'path': '/home/hexmovr02/openarm_ros2/openarm_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.229s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.230s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.230s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hexmovr02/openarm_ros2/openarm_description' with build type 'ament_cmake'
+[0.230s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hexmovr02/openarm_ros2/openarm_description'
+[0.232s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.232s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.232s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.234s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hexmovr02/openarm_ros2/openarm_hardware' with build type 'ament_cmake'
+[0.234s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hexmovr02/openarm_ros2/openarm_hardware'
+[0.234s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.234s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.239s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_description -- -j32 -l32
+[0.243s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_hardware -- -j32 -l32
+[0.272s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_description -- -j32 -l32
+[0.280s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_description
+[0.307s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_description)
+[0.307s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_description
+[0.310s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description' for CMake module files
+[0.310s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description' for CMake config files
+[0.310s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_description', 'cmake_prefix_path')
+[0.311s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/hook/cmake_prefix_path.ps1'
+[0.311s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/hook/cmake_prefix_path.dsv'
+[0.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/hook/cmake_prefix_path.sh'
+[0.313s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description/bin'
+[0.313s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description/lib/pkgconfig/openarm_description.pc'
+[0.313s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description/lib/python3.10/site-packages'
+[0.313s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description/bin'
+[0.314s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.ps1'
+[0.315s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.dsv'
+[0.315s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.sh'
+[0.316s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.bash'
+[0.316s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.zsh'
+[0.317s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_description/share/colcon-core/packages/openarm_description)
+[0.317s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_description)
+[0.317s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description' for CMake module files
+[0.318s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description' for CMake config files
+[0.318s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_description', 'cmake_prefix_path')
+[0.318s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/hook/cmake_prefix_path.ps1'
+[0.318s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/hook/cmake_prefix_path.dsv'
+[0.318s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/hook/cmake_prefix_path.sh'
+[0.319s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description/bin'
+[0.319s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description/lib/pkgconfig/openarm_description.pc'
+[0.319s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description/lib/python3.10/site-packages'
+[0.319s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_description/bin'
+[0.319s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.ps1'
+[0.319s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.dsv'
+[0.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.sh'
+[0.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.bash'
+[0.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_description/share/openarm_description/package.zsh'
+[0.320s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_description/share/colcon-core/packages/openarm_description)
+[0.320s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hexmovr02/openarm_ros2/openarm_bringup' with build type 'ament_cmake'
+[0.320s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hexmovr02/openarm_ros2/openarm_bringup'
+[0.321s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.321s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.329s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bringup -- -j32 -l32
+[0.359s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup' returned '0': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bringup -- -j32 -l32
+[0.361s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bringup
+[0.382s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_bringup)
+[0.382s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bringup' returned '0': AMENT_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bringup
+[0.382s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake module files
+[0.383s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake config files
+[0.383s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_bringup', 'cmake_prefix_path')
+[0.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.ps1'
+[0.384s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.dsv'
+[0.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.sh'
+[0.385s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib'
+[0.385s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[0.385s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/pkgconfig/openarm_bringup.pc'
+[0.385s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/python3.10/site-packages'
+[0.385s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[0.385s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.ps1'
+[0.386s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.dsv'
+[0.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.sh'
+[0.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.bash'
+[0.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.zsh'
+[0.386s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/colcon-core/packages/openarm_bringup)
+[0.387s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_bringup)
+[0.387s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake module files
+[0.387s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup' for CMake config files
+[0.387s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_bringup', 'cmake_prefix_path')
+[0.387s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.ps1'
+[0.388s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.dsv'
+[0.388s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/hook/cmake_prefix_path.sh'
+[0.388s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib'
+[0.388s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[0.388s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/pkgconfig/openarm_bringup.pc'
+[0.388s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/python3.10/site-packages'
+[0.388s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_bringup/bin'
+[0.389s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.ps1'
+[0.389s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.dsv'
+[0.389s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.sh'
+[0.389s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.bash'
+[0.390s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.zsh'
+[0.390s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_bringup/share/colcon-core/packages/openarm_bringup)
+[2.879s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_hardware -- -j32 -l32
+[2.880s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_hardware
+[2.901s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_hardware)
+[2.901s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware' for CMake module files
+[2.901s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_hardware
+[2.902s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware' for CMake config files
+[2.902s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_hardware', 'cmake_prefix_path')
+[2.902s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/cmake_prefix_path.ps1'
+[2.902s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/cmake_prefix_path.dsv'
+[2.903s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/cmake_prefix_path.sh'
+[2.903s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/lib'
+[2.903s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_hardware', 'ld_library_path_lib')
+[2.903s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/ld_library_path_lib.ps1'
+[2.903s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/ld_library_path_lib.dsv'
+[2.903s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/ld_library_path_lib.sh'
+[2.904s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/bin'
+[2.904s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/lib/pkgconfig/openarm_hardware.pc'
+[2.904s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/lib/python3.10/site-packages'
+[2.904s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/bin'
+[2.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.ps1'
+[2.905s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.dsv'
+[2.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.sh'
+[2.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.bash'
+[2.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.zsh'
+[2.905s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/colcon-core/packages/openarm_hardware)
+[2.906s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(openarm_hardware)
+[2.906s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware' for CMake module files
+[2.906s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware' for CMake config files
+[2.906s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_hardware', 'cmake_prefix_path')
+[2.906s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/cmake_prefix_path.ps1'
+[2.907s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/cmake_prefix_path.dsv'
+[2.907s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/cmake_prefix_path.sh'
+[2.907s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/lib'
+[2.907s] Level 1:colcon.colcon_core.shell:create_environment_hook('openarm_hardware', 'ld_library_path_lib')
+[2.907s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/ld_library_path_lib.ps1'
+[2.908s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/ld_library_path_lib.dsv'
+[2.908s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/hook/ld_library_path_lib.sh'
+[2.908s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/bin'
+[2.908s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/lib/pkgconfig/openarm_hardware.pc'
+[2.908s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/lib/python3.10/site-packages'
+[2.908s] Level 1:colcon.colcon_core.environment:checking '/home/hexmovr02/openarm_ros2/install/openarm_hardware/bin'
+[2.909s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.ps1'
+[2.909s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.dsv'
+[2.909s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.sh'
+[2.910s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.bash'
+[2.910s] INFO:colcon.colcon_core.shell:Creating package script '/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.zsh'
+[2.910s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hexmovr02/openarm_ros2/install/openarm_hardware/share/colcon-core/packages/openarm_hardware)
+[2.910s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.910s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.910s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.910s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.915s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.915s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.915s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.925s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.925s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.ps1'
+[2.926s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hexmovr02/openarm_ros2/install/_local_setup_util_ps1.py'
+[2.926s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.ps1'
+[2.927s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.sh'
+[2.927s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hexmovr02/openarm_ros2/install/_local_setup_util_sh.py'
+[2.928s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.sh'
+[2.928s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.bash'
+[2.929s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.bash'
+[2.929s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hexmovr02/openarm_ros2/install/local_setup.zsh'
+[2.929s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hexmovr02/openarm_ros2/install/setup.zsh'

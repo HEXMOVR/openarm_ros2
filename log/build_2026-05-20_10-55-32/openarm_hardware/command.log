@@ -1,0 +1,2 @@
+Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_hardware -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_hardware
+Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_hardware -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_hardware

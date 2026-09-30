@@ -1,0 +1,23 @@
+{
+  "arm": "left",
+  "joint_names": [
+    "openarm_left_joint1",
+    "openarm_left_joint2",
+    "openarm_left_joint3",
+    "openarm_left_joint4",
+    "openarm_left_joint5",
+    "openarm_left_joint6",
+    "openarm_left_joint7"
+  ],
+  "positions": [
+    0.46019423636569234,
+    -3.0043013730740284,
+    2.7680683317396393,
+    1.4120293152487327,
+    1.0806894650654342,
+    -2.5682673341175346,
+    2.12648086720647
+  ],
+  "gripper_joint_name": "openarm_left_finger_joint1",
+  "gripper_position": 1.2417574477934266
+}

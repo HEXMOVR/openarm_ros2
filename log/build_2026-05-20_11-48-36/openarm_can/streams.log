@@ -1,0 +1,88 @@
+[0.007s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_can': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_can -DOPENARM_CAN_BUILD_CLI=OFF -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_can
+[0.057s] -- The C compiler identification is GNU 11.4.0
+[0.107s] -- The CXX compiler identification is GNU 11.4.0
+[0.112s] -- Detecting C compiler ABI info
+[0.171s] -- Detecting C compiler ABI info - done
+[0.176s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.176s] -- Detecting C compile features
+[0.178s] -- Detecting C compile features - done
+[0.178s] -- Detecting CXX compiler ABI info
+[0.243s] -- Detecting CXX compiler ABI info - done
+[0.250s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.250s] -- Detecting CXX compile features
+[0.250s] -- Detecting CXX compile features - done
+[0.259s] -- Configuring done
+[0.270s] -- Generating done
+[0.274s] -- Build files have been written to: /home/hexmovr02/openarm_ros2/build/openarm_can
+[0.276s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_can' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm_can -DOPENARM_CAN_BUILD_CLI=OFF -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/install/openarm_can
+[0.278s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_can': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_can -- -j32 -l32
+[0.331s] [  4%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/openarm.cpp.o[0m
+[0.332s] [  9%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/canbus/can_device_collection.cpp.o[0m
+[0.332s] [ 27%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_device_collection.cpp.o[0m
+[0.332s] [ 31%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/arm_component.cpp.o[0m
+[0.332s] [ 27%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_control.cpp.o[0m
+[0.332s] [ 31%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor.cpp.o[0m
+[0.333s] [ 31%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/can/socket/gripper_component.cpp.o[0m
+[0.333s] [ 40%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/hexmovr_motor/hexmovr_motor_control.cpp.o[0m
+[0.333s] [ 40%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/canbus/can_socket.cpp.o[0m
+[0.333s] [ 45%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/hexmovr_motor/hexmovr_motor_device.cpp.o[0m
+[0.333s] [ 50%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_device.cpp.o[0m
+[0.333s] [ 54%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/hexmovr_motor/hexmovr_motor.cpp.o[0m
+[0.334s] [ 59%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/hexmovr_motor/hexmovr_motor_device_collection.cpp.o[0m
+[0.938s] [ 63%] [32m[1mLinking CXX static library libopenarm_can.a[0m
+[0.983s] [ 63%] Built target openarm_can
+[1.002s] [ 68%] [32mBuilding CXX object CMakeFiles/hexmovr-openarm-demo.dir/examples/hexmovr_openarm_demo.cpp.o[0m
+[1.003s] [ 77%] [32mBuilding CXX object CMakeFiles/hexmovr-can-demo.dir/examples/hexmovr_demo.cpp.o[0m
+[1.003s] [ 77%] [32mBuilding CXX object CMakeFiles/openarm-can-demo.dir/examples/demo.cpp.o[0m
+[1.003s] [ 81%] [32mBuilding CXX object CMakeFiles/openarm-can-motor-sampling-check.dir/setup/motor_sampling_check.cpp.o[0m
+[1.372s] [01m[K/home/hexmovr02/openarm_ros2/openarm_can/setup/motor_sampling_check.cpp:[m[K In function ‘[01m[Kvoid {anonymous}::signal_handler(int)[m[K’:
+[1.372s] [01m[K/home/hexmovr02/openarm_ros2/openarm_can/setup/motor_sampling_check.cpp:28:25:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksignum[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.372s]    28 | void signal_handler([01;35m[Kint signum[m[K) { keep_running = 0; }
+[1.372s]       |                     [01;35m[K~~~~^~~~~~[m[K
+[1.394s] [ 86%] [32m[1mLinking CXX executable hexmovr-openarm-demo[0m
+[1.447s] [ 90%] [32m[1mLinking CXX executable openarm-can-demo[0m
+[1.478s] [ 95%] [32m[1mLinking CXX executable hexmovr-can-demo[0m
+[1.478s] [ 95%] Built target hexmovr-openarm-demo
+[1.546s] [ 95%] Built target openarm-can-demo
+[1.555s] [ 95%] Built target hexmovr-can-demo
+[1.583s] [100%] [32m[1mLinking CXX executable openarm-can-motor-sampling-check[0m
+[1.670s] [100%] Built target openarm-can-motor-sampling-check
+[1.679s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_can' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_can -- -j32 -l32
+[1.681s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_can': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_can
+[1.687s] -- Install configuration: ""
+[1.688s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/libopenarm_can.a
+[1.689s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm
+[1.689s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor
+[1.689s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor_control.hpp
+[1.690s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor.hpp
+[1.690s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor_device.hpp
+[1.690s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor_constants.hpp
+[1.690s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/damiao_motor/dm_motor_device_collection.hpp
+[1.690s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/canbus
+[1.690s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/canbus/can_socket.hpp
+[1.690s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/canbus/can_device_collection.hpp
+[1.690s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/canbus/can_device.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor_device_collection.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor_constants.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor_control.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor_device.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/hexmovr_motor/hexmovr_motor.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can/socket
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can/socket/openarm.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can/socket/gripper_component.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/include/openarm/can/socket/arm_component.hpp
+[1.691s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets.cmake
+[1.692s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets-noconfig.cmake
+[1.692s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANConfig.cmake
+[1.692s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANConfigVersion.cmake
+[1.692s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig/openarm-can.pc
+[1.692s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/openarm-can-motor-sampling-check
+[1.693s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/openarm-can-demo
+[1.693s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/hexmovr-can-demo
+[1.693s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/hexmovr-openarm-demo
+[1.694s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/openarm-can-configure-socketcan-4-arms
+[1.694s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/bin/openarm-can-zero-position-calibration
+[1.694s] -- Installing: /home/hexmovr02/openarm_ros2/install/openarm_can/share/bash-completion/completions/openarm-can-cli
+[1.695s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_can' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_can

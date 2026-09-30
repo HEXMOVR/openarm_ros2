@@ -1,0 +1,35 @@
+[0.011s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_hardware -- -j32 -l32
+[0.065s] Consolidate compiler generated dependencies of target openarm_hardware
+[0.078s] [ 50%] Building CXX object CMakeFiles/openarm_hardware.dir/src/openarm_simple_hardware.cpp.o
+[2.503s] [100%] Linking CXX shared library libopenarm_hardware.so
+[2.672s] [100%] Built target openarm_hardware
+[2.682s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_hardware -- -j32 -l32
+[2.691s] Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_hardware
+[2.698s] -- Install configuration: ""
+[2.699s] -- Execute custom install script
+[2.699s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware//openarm_hardware.xml
+[2.699s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/lib/libopenarm_hardware.so
+[2.699s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp
+[2.699s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/include/openarm_hardware/visibility_control.h
+[2.699s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/library_path.sh
+[2.699s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/library_path.dsv
+[2.699s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/ament_index/resource_index/package_run_dependencies/openarm_hardware
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/ament_index/resource_index/parent_prefix_path/openarm_hardware
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.sh
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.dsv
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/path.sh
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/environment/path.dsv
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/local_setup.bash
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/local_setup.sh
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/local_setup.zsh
+[2.700s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/local_setup.dsv
+[2.700s] -- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.dsv
+[2.707s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/ament_index/resource_index/packages/openarm_hardware
+[2.707s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/openarm_hardware
+[2.707s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.707s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[2.708s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.708s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig.cmake
+[2.708s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig-version.cmake
+[2.708s] -- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_hardware/share/openarm_hardware/package.xml
+[2.709s] Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can:/opt/ros/humble PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/bin:${PATH} PKG_CONFIG_PATH=/home/hexmovr02/openarm_ros2/install/openarm_can/lib/x86_64-linux-gnu/pkgconfig:/home/hexmovr02/openarm_ros2/install/openarm_can/lib/pkgconfig /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_hardware

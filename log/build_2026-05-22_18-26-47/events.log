@@ -1,0 +1,360 @@
+[0.000000] (-) TimerEvent: {}
+[0.000342] (-) JobUnselected: {'identifier': 'openarm'}
+[0.000370] (-) JobUnselected: {'identifier': 'openarm_bimanual_moveit_config'}
+[0.000382] (-) JobUnselected: {'identifier': 'openarm_can'}
+[0.000390] (-) JobUnselected: {'identifier': 'openarm_description'}
+[0.000397] (-) JobUnselected: {'identifier': 'openarm_hardware'}
+[0.000409] (openarm_bringup) JobQueued: {'identifier': 'openarm_bringup', 'dependencies': OrderedDict([('openarm_description', '/home/hexmovr02/openarm_ros2/install/openarm_description'), ('openarm_bimanual_moveit_config', '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config')])}
+[0.000682] (openarm_bringup) JobStarted: {'identifier': 'openarm_bringup'}
+[0.007884] (openarm_bringup) JobProgress: {'identifier': 'openarm_bringup', 'progress': 'cmake'}
+[0.009159] (openarm_bringup) JobProgress: {'identifier': 'openarm_bringup', 'progress': 'build'}
+[0.009195] (openarm_bringup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hexmovr02/openarm_ros2/build/openarm_bringup', '--', '-j32', '-l32'], 'cwd': '/home/hexmovr02/openarm_ros2/build/openarm_bringup', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/hexmovr02'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'hexmovr02'), ('SNAP_COMMON', '/var/snap/code/common'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/240/usr/share/code/resources/app/out/nls.messages.json","locale":"zh-cn","availableLanguages":{}}'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hexmovr02/snap/code/common/.cache/gio-modules'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('DEBUG', 'release'), ('SNAP_UID', '1000'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hexmovr02'), ('CHROME_DESKTOP', 'code.desktop'), ('SNAP_LIBRARY_PATH', '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32'), ('DESKTOP_SESSION', 'ubuntu'), ('SNAP_USER_DATA', '/home/hexmovr02/snap/code/240'), ('GTK_PATH', '/snap/code/240/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-84c7d16a-1.12-main.sock'), ('GTK_IM_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '1825'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '2004'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('SNAP_REVISION', '240'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4537'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hexmovr02'), ('SNAP_CONTEXT', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('JOURNAL_STREAM', '8:30188'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('SNAP_VERSION', '0958016b'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('RUST_LOG', 'warn'), ('USERNAME', 'hexmovr02'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('SNAP_INSTANCE_NAME', 'code'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hexmovr02/.codex/tmp/arg0/codex-arg0nOKYew:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hexmovr02/.vscode/extensions/openai.chatgpt-26.513.21555-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/hexmovr02:@/tmp/.ICE-unix/1967,unix/hexmovr02:/tmp/.ICE-unix/1967'), ('GTK_EXE_PREFIX', '/snap/code/240/usr'), ('INVOCATION_ID', '5eda7dda82c844cc81154d74f7232497'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('SNAP_DATA', '/var/snap/code/240'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/240/usr/lib/locale'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'C.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XDG_DATA_HOME', '/home/hexmovr02/snap/code/240/.local/share'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.LMSCP3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SNAP_USER_COMMON', '/home/hexmovr02/snap/code/common'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hexmovr02/snap/code/240/.local/share/glib-2.0/schemas'), ('SNAP_ARCH', 'amd64'), ('AMENT_PREFIX_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble'), ('SNAP_COOKIE', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('SHELL', '/bin/bash'), ('GDK_PIXBUF_MODULEDIR', '/snap/code/240/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('SNAP_NAME', 'code'), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('CODEX_THREAD_ID', '019e3eee-8a2c-77e3-aeb9-8c42dbc40793'), ('GDK_PIXBUF_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/gdk-pixbuf-loaders.cache'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('SNAP_LAUNCHER_ARCH_TRIPLET', 'x86_64-linux-gnu'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hexmovr02/openarm_ros2/build/openarm_bringup'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('SNAP_REAL_HOME', '/home/hexmovr02'), ('VSCODE_CODE_CACHE_PATH', '/home/hexmovr02/.config/Code/CachedData/0958016b2af9f09bb4257e0df4a95e2f90590f9f'), ('XDG_DATA_DIRS', '/home/hexmovr02/snap/code/240/.local/share:/home/hexmovr02/snap/code/240:/snap/code/240/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('SNAP_EUID', '1000'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('SNAP', '/snap/code/240'), ('COLCON', '1'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '4594'), ('CMAKE_PREFIX_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble')]), 'shell': False}
+[0.050544] (openarm_bringup) CommandEnded: {'returncode': 0}
+[0.051629] (openarm_bringup) JobProgress: {'identifier': 'openarm_bringup', 'progress': 'install'}
+[0.060536] (openarm_bringup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hexmovr02/openarm_ros2/build/openarm_bringup'], 'cwd': '/home/hexmovr02/openarm_ros2/build/openarm_bringup', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/hexmovr02'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'hexmovr02'), ('SNAP_COMMON', '/var/snap/code/common'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/snap/code/240/usr/share/code/resources/app/out/nls.messages.json","locale":"zh-cn","availableLanguages":{}}'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hexmovr02/snap/code/common/.cache/gio-modules'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('DEBUG', 'release'), ('SNAP_UID', '1000'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hexmovr02'), ('CHROME_DESKTOP', 'code.desktop'), ('SNAP_LIBRARY_PATH', '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32'), ('DESKTOP_SESSION', 'ubuntu'), ('SNAP_USER_DATA', '/home/hexmovr02/snap/code/240'), ('GTK_PATH', '/snap/code/240/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-84c7d16a-1.12-main.sock'), ('GTK_IM_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('MANAGERPID', '1825'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '2004'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('SNAP_REVISION', '240'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4537'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hexmovr02'), ('SNAP_CONTEXT', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('JOURNAL_STREAM', '8:30188'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('SNAP_VERSION', '0958016b'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('RUST_LOG', 'warn'), ('USERNAME', 'hexmovr02'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('SNAP_INSTANCE_NAME', 'code'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hexmovr02/.codex/tmp/arg0/codex-arg0nOKYew:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hexmovr02/.vscode/extensions/openai.chatgpt-26.513.21555-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/hexmovr02:@/tmp/.ICE-unix/1967,unix/hexmovr02:/tmp/.ICE-unix/1967'), ('GTK_EXE_PREFIX', '/snap/code/240/usr'), ('INVOCATION_ID', '5eda7dda82c844cc81154d74f7232497'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('SNAP_DATA', '/var/snap/code/240'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/240/usr/lib/locale'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'C.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XDG_DATA_HOME', '/home/hexmovr02/snap/code/240/.local/share'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.LMSCP3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SNAP_USER_COMMON', '/home/hexmovr02/snap/code/common'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hexmovr02/snap/code/240/.local/share/glib-2.0/schemas'), ('SNAP_ARCH', 'amd64'), ('AMENT_PREFIX_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble'), ('SNAP_COOKIE', 'gAULE_PNwXTeM5pRZmSXkolxkScvhKbn2vP-d9_dFZGz2nj5kJM4'), ('SHELL', '/bin/bash'), ('GDK_PIXBUF_MODULEDIR', '/snap/code/240/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('SNAP_NAME', 'code'), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('CODEX_THREAD_ID', '019e3eee-8a2c-77e3-aeb9-8c42dbc40793'), ('GDK_PIXBUF_MODULE_FILE', '/home/hexmovr02/snap/code/common/.cache/gdk-pixbuf-loaders.cache'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('SNAP_LAUNCHER_ARCH_TRIPLET', 'x86_64-linux-gnu'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hexmovr02/openarm_ros2/build/openarm_bringup'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('SNAP_REAL_HOME', '/home/hexmovr02'), ('VSCODE_CODE_CACHE_PATH', '/home/hexmovr02/.config/Code/CachedData/0958016b2af9f09bb4257e0df4a95e2f90590f9f'), ('XDG_DATA_DIRS', '/home/hexmovr02/snap/code/240/.local/share:/home/hexmovr02/snap/code/240:/snap/code/240/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('SNAP_EUID', '1000'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('SNAP', '/snap/code/240'), ('COLCON', '1'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '4594'), ('CMAKE_PREFIX_PATH', '/home/hexmovr02/openarm_ros2/install/openarm_bimanual_moveit_config:/home/hexmovr02/openarm_ros2/install/openarm_description:/opt/ros/humble')]), 'shell': False}
+[0.068482] (openarm_bringup) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.068781] (openarm_bringup) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.069327] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/__pycache__/openarm.bimanual.launch.cpython-310.pyc\n'}
+[0.069430] (openarm_bringup) StdoutLine: {'line': b'-- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/__pycache__/openarm.hexmovr.v10.moveit.launch.cpython-310.pyc\n'}
+[0.079719] (openarm_bringup) StdoutLine: {'line': b'-- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/__pycache__/openarm.launch.cpython-310.pyc\n'}
+[0.085834] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/openarm.bimanual.launch.py\n'}
+[0.085967] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/openarm.hexmovr.left.launch.py\n'}
+[0.086005] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/openarm.hexmovr.left.single_joint.launch.py\n'}
+[0.086038] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/openarm.hexmovr.left.visualized.launch.py\n'}
+[0.086217] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/openarm.hexmovr.v10.moveit.launch.py\n'}
+[0.086445] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/openarm.hexmovr.v10.visualized.launch.py\n'}
+[0.086554] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/launch/openarm.launch.py\n'}
+[0.086617] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/controllers/openarm_bimanual_controllers.yaml\n'}
+[0.086691] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/controllers/openarm_bimanual_moveit_controllers.yaml\n'}
+[0.086751] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/controllers/openarm_left_arm_controllers.yaml\n'}
+[0.086782] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/controllers/openarm_left_arm_hexmovr_controllers.yaml\n'}
+[0.086837] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/controllers/openarm_right_arm_controllers.yaml\n'}
+[0.086892] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/controllers/openarm_right_arm_hexmovr_controllers.yaml\n'}
+[0.086943] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/controllers/openarm_v10_hexmovr_controllers.yaml\n'}
+[0.087011] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/moveit/openarm_v10_single.srdf\n'}
+[0.087065] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/moveit/openarm_v10_single_joint_limits.yaml\n'}
+[0.087097] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/moveit/openarm_v10_single_kinematics.yaml\n'}
+[0.087155] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/config/moveit/openarm_v10_single_moveit_controllers.yaml\n'}
+[0.087183] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/openarm_bringup/openarm_send_joint_increment.py\n'}
+[0.087237] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/openarm_bringup/openarm_capture_pose.py\n'}
+[0.087267] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/openarm_bringup/openarm_send_pose.py\n'}
+[0.087321] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/openarm_bringup/openarm_send_gripper.py\n'}
+[0.087349] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/openarm_bringup/openarm_send_mujoco_pose.py\n'}
+[0.087380] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/lib/openarm_bringup/openarm_publish_description.py\n'}
+[0.087413] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/ament_index/resource_index/package_run_dependencies/openarm_bringup\n'}
+[0.087471] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/ament_index/resource_index/parent_prefix_path/openarm_bringup\n'}
+[0.087528] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/environment/ament_prefix_path.sh\n'}
+[0.087557] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/environment/ament_prefix_path.dsv\n'}
+[0.087587] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/environment/path.sh\n'}
+[0.087652] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/environment/path.dsv\n'}
+[0.087686] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/local_setup.bash\n'}
+[0.087743] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/local_setup.sh\n'}
+[0.087803] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/local_setup.zsh\n'}
+[0.087861] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/local_setup.dsv\n'}
+[0.087920] (openarm_bringup) StdoutLine: {'line': b'-- Symlinking: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.dsv\n'}
+[0.096135] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/ament_index/resource_index/packages/openarm_bringup\n'}
+[0.096258] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/cmake/openarm_bringupConfig.cmake\n'}
+[0.096323] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/cmake/openarm_bringupConfig-version.cmake\n'}
+[0.096355] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hexmovr02/openarm_ros2/install/openarm_bringup/share/openarm_bringup/package.xml\n'}
+[0.099954] (-) TimerEvent: {}
+[0.200167] (-) TimerEvent: {}
+[0.300449] (-) TimerEvent: {}
+[0.400735] (-) TimerEvent: {}
+[0.501061] (-) TimerEvent: {}
+[0.601398] (-) TimerEvent: {}
+[0.701682] (-) TimerEvent: {}
+[0.802016] (-) TimerEvent: {}
+[0.902261] (-) TimerEvent: {}
+[1.002504] (-) TimerEvent: {}
+[1.102770] (-) TimerEvent: {}
+[1.203070] (-) TimerEvent: {}
+[1.303385] (-) TimerEvent: {}
+[1.403745] (-) TimerEvent: {}
+[1.504038] (-) TimerEvent: {}
+[1.604311] (-) TimerEvent: {}
+[1.704578] (-) TimerEvent: {}
+[1.804992] (-) TimerEvent: {}
+[1.905271] (-) TimerEvent: {}
+[2.005572] (-) TimerEvent: {}
+[2.105918] (-) TimerEvent: {}
+[2.206146] (-) TimerEvent: {}
+[2.306380] (-) TimerEvent: {}
+[2.406655] (-) TimerEvent: {}
+[2.506990] (-) TimerEvent: {}
+[2.607277] (-) TimerEvent: {}
+[2.707571] (-) TimerEvent: {}
+[2.807932] (-) TimerEvent: {}
+[2.908194] (-) TimerEvent: {}
+[3.008487] (-) TimerEvent: {}
+[3.108813] (-) TimerEvent: {}
+[3.209090] (-) TimerEvent: {}
+[3.309398] (-) TimerEvent: {}
+[3.409804] (-) TimerEvent: {}
+[3.510360] (-) TimerEvent: {}
+[3.610738] (-) TimerEvent: {}
+[3.711041] (-) TimerEvent: {}
+[3.811394] (-) TimerEvent: {}
+[3.911738] (-) TimerEvent: {}
+[4.012088] (-) TimerEvent: {}
+[4.112432] (-) TimerEvent: {}
+[4.212756] (-) TimerEvent: {}
+[4.313109] (-) TimerEvent: {}
+[4.413405] (-) TimerEvent: {}
+[4.513781] (-) TimerEvent: {}
+[4.614190] (-) TimerEvent: {}
+[4.714523] (-) TimerEvent: {}
+[4.814939] (-) TimerEvent: {}
+[4.915242] (-) TimerEvent: {}
+[5.015637] (-) TimerEvent: {}
+[5.116048] (-) TimerEvent: {}
+[5.216341] (-) TimerEvent: {}
+[5.316669] (-) TimerEvent: {}
+[5.416946] (-) TimerEvent: {}
+[5.517188] (-) TimerEvent: {}
+[5.617469] (-) TimerEvent: {}
+[5.717767] (-) TimerEvent: {}
+[5.818030] (-) TimerEvent: {}
+[5.918303] (-) TimerEvent: {}
+[6.018570] (-) TimerEvent: {}
+[6.118960] (-) TimerEvent: {}
+[6.219264] (-) TimerEvent: {}
+[6.319618] (-) TimerEvent: {}
+[6.419996] (-) TimerEvent: {}
+[6.520267] (-) TimerEvent: {}
+[6.620524] (-) TimerEvent: {}
+[6.720813] (-) TimerEvent: {}
+[6.821273] (-) TimerEvent: {}
+[6.921581] (-) TimerEvent: {}
+[7.021939] (-) TimerEvent: {}
+[7.122227] (-) TimerEvent: {}
+[7.222525] (-) TimerEvent: {}
+[7.322850] (-) TimerEvent: {}
+[7.423118] (-) TimerEvent: {}
+[7.523390] (-) TimerEvent: {}
+[7.623697] (-) TimerEvent: {}
+[7.724069] (-) TimerEvent: {}
+[7.824318] (-) TimerEvent: {}
+[7.924579] (-) TimerEvent: {}
+[8.024897] (-) TimerEvent: {}
+[8.125148] (-) TimerEvent: {}
+[8.225460] (-) TimerEvent: {}
+[8.325799] (-) TimerEvent: {}
+[8.426093] (-) TimerEvent: {}
+[8.526382] (-) TimerEvent: {}
+[8.626804] (-) TimerEvent: {}
+[8.727169] (-) TimerEvent: {}
+[8.827504] (-) TimerEvent: {}
+[8.927881] (-) TimerEvent: {}
+[9.028269] (-) TimerEvent: {}
+[9.128571] (-) TimerEvent: {}
+[9.228989] (-) TimerEvent: {}
+[9.329286] (-) TimerEvent: {}
+[9.429608] (-) TimerEvent: {}
+[9.530002] (-) TimerEvent: {}
+[9.630368] (-) TimerEvent: {}
+[9.730723] (-) TimerEvent: {}
+[9.831141] (-) TimerEvent: {}
+[9.931588] (-) TimerEvent: {}
+[10.032021] (-) TimerEvent: {}
+[10.132405] (-) TimerEvent: {}
+[10.232738] (-) TimerEvent: {}
+[10.333041] (-) TimerEvent: {}
+[10.433299] (-) TimerEvent: {}
+[10.533628] (-) TimerEvent: {}
+[10.633878] (-) TimerEvent: {}
+[10.734061] (-) TimerEvent: {}
+[10.834363] (-) TimerEvent: {}
+[10.935054] (-) TimerEvent: {}
+[11.035419] (-) TimerEvent: {}
+[11.135775] (-) TimerEvent: {}
+[11.236086] (-) TimerEvent: {}
+[11.336427] (-) TimerEvent: {}
+[11.436922] (-) TimerEvent: {}
+[11.537265] (-) TimerEvent: {}
+[11.637702] (-) TimerEvent: {}
+[11.738183] (-) TimerEvent: {}
+[11.838579] (-) TimerEvent: {}
+[11.938886] (-) TimerEvent: {}
+[12.039196] (-) TimerEvent: {}
+[12.139685] (-) TimerEvent: {}
+[12.239990] (-) TimerEvent: {}
+[12.340418] (-) TimerEvent: {}
+[12.440774] (-) TimerEvent: {}
+[12.541205] (-) TimerEvent: {}
+[12.641532] (-) TimerEvent: {}
+[12.741833] (-) TimerEvent: {}
+[12.842156] (-) TimerEvent: {}
+[12.942612] (-) TimerEvent: {}
+[13.043085] (-) TimerEvent: {}
+[13.143453] (-) TimerEvent: {}
+[13.243900] (-) TimerEvent: {}
+[13.344303] (-) TimerEvent: {}
+[13.444633] (-) TimerEvent: {}
+[13.544996] (-) TimerEvent: {}
+[13.645370] (-) TimerEvent: {}
+[13.745731] (-) TimerEvent: {}
+[13.846121] (-) TimerEvent: {}
+[13.946589] (-) TimerEvent: {}
+[14.046972] (-) TimerEvent: {}
+[14.147235] (-) TimerEvent: {}
+[14.247642] (-) TimerEvent: {}
+[14.348082] (-) TimerEvent: {}
+[14.448575] (-) TimerEvent: {}
+[14.549053] (-) TimerEvent: {}
+[14.649547] (-) TimerEvent: {}
+[14.749976] (-) TimerEvent: {}
+[14.850248] (-) TimerEvent: {}
+[14.950647] (-) TimerEvent: {}
+[15.051144] (-) TimerEvent: {}
+[15.151622] (-) TimerEvent: {}
+[15.252016] (-) TimerEvent: {}
+[15.352387] (-) TimerEvent: {}
+[15.452744] (-) TimerEvent: {}
+[15.553065] (-) TimerEvent: {}
+[15.653361] (-) TimerEvent: {}
+[15.753794] (-) TimerEvent: {}
+[15.854239] (-) TimerEvent: {}
+[15.954575] (-) TimerEvent: {}
+[16.055026] (-) TimerEvent: {}
+[16.155458] (-) TimerEvent: {}
+[16.255888] (-) TimerEvent: {}
+[16.356332] (-) TimerEvent: {}
+[16.456627] (-) TimerEvent: {}
+[16.556957] (-) TimerEvent: {}
+[16.657317] (-) TimerEvent: {}
+[16.757676] (-) TimerEvent: {}
+[16.857950] (-) TimerEvent: {}
+[16.958192] (-) TimerEvent: {}
+[17.058443] (-) TimerEvent: {}
+[17.158695] (-) TimerEvent: {}
+[17.259028] (-) TimerEvent: {}
+[17.359325] (-) TimerEvent: {}
+[17.459689] (-) TimerEvent: {}
+[17.560097] (-) TimerEvent: {}
+[17.660403] (-) TimerEvent: {}
+[17.760719] (-) TimerEvent: {}
+[17.861101] (-) TimerEvent: {}
+[17.961491] (-) TimerEvent: {}
+[18.062058] (-) TimerEvent: {}
+[18.162353] (-) TimerEvent: {}
+[18.262705] (-) TimerEvent: {}
+[18.363157] (-) TimerEvent: {}
+[18.463510] (-) TimerEvent: {}
+[18.563853] (-) TimerEvent: {}
+[18.664223] (-) TimerEvent: {}
+[18.764531] (-) TimerEvent: {}
+[18.864946] (-) TimerEvent: {}
+[18.965297] (-) TimerEvent: {}
+[19.065704] (-) TimerEvent: {}
+[19.166074] (-) TimerEvent: {}
+[19.266393] (-) TimerEvent: {}
+[19.366715] (-) TimerEvent: {}
+[19.466961] (-) TimerEvent: {}
+[19.567373] (-) TimerEvent: {}
+[19.667795] (-) TimerEvent: {}
+[19.768220] (-) TimerEvent: {}
+[19.868612] (-) TimerEvent: {}
+[19.968980] (-) TimerEvent: {}
+[20.069314] (-) TimerEvent: {}
+[20.169576] (-) TimerEvent: {}
+[20.269846] (-) TimerEvent: {}
+[20.370245] (-) TimerEvent: {}
+[20.470653] (-) TimerEvent: {}
+[20.571024] (-) TimerEvent: {}
+[20.671423] (-) TimerEvent: {}
+[20.771746] (-) TimerEvent: {}
+[20.872130] (-) TimerEvent: {}
+[20.972504] (-) TimerEvent: {}
+[21.072889] (-) TimerEvent: {}
+[21.173185] (-) TimerEvent: {}
+[21.273567] (-) TimerEvent: {}
+[21.373831] (-) TimerEvent: {}
+[21.474096] (-) TimerEvent: {}
+[21.574459] (-) TimerEvent: {}
+[21.674898] (-) TimerEvent: {}
+[21.775234] (-) TimerEvent: {}
+[21.875654] (-) TimerEvent: {}
+[21.976092] (-) TimerEvent: {}
+[22.076398] (-) TimerEvent: {}
+[22.176715] (-) TimerEvent: {}
+[22.277052] (-) TimerEvent: {}
+[22.377383] (-) TimerEvent: {}
+[22.477806] (-) TimerEvent: {}
+[22.578281] (-) TimerEvent: {}
+[22.678671] (-) TimerEvent: {}
+[22.779047] (-) TimerEvent: {}
+[22.879297] (-) TimerEvent: {}
+[22.979687] (-) TimerEvent: {}
+[23.080125] (-) TimerEvent: {}
+[23.180435] (-) TimerEvent: {}
+[23.280820] (-) TimerEvent: {}
+[23.381134] (-) TimerEvent: {}
+[23.481376] (-) TimerEvent: {}
+[23.581595] (-) TimerEvent: {}
+[23.681833] (-) TimerEvent: {}
+[23.782129] (-) TimerEvent: {}
+[23.882459] (-) TimerEvent: {}
+[23.982766] (-) TimerEvent: {}
+[24.083041] (-) TimerEvent: {}
+[24.183387] (-) TimerEvent: {}
+[24.283761] (-) TimerEvent: {}
+[24.384067] (-) TimerEvent: {}
+[24.484378] (-) TimerEvent: {}
+[24.584780] (-) TimerEvent: {}
+[24.685283] (-) TimerEvent: {}
+[24.785666] (-) TimerEvent: {}
+[24.885967] (-) TimerEvent: {}
+[24.986180] (-) TimerEvent: {}
+[25.086446] (-) TimerEvent: {}
+[25.186720] (-) TimerEvent: {}
+[25.286976] (-) TimerEvent: {}
+[25.387235] (-) TimerEvent: {}
+[25.487551] (-) TimerEvent: {}
+[25.587826] (-) TimerEvent: {}
+[25.688037] (-) TimerEvent: {}
+[25.788251] (-) TimerEvent: {}
+[25.888482] (-) TimerEvent: {}
+[25.988703] (-) TimerEvent: {}
+[26.089069] (-) TimerEvent: {}
+[26.189497] (-) TimerEvent: {}
+[26.289840] (-) TimerEvent: {}
+[26.390009] (-) TimerEvent: {}
+[26.490244] (-) TimerEvent: {}
+[26.590612] (-) TimerEvent: {}
+[26.690899] (-) TimerEvent: {}
+[26.791173] (-) TimerEvent: {}
+[26.891502] (-) TimerEvent: {}
+[26.991893] (-) TimerEvent: {}
+[27.092162] (-) TimerEvent: {}
+[27.192501] (-) TimerEvent: {}
+[27.292890] (-) TimerEvent: {}
+[27.393181] (-) TimerEvent: {}
+[27.493493] (-) TimerEvent: {}
+[27.593848] (-) TimerEvent: {}
+[27.694232] (-) TimerEvent: {}
+[27.794598] (-) TimerEvent: {}
+[27.895014] (-) TimerEvent: {}
+[27.995313] (-) TimerEvent: {}
+[28.095659] (-) TimerEvent: {}
+[28.196001] (-) TimerEvent: {}
+[28.296471] (-) TimerEvent: {}
+[28.396920] (-) TimerEvent: {}
+[28.497209] (-) TimerEvent: {}
+[28.597577] (-) TimerEvent: {}
+[28.698031] (-) TimerEvent: {}
+[28.798306] (-) TimerEvent: {}
+[28.898577] (-) TimerEvent: {}
+[28.998994] (-) TimerEvent: {}
+[29.099303] (-) TimerEvent: {}
+[29.199781] (-) TimerEvent: {}
+[29.300195] (-) TimerEvent: {}
+[29.400631] (-) TimerEvent: {}
+[29.501014] (-) TimerEvent: {}
+[29.601337] (-) TimerEvent: {}
+[29.701752] (-) TimerEvent: {}
+[29.802263] (-) TimerEvent: {}
+[29.902687] (-) TimerEvent: {}
+[30.003073] (-) TimerEvent: {}
+[30.022712] (openarm_bringup) CommandEnded: {'returncode': 0}
+[30.045587] (openarm_bringup) JobEnded: {'identifier': 'openarm_bringup', 'rc': 0}
+[30.046072] (-) EventReactorShutdown: {}

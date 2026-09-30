@@ -1,0 +1,21 @@
+{
+  "arm": "left",
+  "joint_names": [
+    "openarm_left_joint1",
+    "openarm_left_joint2",
+    "openarm_left_joint3",
+    "openarm_left_joint4",
+    "openarm_left_joint5",
+    "openarm_left_joint6",
+    "openarm_left_joint7"
+  ],
+  "positions": [
+    0.126169919803594,
+    -3.009670305831628,
+    2.329349826404346,
+    2.4455488710866833,
+    0.43334957257769363,
+    -2.418320712101713,
+    0.3171505278953563
+  ]
+}

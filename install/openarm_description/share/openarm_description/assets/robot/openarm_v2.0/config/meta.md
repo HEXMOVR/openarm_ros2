@@ -1,0 +1,1 @@
+/home/hexmovr02/openarm_ros2/openarm_description/assets/robot/openarm_v2.0/config/meta.md
