@@ -1,4 +1,0 @@
-Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config -- -j32 -l32
-Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config -- -j32 -l32
-Invoking command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config
-Invoked command in '/home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/build/openarm_bimanual_moveit_config

@@ -1,9 +1,0 @@
-Consolidate compiler generated dependencies of target openarm_hardware
-[ 50%] Building CXX object CMakeFiles/openarm_hardware.dir/src/openarm_simple_hardware.cpp.o
-/home/hexmovr02/openarm_ros2/openarm_hardware/src/openarm_simple_hardware.cpp: In member function ‘void openarm_hardware::OpenArmHW::return_to_zero()’:
-/home/hexmovr02/openarm_ros2/openarm_hardware/src/openarm_simple_hardware.cpp:578:43: error: ‘arm_motors’ was not declared in this scope
-  578 |     for (size_t i = 0; i < ARM_DOF && i < arm_motors.size(); ++i) {
-      |                                           ^~~~~~~~~~
-gmake[2]: *** [CMakeFiles/openarm_hardware.dir/build.make:76：CMakeFiles/openarm_hardware.dir/src/openarm_simple_hardware.cpp.o] 错误 1
-gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/openarm_hardware.dir/all] 错误 2
-gmake: *** [Makefile:146：all] 错误 2

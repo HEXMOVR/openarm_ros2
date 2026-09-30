@@ -1,1 +1,0 @@
-/home/hexmovr02/openarm_ros2/openarm_bringup/launch/test_launch_file/openarm.hexmovr.left.single_joint.launch.py

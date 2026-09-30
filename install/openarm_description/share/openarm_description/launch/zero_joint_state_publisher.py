@@ -1,1 +1,0 @@
-/home/hexmovr02/openarm_ros2/openarm_description/launch/zero_joint_state_publisher.py

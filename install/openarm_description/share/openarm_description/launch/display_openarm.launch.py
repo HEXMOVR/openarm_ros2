@@ -1,1 +1,0 @@
-/home/hexmovr02/openarm_ros2/openarm_description/launch/display_openarm.launch.py

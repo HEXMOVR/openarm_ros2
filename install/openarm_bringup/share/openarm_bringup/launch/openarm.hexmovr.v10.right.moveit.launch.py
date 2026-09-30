@@ -1,1 +1,0 @@
-/home/hexmovr02/openarm_ros2/openarm_bringup/launch/openarm.hexmovr.v10.right.moveit.launch.py

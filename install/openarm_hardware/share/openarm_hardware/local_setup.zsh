@@ -1,1 +1,0 @@
-/home/hexmovr02/openarm_ros2/build/openarm_hardware/ament_cmake_environment_hooks/local_setup.zsh
