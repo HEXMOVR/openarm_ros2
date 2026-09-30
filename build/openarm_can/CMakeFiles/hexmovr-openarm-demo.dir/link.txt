@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/hexmovr-openarm-demo.dir/examples/hexmovr_openarm_demo.cpp.o -o hexmovr-openarm-demo  libopenarm_can.a 

@@ -1,1 +1,0 @@
-ros2_controllers;controller_manager;rclpy;control_msgs;openarm_bimanual_moveit_config;openarm_description;sensor_msgs;trajectory_msgs;rviz2;python3-yaml;ament_lint_auto;ament_lint_common
