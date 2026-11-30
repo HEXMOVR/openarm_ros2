@@ -11,7 +11,8 @@ def generate_launch_description():
             DeclareLaunchArgument(
                 "profile", default_value="openarm_v20_right_hexmovr"
             ),
-            DeclareLaunchArgument("config_package", default_value="openarm_bringup"),
+            DeclareLaunchArgument(
+                "config_package", default_value="openarm_bringup"),
             DeclareLaunchArgument("launch_rviz", default_value="true"),
             IncludeLaunchDescription(
                 PythonLaunchDescriptionSource(

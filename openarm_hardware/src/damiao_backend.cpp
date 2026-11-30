@@ -12,12 +12,11 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-#include "openarm_hardware/motor_backend.hpp"
-
 #include <chrono>
+#include <openarm/damiao_motor/dm_motor_constants.hpp>
 #include <thread>
 
-#include <openarm/damiao_motor/dm_motor_constants.hpp>
+#include "openarm_hardware/motor_backend.hpp"
 
 namespace openarm_hardware {
 namespace {
@@ -84,8 +83,9 @@ class DamiaoBackend : public MotorBackend {
              const std::vector<MotorCommandSample>& commands) override {
     std::vector<openarm::damiao_motor::MITParam> arm_params;
     for (size_t i = 0; i < kArmDof && i < commands.size(); ++i) {
-      arm_params.push_back({commands[i].kp, commands[i].kd, commands[i].position,
-                            commands[i].velocity, commands[i].effort});
+      arm_params.push_back({commands[i].kp, commands[i].kd,
+                            commands[i].position, commands[i].velocity,
+                            commands[i].effort});
     }
     openarm.get_arm().mit_control_all(arm_params);
 

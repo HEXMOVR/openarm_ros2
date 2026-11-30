@@ -16,9 +16,8 @@
 
 #include <cstdint>
 #include <memory>
-#include <vector>
-
 #include <openarm/can/socket/openarm.hpp>
+#include <vector>
 
 namespace openarm_hardware {
 
@@ -43,7 +42,8 @@ class MotorBackend {
   virtual ~MotorBackend() = default;
 
   virtual const char* name() const = 0;
-  virtual void initialize(openarm::can::socket::OpenArm& openarm, bool hand) = 0;
+  virtual void initialize(openarm::can::socket::OpenArm& openarm,
+                          bool hand) = 0;
   virtual void configure(openarm::can::socket::OpenArm& openarm) = 0;
   virtual void activate(openarm::can::socket::OpenArm& openarm) = 0;
   virtual void deactivate(openarm::can::socket::OpenArm& openarm) = 0;
@@ -57,8 +57,7 @@ std::unique_ptr<MotorBackend> make_damiao_backend();
 
 std::unique_ptr<MotorBackend> make_hexmovr_backend(
     const std::vector<uint32_t>& arm_send_can_ids,
-    const std::vector<uint32_t>& arm_recv_can_ids,
-    uint32_t gripper_send_can_id,
+    const std::vector<uint32_t>& arm_recv_can_ids, uint32_t gripper_send_can_id,
     uint32_t gripper_recv_can_id);
 
 }  // namespace openarm_hardware

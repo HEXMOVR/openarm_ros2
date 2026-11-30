@@ -82,7 +82,8 @@ def generate_launch_description() -> LaunchDescription:
         ),
         DeclareLaunchArgument("left_enable_motor_output", default_value=""),
         DeclareLaunchArgument("right_enable_motor_output", default_value=""),
-        DeclareLaunchArgument("return_to_zero_on_activate", default_value="false"),
+        DeclareLaunchArgument("return_to_zero_on_activate",
+                              default_value="false"),
         DeclareLaunchArgument(
             "trajectory_execution_allowed_start_tolerance", default_value="0.10",
             description=(
@@ -98,7 +99,8 @@ def generate_launch_description() -> LaunchDescription:
                 "trajectory controllers are not started."
             ),
         ),
-        DeclareLaunchArgument("gravity_compensation_scale", default_value="0.45"),
+        DeclareLaunchArgument(
+            "gravity_compensation_scale", default_value="0.45"),
         DeclareLaunchArgument(
             "gravity_compensation_joint_scales",
             default_value="1.5,1.5,1.1,1.3,1.3,0.75,0.8",

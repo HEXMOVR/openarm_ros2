@@ -6,14 +6,13 @@
 #pragma once
 
 #include <cstddef>
-#include <memory>
-#include <string>
-#include <vector>
-
 #include <kdl/chain.hpp>
 #include <kdl/chainidsolver_recursive_newton_euler.hpp>
 #include <kdl/jntarray.hpp>
 #include <kdl_parser/kdl_parser.hpp>
+#include <memory>
+#include <string>
+#include <vector>
 
 namespace openarm_hardware {
 
@@ -29,19 +28,13 @@ class GravityCompensator {
  public:
   GravityCompensator() = default;
 
-  bool configure(const std::string& model_file,
-                 const std::string& base_link,
-                 const std::string& tip_link,
-                 double gravity_acceleration,
-                 double payload_mass,
-                 double payload_x,
-                 double payload_y,
-                 double payload_z,
-                 std::string& error);
+  bool configure(const std::string& model_file, const std::string& base_link,
+                 const std::string& tip_link, double gravity_acceleration,
+                 double payload_mass, double payload_x, double payload_y,
+                 double payload_z, std::string& error);
 
   bool compute(const std::vector<double>& joint_positions,
-               std::vector<double>& torques,
-               std::string& error);
+               std::vector<double>& torques, std::string& error);
 
   std::size_t joint_count() const { return chain_.getNrOfJoints(); }
 

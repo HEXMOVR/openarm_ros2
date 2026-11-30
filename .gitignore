@@ -15,8 +15,14 @@ build/
 /openarm_hexmovr_dev/
 /openarm_motion_tools/
 /文档资料大全/
-/\.开发备份/
+/.开发备份/
+/.开发实验_ker共享CAN/
 
 # Local archives and recorded motion data; publish only curated examples.
 /openarm_can.zip
 /panacke_afford*.yaml
+
+# Generated artifacts from the nested upstream workspace.
+/openarm/build/
+/openarm/install/
+/openarm/log/

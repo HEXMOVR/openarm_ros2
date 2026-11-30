@@ -28,7 +28,8 @@ def load_yaml(package_name: str, relative_path: str):
 def filter_snap_paths(value: str) -> str:
     if not value:
         return value
-    parts = [part for part in value.split(os.pathsep) if part and not part.startswith("/snap/")]
+    parts = [part for part in value.split(
+        os.pathsep) if part and not part.startswith("/snap/")]
     return os.pathsep.join(parts)
 
 
@@ -90,11 +91,14 @@ def build_moveit_nodes(context: LaunchContext):
         else:
             origin_node = robot_doc.createElement("origin")
             joint.appendChild(origin_node)
-        origin_node.setAttribute("xyz", f"{base_xyz[0]} {base_xyz[1]} {base_xyz[2]}")
-        origin_node.setAttribute("rpy", f"{base_rpy[0]} {base_rpy[1]} {base_rpy[2]}")
+        origin_node.setAttribute(
+            "xyz", f"{base_xyz[0]} {base_xyz[1]} {base_xyz[2]}")
+        origin_node.setAttribute(
+            "rpy", f"{base_rpy[0]} {base_rpy[1]} {base_rpy[2]}")
         break
 
-    robot_description = {"robot_description": robot_doc.toprettyxml(indent="  ")}
+    robot_description = {
+        "robot_description": robot_doc.toprettyxml(indent="  ")}
     robot_description_semantic = {
         "robot_description_semantic": load_file(
             "openarm_bringup", "config/moveit/openarm_v10_single.srdf"

@@ -71,7 +71,8 @@ def add_hexmovr_output_param(
             continue
         param = hardware.find("param[@name='enable_motor_output']")
         if param is None:
-            param = ET.SubElement(hardware, "param", {"name": "enable_motor_output"})
+            param = ET.SubElement(hardware, "param", {
+                                  "name": "enable_motor_output"})
         param.text = enabled_by_control.get(control.get("name", ""), "false")
         gravity_parameters = gravity_parameters_by_control.get(
             control.get("name", ""), {}
@@ -181,7 +182,8 @@ def build_robot_description(context: LaunchContext) -> tuple[str, str]:
         **{f"kp{i}": value for i, value in enumerate(kp_values, start=1)},
         **{f"kd{i}": value for i, value in enumerate(kd_values, start=1)},
     }
-    description = xacro.process_file(xacro_path, mappings=mappings).toprettyxml(indent="  ")
+    description = xacro.process_file(
+        xacro_path, mappings=mappings).toprettyxml(indent="  ")
     description = add_hexmovr_output_param(
         description,
         left_enable_output,
@@ -226,8 +228,10 @@ def spawn_nodes(context: LaunchContext):
 
     description_param = {"robot_description": robot_description}
     moveit_params = load_moveit_params(context, robot_description, config_dir)
-    moveit_package_path = get_package_share_directory("openarm_bimanual_moveit_config")
-    rviz_config = os.path.join(moveit_package_path, "config", config_dir, "moveit.rviz")
+    moveit_package_path = get_package_share_directory(
+        "openarm_bimanual_moveit_config")
+    rviz_config = os.path.join(
+        moveit_package_path, "config", config_dir, "moveit.rviz")
 
     nodes = [
         Node(
@@ -286,7 +290,8 @@ def spawn_nodes(context: LaunchContext):
                 "-c", controller_manager,
             ],
             output="screen",
-            condition=IfCondition(LaunchConfiguration("start_motion_controllers")),
+            condition=IfCondition(LaunchConfiguration(
+                "start_motion_controllers")),
         )],
     ))
     if get_arg(context, "hand").lower() == "true":
@@ -300,7 +305,8 @@ def spawn_nodes(context: LaunchContext):
                     "-c", controller_manager,
                 ],
                 output="screen",
-                condition=IfCondition(LaunchConfiguration("start_motion_controllers")),
+                condition=IfCondition(LaunchConfiguration(
+                    "start_motion_controllers")),
             )],
         ))
     return nodes
@@ -308,10 +314,12 @@ def spawn_nodes(context: LaunchContext):
 
 def generate_launch_description():
     arguments = [
-        DeclareLaunchArgument("description_package", default_value="openarm_description"),
+        DeclareLaunchArgument("description_package",
+                              default_value="openarm_description"),
         DeclareLaunchArgument("arm_type", default_value="openarm_v2.0"),
         DeclareLaunchArgument("use_fake_hardware", default_value="true"),
-        DeclareLaunchArgument("runtime_config_package", default_value="openarm_bringup"),
+        DeclareLaunchArgument("runtime_config_package",
+                              default_value="openarm_bringup"),
         DeclareLaunchArgument(
             "controllers_file",
             default_value="openarm_bimanual_hexmovr_controllers.yaml",
@@ -321,7 +329,8 @@ def generate_launch_description():
         DeclareLaunchArgument("motor_protocol", default_value="hexmovr"),
         DeclareLaunchArgument("hand", default_value="true"),
         DeclareLaunchArgument("can_fd", default_value="false"),
-        DeclareLaunchArgument("return_to_zero_on_activate", default_value="false"),
+        DeclareLaunchArgument("return_to_zero_on_activate",
+                              default_value="false"),
         DeclareLaunchArgument(
             "trajectory_execution_allowed_start_tolerance", default_value="0.02"
         ),
@@ -352,7 +361,8 @@ def generate_launch_description():
                 "enable_motor_output."
             ),
         ),
-        DeclareLaunchArgument("gravity_compensation_enabled", default_value="false"),
+        DeclareLaunchArgument(
+            "gravity_compensation_enabled", default_value="false"),
         DeclareLaunchArgument(
             "gravity_compensation_free_mode", default_value="false"
         ),
@@ -362,7 +372,8 @@ def generate_launch_description():
         DeclareLaunchArgument(
             "gravity_compensation_joint_torque_limits_nm", default_value=""
         ),
-        DeclareLaunchArgument("gravity_compensation_scale", default_value="0.0"),
+        DeclareLaunchArgument(
+            "gravity_compensation_scale", default_value="0.0"),
         DeclareLaunchArgument(
             "gravity_compensation_torque_limit_nm", default_value="0.0"
         ),

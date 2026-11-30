@@ -20,7 +20,8 @@ from launch_ros.substitutions import FindPackageShare
 
 
 def _launch_impl(context):
-    active_joint = int(context.perform_substitution(LaunchConfiguration("active_joint")))
+    active_joint = int(context.perform_substitution(
+        LaunchConfiguration("active_joint")))
     if active_joint < 1 or active_joint > 7:
         raise ValueError("active_joint must be in [1, 7].")
 

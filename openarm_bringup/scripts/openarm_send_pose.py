@@ -30,9 +30,11 @@ class PoseSendClient(Node):
         joint_names = pose.get("joint_names")
         positions = pose.get("positions")
         if not isinstance(joint_names, list) or not isinstance(positions, list):
-            raise RuntimeError("Pose file must contain 'joint_names' and 'positions' lists.")
+            raise RuntimeError(
+                "Pose file must contain 'joint_names' and 'positions' lists.")
         if len(joint_names) != 7 or len(positions) != 7:
-            raise RuntimeError("Pose file must contain 7 joint names and 7 positions.")
+            raise RuntimeError(
+                "Pose file must contain 7 joint names and 7 positions.")
 
         point = JointTrajectoryPoint()
         point.positions = [float(x) for x in positions]
@@ -66,7 +68,8 @@ class PoseSendClient(Node):
 
     def send_goal_and_wait(self, action_client: ActionClient, goal: FollowJointTrajectory.Goal, server_name: str) -> int:
         if not action_client.wait_for_server(timeout_sec=3.0):
-            raise RuntimeError(f"Timed out waiting for {server_name} action server.")
+            raise RuntimeError(
+                f"Timed out waiting for {server_name} action server.")
 
         future = action_client.send_goal_async(goal)
         rclpy.spin_until_future_complete(self, future)
@@ -114,7 +117,8 @@ def main():
     try:
         pose = json.loads(pose_path.read_text())
     except Exception as exc:
-        print(f"Error: failed to read pose file '{pose_path}': {exc}", file=sys.stderr)
+        print(
+            f"Error: failed to read pose file '{pose_path}': {exc}", file=sys.stderr)
         return 1
 
     if args.dry_run:

@@ -6,10 +6,9 @@
 #include "openarm_hardware/gravity_compensation.hpp"
 
 #include <cmath>
-#include <sstream>
-
 #include <kdl/frames.hpp>
 #include <kdl/rigidbodyinertia.hpp>
+#include <sstream>
 
 namespace openarm_hardware {
 
@@ -17,10 +16,8 @@ bool GravityCompensator::configure(const std::string& model_file,
                                    const std::string& base_link,
                                    const std::string& tip_link,
                                    double gravity_acceleration,
-                                   double payload_mass,
-                                   double payload_x,
-                                   double payload_y,
-                                   double payload_z,
+                                   double payload_mass, double payload_x,
+                                   double payload_y, double payload_z,
                                    std::string& error) {
   if (model_file.empty()) {
     error = "gravity model file is empty";
@@ -65,7 +62,8 @@ bool GravityCompensator::configure(const std::string& model_file,
     const KDL::RigidBodyInertia payload_inertia(
         payload_mass, KDL::Vector(payload_x, payload_y, payload_z),
         KDL::RotationalInertia::Zero());
-    chain_.addSegment(KDL::Segment("gravity_payload", KDL::Joint(KDL::Joint::None),
+    chain_.addSegment(KDL::Segment("gravity_payload",
+                                   KDL::Joint(KDL::Joint::None),
                                    KDL::Frame::Identity(), payload_inertia));
   }
 
@@ -101,8 +99,8 @@ bool GravityCompensator::compute(const std::vector<double>& joint_positions,
     qddot_(index) = 0.0;
   }
 
-  const int result = solver_->CartToJnt(q_, qdot_, qddot_, external_wrenches_,
-                                        torques_);
+  const int result =
+      solver_->CartToJnt(q_, qdot_, qddot_, external_wrenches_, torques_);
   if (result < 0) {
     error = "KDL gravity solver failed with code " + std::to_string(result);
     return false;

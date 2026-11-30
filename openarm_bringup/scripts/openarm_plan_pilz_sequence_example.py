@@ -40,7 +40,8 @@ class PilzSequenceExample(Node):
         super().__init__("openarm_plan_pilz_sequence_example")
         self.args = args
         self.current_joint_state = None
-        self.create_subscription(JointState, "/joint_states", self._joint_state_cb, 10)
+        self.create_subscription(
+            JointState, "/joint_states", self._joint_state_cb, 10)
         self.client = self.create_client(GetMotionSequence, args.service)
 
     def _joint_state_cb(self, msg):
@@ -51,7 +52,8 @@ class PilzSequenceExample(Node):
         deadline = self.get_clock().now().nanoseconds + int(self.args.timeout * 1e9)
         while rclpy.ok() and self.current_joint_state is None:
             if self.get_clock().now().nanoseconds > deadline:
-                raise RuntimeError("Timed out waiting for /joint_states with right-arm joints.")
+                raise RuntimeError(
+                    "Timed out waiting for /joint_states with right-arm joints.")
             rclpy.spin_once(self, timeout_sec=0.1)
 
     def wait_for_service(self):
@@ -59,7 +61,8 @@ class PilzSequenceExample(Node):
             raise RuntimeError(f"Timed out waiting for {self.args.service}.")
 
     def current_positions(self):
-        by_name = dict(zip(self.current_joint_state.name, self.current_joint_state.position))
+        by_name = dict(zip(self.current_joint_state.name,
+                       self.current_joint_state.position))
         return [by_name[name] for name in RIGHT_ARM_JOINTS]
 
     def make_start_state(self, right_arm_positions):
@@ -84,7 +87,8 @@ class PilzSequenceExample(Node):
         item.req.max_acceleration_scaling_factor = 0.1
         if start is not None:
             item.req.start_state.joint_state = self.make_start_state(start)
-        item.req.goal_constraints.append(make_joint_goal(RIGHT_ARM_JOINTS, target))
+        item.req.goal_constraints.append(
+            make_joint_goal(RIGHT_ARM_JOINTS, target))
         return item
 
     def call(self):
@@ -110,7 +114,8 @@ class PilzSequenceExample(Node):
         request.request.items.append(
             self.make_item(pose_a, self.args.blend_radius, start=start)
         )
-        request.request.items.append(self.make_item(pose_b, self.args.blend_radius))
+        request.request.items.append(
+            self.make_item(pose_b, self.args.blend_radius))
         request.request.items.append(self.make_item(pose_c, 0.0))
 
         future = self.client.call_async(request)
@@ -126,7 +131,8 @@ class PilzSequenceExample(Node):
         )
         for i, trajectory in enumerate(response.planned_trajectories):
             points = len(trajectory.joint_trajectory.points)
-            self.get_logger().info(f"  segment {i}: {points} joint trajectory points")
+            self.get_logger().info(
+                f"  segment {i}: {points} joint trajectory points")
 
         return 0 if response.error_code.val == 1 else 1
 

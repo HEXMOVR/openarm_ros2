@@ -1,6 +1,5 @@
-#include <openarm/can/socket/openarm.hpp>
-
 #include <iostream>
+#include <openarm/can/socket/openarm.hpp>
 
 int main() {
   // Compile/link smoke test only. No CAN interface is opened in the container.

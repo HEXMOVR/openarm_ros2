@@ -12,13 +12,12 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-#include "openarm_hardware/motor_backend.hpp"
-
 #include <algorithm>
 #include <chrono>
+#include <openarm/hexmovr_motor/hexmovr_motor_control.hpp>
 #include <thread>
 
-#include <openarm/hexmovr_motor/hexmovr_motor_control.hpp>
+#include "openarm_hardware/motor_backend.hpp"
 
 namespace openarm_hardware {
 namespace {
@@ -43,8 +42,7 @@ class HexmovrBackend : public MotorBackend {
  public:
   HexmovrBackend(const std::vector<uint32_t>& arm_send_can_ids,
                  const std::vector<uint32_t>& arm_recv_can_ids,
-                 uint32_t gripper_send_can_id,
-                 uint32_t gripper_recv_can_id)
+                 uint32_t gripper_send_can_id, uint32_t gripper_recv_can_id)
       : arm_send_can_ids_(arm_send_can_ids),
         arm_recv_can_ids_(arm_recv_can_ids),
         gripper_send_can_id_(gripper_send_can_id),
@@ -140,7 +138,8 @@ class HexmovrBackend : public MotorBackend {
       std::this_thread::sleep_for(std::chrono::milliseconds(2));
       receive_hexmovr_replies(openarm);
       const auto status_motors = hexmovr.get_motors();
-      for (size_t i = 0; i < status_valid_.size() && i < status_motors.size(); ++i) {
+      for (size_t i = 0; i < status_valid_.size() && i < status_motors.size();
+           ++i) {
         // Keep the last known-good status across a missed decimated poll;
         // the fast-state response remains the per-cycle freshness check.
         if (status_motors[i].get_state().valid) {
@@ -156,10 +155,10 @@ class HexmovrBackend : public MotorBackend {
       // unwrap.  Fast-state position is single-turn; using it for the first
       // sample can change a valid angle by +/-2*pi and cause a large startup
       // motion in the mirror controller.
-      states[i].position =
-          seed_position && i < seeded_positions.size() && seeded_position_valid[i]
-              ? seeded_positions[i]
-              : fast_motors[i].get_position();
+      states[i].position = seed_position && i < seeded_positions.size() &&
+                                   seeded_position_valid[i]
+                               ? seeded_positions[i]
+                               : fast_motors[i].get_position();
       states[i].velocity = fast_motors[i].get_velocity();
       states[i].effort = fast_motors[i].get_torque();
       // Real-time feedback completeness is determined by the fast-state
@@ -169,8 +168,8 @@ class HexmovrBackend : public MotorBackend {
       // status_valid_ made one dropped status frame look like a missing motor
       // and caused OpenArmHW to stop after only three cycles.
       states[i].valid = fast_motors[i].get_state().valid &&
-                        (!seed_position ||
-                         (i < seeded_position_valid.size() && seeded_position_valid[i]));
+                        (!seed_position || (i < seeded_position_valid.size() &&
+                                            seeded_position_valid[i]));
       states[i].fault_code = i < fault_codes_.size() ? fault_codes_[i] : 0;
     }
     position_seeded_ = true;
@@ -203,12 +202,11 @@ class HexmovrBackend : public MotorBackend {
 
 std::unique_ptr<MotorBackend> make_hexmovr_backend(
     const std::vector<uint32_t>& arm_send_can_ids,
-    const std::vector<uint32_t>& arm_recv_can_ids,
-    uint32_t gripper_send_can_id,
+    const std::vector<uint32_t>& arm_recv_can_ids, uint32_t gripper_send_can_id,
     uint32_t gripper_recv_can_id) {
-  return std::make_unique<HexmovrBackend>(
-      arm_send_can_ids, arm_recv_can_ids, gripper_send_can_id,
-      gripper_recv_can_id);
+  return std::make_unique<HexmovrBackend>(arm_send_can_ids, arm_recv_can_ids,
+                                          gripper_send_can_id,
+                                          gripper_recv_can_id);
 }
 
 }  // namespace openarm_hardware

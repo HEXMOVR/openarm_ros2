@@ -68,7 +68,8 @@ def deep_update(base: dict, overlay: dict) -> dict:
 
 
 def load_hardware_profile(context: LaunchContext) -> dict[str, str]:
-    profile_name = context.perform_substitution(LaunchConfiguration("profile")).strip()
+    profile_name = context.perform_substitution(
+        LaunchConfiguration("profile")).strip()
     profile_values = DEFAULT_PROFILE_VALUES.copy()
     if not profile_name:
         return profile_values
@@ -159,7 +160,8 @@ def moveit_file(profile_values: dict[str, str], name: str) -> str:
 
 
 def build_robot_description(profile_values: dict[str, str]) -> str:
-    description_pkg_path = get_package_share_directory(profile_values["description_package"])
+    description_pkg_path = get_package_share_directory(
+        profile_values["description_package"])
     folder_name, file_name = resolve_arm_config(profile_values["arm_type"])
     xacro_path = os.path.join(
         description_pkg_path,
@@ -194,8 +196,10 @@ def build_robot_description(profile_values: dict[str, str]) -> str:
 
 def build_moveit_nodes(context: LaunchContext):
     profile_values = load_hardware_profile(context)
-    robot_description = {"robot_description": build_robot_description(profile_values)}
-    config_package = context.perform_substitution(LaunchConfiguration("config_package"))
+    robot_description = {
+        "robot_description": build_robot_description(profile_values)}
+    config_package = context.perform_substitution(
+        LaunchConfiguration("config_package"))
 
     robot_description_semantic = {
         "robot_description_semantic": load_file(
@@ -220,7 +224,8 @@ def build_moveit_nodes(context: LaunchContext):
         config_package, moveit_file(profile_values, "moveit_controllers")
     )
     enable_pilz_sequence = (
-        context.perform_substitution(LaunchConfiguration("enable_pilz_sequence")).lower()
+        context.perform_substitution(
+            LaunchConfiguration("enable_pilz_sequence")).lower()
         == "true"
         or profile_values.get("enable_pilz_sequence", "false").lower() == "true"
     )
@@ -228,11 +233,13 @@ def build_moveit_nodes(context: LaunchContext):
     pilz_planning = {}
     pilz_capabilities = {}
     if enable_pilz_sequence:
-        pilz_planning_file = moveit_file(profile_values, "moveit_pilz_planning")
+        pilz_planning_file = moveit_file(
+            profile_values, "moveit_pilz_planning")
         pilz_planning = load_yaml(config_package, pilz_planning_file)
         planning_pipelines.append("pilz_industrial_motion_planner")
 
-        pilz_joint_limits_file = profile_values.get("moveit_pilz_joint_limits", "")
+        pilz_joint_limits_file = profile_values.get(
+            "moveit_pilz_joint_limits", "")
         if pilz_joint_limits_file:
             deep_update(
                 robot_description_planning["robot_description_planning"],
@@ -292,7 +299,8 @@ def build_moveit_nodes(context: LaunchContext):
     planning_scene_objects = profile_values.get("planning_scene_objects", "")
     planning_scene_object_nodes = []
     if (
-        profile_values.get("launch_planning_scene_objects", "false").lower() == "true"
+        profile_values.get("launch_planning_scene_objects",
+                           "false").lower() == "true"
         and planning_scene_objects
     ):
         object_config = planning_scene_objects
@@ -304,7 +312,8 @@ def build_moveit_nodes(context: LaunchContext):
             Node(
                 package="openarm_bringup",
                 executable="openarm_apply_planning_scene.py",
-                arguments=["--config", object_config, "--delay", "5.0", "--timeout", "60.0"],
+                arguments=["--config", object_config,
+                           "--delay", "5.0", "--timeout", "60.0"],
                 output="screen",
             )
         )
@@ -392,9 +401,11 @@ def build_moveit_nodes(context: LaunchContext):
 def generate_launch_description():
     declared_arguments = [
         DeclareLaunchArgument("profile", default_value=""),
-        DeclareLaunchArgument("config_package", default_value="openarm_bringup"),
+        DeclareLaunchArgument(
+            "config_package", default_value="openarm_bringup"),
         DeclareLaunchArgument("launch_rviz", default_value="true"),
-        DeclareLaunchArgument("default_planning_pipeline", default_value="ompl"),
+        DeclareLaunchArgument("default_planning_pipeline",
+                              default_value="ompl"),
         DeclareLaunchArgument("enable_pilz_sequence", default_value="false"),
     ]
 

@@ -42,7 +42,8 @@ def make_pose(config: dict) -> Pose:
     pose.position.y = float(position[1])
     pose.position.z = float(position[2])
     qx, qy, qz, qw = quaternion_from_rpy(
-        float(orientation_rpy[0]), float(orientation_rpy[1]), float(orientation_rpy[2])
+        float(orientation_rpy[0]), float(
+            orientation_rpy[1]), float(orientation_rpy[2])
     )
     pose.orientation.x = qx
     pose.orientation.y = qy
@@ -71,7 +72,7 @@ def make_primitive(config: dict) -> SolidPrimitive:
 
 def resolve_mesh_path(path: str) -> str:
     if path.startswith("package://"):
-        package_and_path = path[len("package://") :]
+        package_and_path = path[len("package://"):]
         package_name, relative_path = package_and_path.split("/", 1)
         return os.path.join(get_package_share_directory(package_name), relative_path)
     return path
@@ -115,13 +116,15 @@ def load_ascii_stl(data: bytes, scale) -> Mesh:
     for line in text.splitlines():
         parts = line.strip().split()
         if len(parts) == 4 and parts[0].lower() == "vertex":
-            pending_vertices.append([float(parts[1]), float(parts[2]), float(parts[3])])
+            pending_vertices.append(
+                [float(parts[1]), float(parts[2]), float(parts[3])])
             if len(pending_vertices) == 3:
                 base_index = len(mesh.vertices)
                 for vertex in pending_vertices:
                     mesh.vertices.append(make_point(vertex, scale))
                 triangle = MeshTriangle()
-                triangle.vertex_indices = [base_index, base_index + 1, base_index + 2]
+                triangle.vertex_indices = [
+                    base_index, base_index + 1, base_index + 2]
                 mesh.triangles.append(triangle)
                 pending_vertices = []
     return mesh
@@ -144,7 +147,8 @@ def make_collision_object(config: dict) -> CollisionObject:
     obj.header.frame_id = str(config.get("frame_id", "world"))
     obj.operation = CollisionObject.ADD
     if str(config["type"]).lower() == "mesh":
-        scale = [float(value) for value in config.get("scale", [1.0, 1.0, 1.0])]
+        scale = [float(value)
+                 for value in config.get("scale", [1.0, 1.0, 1.0])]
         obj.meshes.append(load_stl_mesh(str(config["mesh"]), scale))
         obj.mesh_poses.append(make_pose(config))
     else:
@@ -156,7 +160,8 @@ def make_collision_object(config: dict) -> CollisionObject:
 class PlanningSceneApplier(Node):
     def __init__(self):
         super().__init__("openarm_apply_planning_scene")
-        self.client = self.create_client(ApplyPlanningScene, "/apply_planning_scene")
+        self.client = self.create_client(
+            ApplyPlanningScene, "/apply_planning_scene")
 
     def apply_once(self, objects: list[CollisionObject], timeout_sec: float) -> bool:
         if not self.client.wait_for_service(timeout_sec=timeout_sec):
@@ -187,7 +192,8 @@ class PlanningSceneApplier(Node):
             if now - last_error_time > 5.0:
                 self.get_logger().warn("Planning scene apply not ready yet; retrying.")
                 last_error_time = now
-            time.sleep(min(retry_period, max(0.1, deadline - time.monotonic())))
+            time.sleep(min(retry_period, max(
+                0.1, deadline - time.monotonic())))
         return False
 
 
@@ -223,7 +229,8 @@ def main():
                 f"Failed to apply {len(objects)} planning scene object(s)."
             )
             return 1
-        node.get_logger().info(f"Applied {len(objects)} planning scene object(s).")
+        node.get_logger().info(
+            f"Applied {len(objects)} planning scene object(s).")
     finally:
         node.destroy_node()
         rclpy.shutdown()

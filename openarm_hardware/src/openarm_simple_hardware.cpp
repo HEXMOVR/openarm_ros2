@@ -89,8 +89,7 @@ double equivalent_inside_limit(double value, const JointLimit& limit) {
 }
 
 template <size_t N>
-bool parse_double_list(const std::string& text,
-                      std::array<double, N>& values) {
+bool parse_double_list(const std::string& text, std::array<double, N>& values) {
   std::stringstream stream(text);
   std::string token;
   size_t index = 0;
@@ -227,7 +226,8 @@ bool OpenArmHW::parse_config(const hardware_interface::HardwareInfo& info) {
   auto parse_double_parameter = [&](const char* name, double default_value,
                                     bool& valid) {
     auto parameter = info.hardware_parameters.find(name);
-    if (parameter == info.hardware_parameters.end() || parameter->second.empty()) {
+    if (parameter == info.hardware_parameters.end() ||
+        parameter->second.empty()) {
       return default_value;
     }
     try {
@@ -246,16 +246,16 @@ bool OpenArmHW::parse_config(const hardware_interface::HardwareInfo& info) {
       "gravity_compensation_scale", 0.0, gravity_parameters_valid);
   gravity_compensation_torque_limit_ = parse_double_parameter(
       "gravity_compensation_torque_limit_nm", 0.0, gravity_parameters_valid);
-  gravity_acceleration_ = parse_double_parameter(
-      "gravity_acceleration", 9.81, gravity_parameters_valid);
-  gravity_payload_mass_ = parse_double_parameter(
-      "gravity_payload_mass_kg", 0.0, gravity_parameters_valid);
-  gravity_payload_x_ = parse_double_parameter(
-      "gravity_payload_com_x", 0.0, gravity_parameters_valid);
-  gravity_payload_y_ = parse_double_parameter(
-      "gravity_payload_com_y", 0.0, gravity_parameters_valid);
-  gravity_payload_z_ = parse_double_parameter(
-      "gravity_payload_com_z", 0.0, gravity_parameters_valid);
+  gravity_acceleration_ = parse_double_parameter("gravity_acceleration", 9.81,
+                                                 gravity_parameters_valid);
+  gravity_payload_mass_ = parse_double_parameter("gravity_payload_mass_kg", 0.0,
+                                                 gravity_parameters_valid);
+  gravity_payload_x_ = parse_double_parameter("gravity_payload_com_x", 0.0,
+                                              gravity_parameters_valid);
+  gravity_payload_y_ = parse_double_parameter("gravity_payload_com_y", 0.0,
+                                              gravity_parameters_valid);
+  gravity_payload_z_ = parse_double_parameter("gravity_payload_com_z", 0.0,
+                                              gravity_parameters_valid);
   gravity_joint_scales_.fill(1.0);
   gravity_joint_limits_.fill(gravity_compensation_torque_limit_);
   it = info.hardware_parameters.find("gravity_compensation_joint_scales");
@@ -288,13 +288,15 @@ bool OpenArmHW::parse_config(const hardware_interface::HardwareInfo& info) {
   gravity_model_file_ =
       it != info.hardware_parameters.end() ? it->second : std::string();
   it = info.hardware_parameters.find("gravity_base_link");
-  gravity_base_link_ = it != info.hardware_parameters.end() && !it->second.empty()
-                           ? it->second
-                           : "openarm_" + arm_prefix_ + "base_link";
+  gravity_base_link_ =
+      it != info.hardware_parameters.end() && !it->second.empty()
+          ? it->second
+          : "openarm_" + arm_prefix_ + "base_link";
   it = info.hardware_parameters.find("gravity_tip_link");
-  gravity_tip_link_ = it != info.hardware_parameters.end() && !it->second.empty()
-                          ? it->second
-                          : "openarm_" + arm_prefix_ + "ee_base_link";
+  gravity_tip_link_ =
+      it != info.hardware_parameters.end() && !it->second.empty()
+          ? it->second
+          : "openarm_" + arm_prefix_ + "ee_base_link";
   if (!gravity_parameters_valid) {
     RCLCPP_ERROR(rclcpp::get_logger("OpenArmHW"),
                  "Invalid gravity compensation numeric parameter");
@@ -310,8 +312,7 @@ bool OpenArmHW::parse_config(const hardware_interface::HardwareInfo& info) {
       feedback_timeout_cycles_ = static_cast<uint32_t>(std::stoul(it->second));
     } catch (const std::exception&) {
       RCLCPP_ERROR(rclcpp::get_logger("OpenArmHW"),
-                   "Invalid feedback_timeout_cycles='%s'",
-                   it->second.c_str());
+                   "Invalid feedback_timeout_cycles='%s'", it->second.c_str());
       return false;
     }
     if (feedback_timeout_cycles_ == 0) {
@@ -386,13 +387,14 @@ bool OpenArmHW::parse_config(const hardware_interface::HardwareInfo& info) {
     }
   }
 
-  RCLCPP_INFO(rclcpp::get_logger("OpenArmHW"),
-              "Configuration: CAN=%s, protocol=%s, arm_prefix=%s, hand=%s, "
-              "can_fd=%s, return_to_zero_on_activate=%s, enable_motor_output=%s",
-              can_interface_.c_str(), motor_protocol_name(), arm_prefix_.c_str(),
-              hand_ ? "enabled" : "disabled", can_fd_ ? "enabled" : "disabled",
-              return_to_zero_on_activate_ ? "true" : "false",
-              enable_motor_output_ ? "true" : "false");
+  RCLCPP_INFO(
+      rclcpp::get_logger("OpenArmHW"),
+      "Configuration: CAN=%s, protocol=%s, arm_prefix=%s, hand=%s, "
+      "can_fd=%s, return_to_zero_on_activate=%s, enable_motor_output=%s",
+      can_interface_.c_str(), motor_protocol_name(), arm_prefix_.c_str(),
+      hand_ ? "enabled" : "disabled", can_fd_ ? "enabled" : "disabled",
+      return_to_zero_on_activate_ ? "true" : "false",
+      enable_motor_output_ ? "true" : "false");
   RCLCPP_INFO(rclcpp::get_logger("OpenArmHW"),
               "Gravity compensation: %s, free_mode=%s, scale=%.3f, "
               "torque_limit=%.3f Nm",
@@ -444,8 +446,9 @@ bool OpenArmHW::configure_gravity_compensation() {
     return true;
   }
   if (motor_protocol_ != MotorProtocol::Hexmovr) {
-    RCLCPP_ERROR(rclcpp::get_logger("OpenArmHW"),
-                 "Gravity compensation is currently supported only for HexMovr");
+    RCLCPP_ERROR(
+        rclcpp::get_logger("OpenArmHW"),
+        "Gravity compensation is currently supported only for HexMovr");
     return false;
   }
   const bool has_joint_limits = std::all_of(
@@ -455,9 +458,9 @@ bool OpenArmHW::configure_gravity_compensation() {
       !std::isfinite(gravity_compensation_torque_limit_) ||
       gravity_compensation_scale_ <= 0.0 ||
       (!has_joint_limits && gravity_compensation_torque_limit_ <= 0.0)) {
-    RCLCPP_ERROR(
-        rclcpp::get_logger("OpenArmHW"),
-        "Enabled gravity compensation requires positive scale and torque limit");
+    RCLCPP_ERROR(rclcpp::get_logger("OpenArmHW"),
+                 "Enabled gravity compensation requires positive scale and "
+                 "torque limit");
     return false;
   }
   std::string error;
@@ -647,14 +650,13 @@ hardware_interface::CallbackReturn OpenArmHW::on_activate(
     return CallbackReturn::ERROR;
   }
   for (size_t i = 0;
-       i < ARM_DOF && i < pos_commands_.size() && i < pos_states_.size();
-       ++i) {
+       i < ARM_DOF && i < pos_commands_.size() && i < pos_states_.size(); ++i) {
     pos_commands_[i] = pos_states_[i];
     vel_commands_[i] = 0.0;
     tau_commands_[i] = 0.0;
   }
-  if (hand_ && joint_names_.size() > ARM_DOF && pos_commands_.size() > ARM_DOF &&
-      pos_states_.size() > ARM_DOF) {
+  if (hand_ && joint_names_.size() > ARM_DOF &&
+      pos_commands_.size() > ARM_DOF && pos_states_.size() > ARM_DOF) {
     pos_commands_[ARM_DOF] = pos_states_[ARM_DOF];
     vel_commands_[ARM_DOF] = 0.0;
     tau_commands_[ARM_DOF] = 0.0;
@@ -716,11 +718,10 @@ hardware_interface::return_type OpenArmHW::read(
 
     if (driver_fault) {
       if (!feedback_fault_latched_) {
-        RCLCPP_ERROR(
-            rclcpp::get_logger("OpenArmHW"),
-            "HexMovr driver fault detected (fault_code=0x%02x); "
-            "stopping motor output.",
-            first_fault_code);
+        RCLCPP_ERROR(rclcpp::get_logger("OpenArmHW"),
+                     "HexMovr driver fault detected (fault_code=0x%02x); "
+                     "stopping motor output.",
+                     first_fault_code);
         motor_backend_->deactivate(*openarm_);  // sends protocol 0xCF
         feedback_fault_latched_ = true;
       }
@@ -735,12 +736,10 @@ hardware_interface::return_type OpenArmHW::read(
                 ? " (first missing motor index " +
                       std::to_string(first_invalid) + ")"
                 : "";
-        RCLCPP_ERROR(
-            rclcpp::get_logger("OpenArmHW"),
-            "HexMovr feedback timeout after %u consecutive cycles%s; "
-            "stopping motor output.",
-            missed_feedback_cycles_,
-            feedback_detail.c_str());
+        RCLCPP_ERROR(rclcpp::get_logger("OpenArmHW"),
+                     "HexMovr feedback timeout after %u consecutive cycles%s; "
+                     "stopping motor output.",
+                     missed_feedback_cycles_, feedback_detail.c_str());
         motor_backend_->deactivate(*openarm_);  // sends protocol 0xCF
         feedback_fault_latched_ = true;
         return hardware_interface::return_type::ERROR;
@@ -765,8 +764,8 @@ hardware_interface::return_type OpenArmHW::read(
     if (motor_protocol_ == MotorProtocol::Hexmovr) {
       const double raw_position =
           hexmovr_raw_arm_position_valid_[i]
-              ? nearest_equivalent_to_reference(
-                    motor_states[i].position, hexmovr_raw_arm_positions_[i])
+              ? nearest_equivalent_to_reference(motor_states[i].position,
+                                                hexmovr_raw_arm_positions_[i])
               : motor_states[i].position;
       hexmovr_raw_arm_positions_[i] = raw_position;
       hexmovr_raw_arm_position_valid_[i] = true;
@@ -787,13 +786,12 @@ hardware_interface::return_type OpenArmHW::read(
     // from -0.785 to +5.498 rad on the first fast-state frame.  That false
     // jump is then fed back as a real MIT target and can close/rotate the
     // gripper during controller activation.
-    const double signed_candidate = motor_radians_to_joint(
-        motor_states[ARM_DOF].position);
+    const double signed_candidate =
+        motor_radians_to_joint(motor_states[ARM_DOF].position);
     double continuous_candidate =
-        gripper_state_valid_
-            ? nearest_equivalent_to_reference(signed_candidate,
-                                              gripper_raw_state_)
-            : signed_candidate;
+        gripper_state_valid_ ? nearest_equivalent_to_reference(
+                                   signed_candidate, gripper_raw_state_)
+                             : signed_candidate;
     if (ee_type_ == "pinch_gripper") {
       // Normalize the first multi-turn sample into the model's valid branch.
       // The bimanual V2 model mirrors the left gripper, so its valid branch is
@@ -803,8 +801,7 @@ hardware_interface::return_type OpenArmHW::read(
       continuous_candidate = nearest_equivalent_to_reference(
           continuous_candidate, model_branch_center);
     }
-    const double raw_candidate =
-        gripper_unwrap_raw_joint(continuous_candidate);
+    const double raw_candidate = gripper_unwrap_raw_joint(continuous_candidate);
     gripper_raw_state_ = raw_candidate;
     pos_states_[ARM_DOF] = gripper_raw_state_;
     gripper_state_valid_ = true;
@@ -861,11 +858,10 @@ hardware_interface::return_type OpenArmHW::write(
         motor_protocol_ == MotorProtocol::Hexmovr
             ? arm_joint_to_motor_position(i, pos_commands_[i])
             : pos_commands_[i];
-    const double hold_position =
-        motor_protocol_ == MotorProtocol::Hexmovr &&
-                hexmovr_raw_arm_position_valid_[i]
-            ? hexmovr_raw_arm_positions_[i]
-            : pos_states_[i];
+    const double hold_position = motor_protocol_ == MotorProtocol::Hexmovr &&
+                                         hexmovr_raw_arm_position_valid_[i]
+                                     ? hexmovr_raw_arm_positions_[i]
+                                     : pos_states_[i];
     if (joint_output_enabled_[i]) {
       double feedforward_torque = 0.0;
       if (gravity_compensation_enabled_ && i < gravity_torques.size()) {
@@ -874,13 +870,14 @@ hardware_interface::return_type OpenArmHW::write(
         const double torque_limit = gravity_joint_limits_[i] > 0.0
                                         ? gravity_joint_limits_[i]
                                         : gravity_compensation_torque_limit_;
-        feedforward_torque = std::clamp(feedforward_torque,
-                                        -torque_limit, torque_limit);
+        feedforward_torque =
+            std::clamp(feedforward_torque, -torque_limit, torque_limit);
       }
       const double command_kp = gravity_compensation_free_mode_ ? 0.0 : kp_[i];
       const double command_kd = gravity_compensation_free_mode_ ? 0.0 : kd_[i];
       commands.push_back({command_kp, command_kd, command_position,
-                          vel_commands_[i], tau_commands_[i] + feedforward_torque});
+                          vel_commands_[i],
+                          tau_commands_[i] + feedforward_torque});
     } else {
       commands.push_back({0.0, 0.0, hold_position, 0.0, 0.0});
     }
@@ -903,7 +900,8 @@ hardware_interface::return_type OpenArmHW::write(
         // Never use zero as a pre-feedback target: for the right v2 gripper
         // zero is the closed limit.  Hold the last measured raw position until
         // the startup feedback window completes instead.
-        commands.push_back({gripper_kp_, gripper_kd_, gripper_raw_state_, 0.0, 0.0});
+        commands.push_back(
+            {gripper_kp_, gripper_kd_, gripper_raw_state_, 0.0, 0.0});
         motor_backend_->write(*openarm_, commands);
         openarm_->recv_all(1000);
         return hardware_interface::return_type::OK;
@@ -914,7 +912,7 @@ hardware_interface::return_type OpenArmHW::write(
     if (gravity_compensation_free_mode_) {
       raw_joint_command = pos_states_[ARM_DOF];
     } else if (gripper_startup_hold_active_ &&
-        std::abs(pos_commands_[ARM_DOF] - pos_states_[ARM_DOF]) < 1e-3) {
+               std::abs(pos_commands_[ARM_DOF] - pos_states_[ARM_DOF]) < 1e-3) {
       raw_joint_command = gripper_startup_raw_command_;
     } else {
       gripper_startup_hold_active_ = false;
@@ -954,11 +952,10 @@ void OpenArmHW::return_to_zero() {
       fault_code = fault_code == 0 ? motor_states[i].fault_code : fault_code;
     }
     if (!healthy || fault_code != 0) {
-      RCLCPP_ERROR(
-          rclcpp::get_logger("OpenArmHW"),
-          "Cannot return to zero: HexMovr feedback is %s%s.",
-          healthy ? "valid" : "missing",
-          fault_code != 0 ? " and a driver fault is present" : "");
+      RCLCPP_ERROR(rclcpp::get_logger("OpenArmHW"),
+                   "Cannot return to zero: HexMovr feedback is %s%s.",
+                   healthy ? "valid" : "missing",
+                   fault_code != 0 ? " and a driver fault is present" : "");
       motor_backend_->deactivate(*openarm_);  // sends protocol 0xCF
       feedback_fault_latched_ = true;
       return;
@@ -969,9 +966,10 @@ void OpenArmHW::return_to_zero() {
   std::vector<double> start_raw_pos(ARM_DOF, 0.0);
   for (size_t i = 0; i < ARM_DOF && i < motor_states.size(); ++i) {
     start_raw_pos[i] = motor_states[i].position;
-    start_pos[i] = motor_protocol_ == MotorProtocol::Hexmovr
-                       ? arm_motor_to_joint_position(i, motor_states[i].position)
-                       : motor_states[i].position;
+    start_pos[i] =
+        motor_protocol_ == MotorProtocol::Hexmovr
+            ? arm_motor_to_joint_position(i, motor_states[i].position)
+            : motor_states[i].position;
   }
 
   const int steps = 200;
@@ -995,8 +993,7 @@ void OpenArmHW::return_to_zero() {
       const double gripper_zero =
           ee_type_ == "pinch_gripper" ? 0.0 : GRIPPER_JOINT_0_POSITION;
       commands.push_back({GRIPPER_KP, GRIPPER_KD,
-                          joint_to_motor_radians(gripper_zero),
-                          0.0, 0.0});
+                          joint_to_motor_radians(gripper_zero), 0.0, 0.0});
     }
 
     motor_backend_->write(*openarm_, commands);
@@ -1042,7 +1039,8 @@ double OpenArmHW::arm_motor_to_joint_position(size_t joint_index,
   if (joint_index >= arm_joint_limits_.size()) {
     return motor_position;
   }
-  return equivalent_inside_limit(motor_position, arm_joint_limits_[joint_index]);
+  return equivalent_inside_limit(motor_position,
+                                 arm_joint_limits_[joint_index]);
 }
 
 double OpenArmHW::arm_joint_to_motor_position(size_t joint_index,
@@ -1051,8 +1049,8 @@ double OpenArmHW::arm_joint_to_motor_position(size_t joint_index,
       !hexmovr_raw_arm_position_valid_[joint_index]) {
     return joint_position;
   }
-  return nearest_equivalent_to_reference(joint_position,
-                                         hexmovr_raw_arm_positions_[joint_index]);
+  return nearest_equivalent_to_reference(
+      joint_position, hexmovr_raw_arm_positions_[joint_index]);
 }
 
 double OpenArmHW::joint_to_motor_radians(double joint_value) {
@@ -1081,8 +1079,7 @@ double OpenArmHW::gripper_unwrap_raw_joint(double signed_joint_value) const {
   }
   constexpr double kTwoPi = 6.28318530717958647692;
   const double raw_period =
-      std::abs(GRIPPER_JOINT_0_POSITION *
-               (kTwoPi / GRIPPER_MOTOR_1_RADIANS));
+      std::abs(GRIPPER_JOINT_0_POSITION * (kTwoPi / GRIPPER_MOTOR_1_RADIANS));
   const double half_period = raw_period / 2.0;
   while (signed_joint_value > half_period) {
     signed_joint_value -= raw_period;

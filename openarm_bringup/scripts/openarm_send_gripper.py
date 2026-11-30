@@ -33,7 +33,8 @@ class GripperClient(Node):
             if arm == "v10"
             else f"/{arm}_gripper_controller/follow_joint_trajectory"
         )
-        self.action_client = ActionClient(self, FollowJointTrajectory, action_name)
+        self.action_client = ActionClient(
+            self, FollowJointTrajectory, action_name)
 
     def build_goal(self, position: float, duration: float) -> FollowJointTrajectory.Goal:
         point = JointTrajectoryPoint()
@@ -50,7 +51,8 @@ class GripperClient(Node):
 
     def send_goal_and_wait(self, goal: FollowJointTrajectory.Goal) -> int:
         if not self.action_client.wait_for_server(timeout_sec=3.0):
-            raise RuntimeError("Timed out waiting for gripper trajectory action server.")
+            raise RuntimeError(
+                "Timed out waiting for gripper trajectory action server.")
 
         future = self.action_client.send_goal_async(goal)
         rclpy.spin_until_future_complete(self, future)
@@ -126,7 +128,8 @@ def main():
         goal = node.build_goal(position, args.duration)
         error_code = node.send_goal_and_wait(goal)
         if error_code != 0:
-            raise RuntimeError(f"Gripper execution failed with error_code={error_code}.")
+            raise RuntimeError(
+                f"Gripper execution failed with error_code={error_code}.")
         source = f"preset={args.preset}" if args.preset is not None else "manual"
         print(
             f"Sent gripper target: arm={args.arm} {source} position={position:.4f} duration={args.duration:.2f}s"

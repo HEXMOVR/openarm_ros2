@@ -75,7 +75,8 @@ _PROFILE_CACHE = {}
 def filter_snap_paths(value: str) -> str:
     if not value:
         return value
-    parts = [part for part in value.split(os.pathsep) if part and not part.startswith("/snap/")]
+    parts = [part for part in value.split(
+        os.pathsep) if part and not part.startswith("/snap/")]
     return os.pathsep.join(parts)
 
 
@@ -175,19 +176,26 @@ def generate_robot_description(
     base_mount_values,
 ):
     profile_values = load_hardware_profile(context, profile)
-    description_package_str = launch_value(context, description_package, "description_package", profile_values)
+    description_package_str = launch_value(
+        context, description_package, "description_package", profile_values)
     arm_type_str = launch_value(context, arm_type, "arm_type", profile_values)
-    use_fake_hardware_str = launch_value(context, use_fake_hardware, "use_fake_hardware", profile_values)
-    can_interface_str = launch_value(context, can_interface, "can_interface", profile_values)
-    motor_protocol_str = launch_value(context, motor_protocol, "motor_protocol", profile_values)
+    use_fake_hardware_str = launch_value(
+        context, use_fake_hardware, "use_fake_hardware", profile_values)
+    can_interface_str = launch_value(
+        context, can_interface, "can_interface", profile_values)
+    motor_protocol_str = launch_value(
+        context, motor_protocol, "motor_protocol", profile_values)
     hand_str = launch_value(context, hand, "hand", profile_values)
     can_fd_str = launch_value(context, can_fd, "can_fd", profile_values)
     return_to_zero_on_activate_str = launch_value(
         context, return_to_zero_on_activate, "return_to_zero_on_activate", profile_values
     )
-    enable_motor_output_str = launch_value(context, enable_motor_output, "enable_motor_output", profile_values)
-    robot_preset_str = launch_value(context, robot_preset, "robot_preset", profile_values)
-    arm_prefix_str = launch_value(context, arm_prefix, "arm_prefix", profile_values)
+    enable_motor_output_str = launch_value(
+        context, enable_motor_output, "enable_motor_output", profile_values)
+    robot_preset_str = launch_value(
+        context, robot_preset, "robot_preset", profile_values)
+    arm_prefix_str = launch_value(
+        context, arm_prefix, "arm_prefix", profile_values)
     kp_value_strs = [
         launch_value(context, value, f"kp{i}", profile_values)
         for i, value in enumerate(kp_values, start=1)
@@ -204,8 +212,10 @@ def generate_robot_description(
         launch_value(context, value, f"joint{i}_recv_can_id", profile_values)
         for i, value in enumerate(joint_recv_can_ids, start=1)
     ]
-    gripper_send_can_id_str = launch_value(context, gripper_send_can_id, "gripper_send_can_id", profile_values)
-    gripper_recv_can_id_str = launch_value(context, gripper_recv_can_id, "gripper_recv_can_id", profile_values)
+    gripper_send_can_id_str = launch_value(
+        context, gripper_send_can_id, "gripper_send_can_id", profile_values)
+    gripper_recv_can_id_str = launch_value(
+        context, gripper_recv_can_id, "gripper_recv_can_id", profile_values)
     joint_enable_output_strs = [
         launch_value(context, value, f"joint{i}_enable_output", profile_values)
         for i, value in enumerate(joint_enable_outputs, start=1)
@@ -245,7 +255,8 @@ def generate_robot_description(
                 "single_arm_with_body", profile_values
             ),
             "single_arm_with_body_and_right_arm": launch_value(
-                context, LaunchConfiguration("single_arm_with_body_and_right_arm"),
+                context, LaunchConfiguration(
+                    "single_arm_with_body_and_right_arm"),
                 "single_arm_with_body_and_right_arm", profile_values
             ),
         })
@@ -267,7 +278,8 @@ def generate_robot_description(
         )
     ]
     base_xyz = [float(base_x_str), float(base_y_str), float(base_z_str)]
-    base_rpy = [float(base_roll_str), float(base_pitch_str), float(base_yaw_str)]
+    base_rpy = [float(base_roll_str), float(
+        base_pitch_str), float(base_yaw_str)]
 
     if any(abs(value) > 1e-12 for value in base_xyz + base_rpy):
         base_link_names = {f"openarm_{arm_prefix_str}base_link"}
@@ -289,8 +301,10 @@ def generate_robot_description(
                 origin_node = doc.createElement("origin")
                 joint.insertBefore(origin_node, parent_nodes[0])
 
-            origin_node.setAttribute("xyz", f"{base_xyz[0]} {base_xyz[1]} {base_xyz[2]}")
-            origin_node.setAttribute("rpy", f"{base_rpy[0]} {base_rpy[1]} {base_rpy[2]}")
+            origin_node.setAttribute(
+                "xyz", f"{base_xyz[0]} {base_xyz[1]} {base_xyz[2]}")
+            origin_node.setAttribute(
+                "rpy", f"{base_rpy[0]} {base_rpy[1]} {base_rpy[2]}")
             break
 
     return doc.toprettyxml(indent="  ")
@@ -349,7 +363,8 @@ def robot_nodes_spawner(
     runtime_config_package_str = launch_value(
         context, runtime_config_package, "runtime_config_package", profile_values
     )
-    controllers_file_str = launch_value(context, controllers_file, "controllers_file", profile_values)
+    controllers_file_str = launch_value(
+        context, controllers_file, "controllers_file", profile_values)
     if not os.path.isabs(controllers_file_str):
         controllers_file_str = os.path.join(
             get_package_share_directory(runtime_config_package_str),
@@ -379,7 +394,8 @@ def robot_nodes_spawner(
 
 def controller_spawner(context: LaunchContext, robot_controller, profile):
     profile_values = load_hardware_profile(context, profile)
-    robot_controller_str = launch_value(context, robot_controller, "robot_controller", profile_values)
+    robot_controller_str = launch_value(
+        context, robot_controller, "robot_controller", profile_values)
     if robot_controller_str not in {
         "forward_position_controller",
         "joint_trajectory_controller",
@@ -397,7 +413,8 @@ def controller_spawner(context: LaunchContext, robot_controller, profile):
 
 def gripper_controller_spawner(context: LaunchContext, hand, profile):
     profile_values = load_hardware_profile(context, profile)
-    hand_str = launch_value(context, hand, "hand", profile_values).strip().lower()
+    hand_str = launch_value(context, hand, "hand",
+                            profile_values).strip().lower()
     if hand_str != "true":
         return []
 
@@ -440,7 +457,8 @@ def generate_launch_description():
         DeclareLaunchArgument(
             "robot_controller",
             default_value="joint_trajectory_controller",
-            choices=["forward_position_controller", "joint_trajectory_controller"],
+            choices=["forward_position_controller",
+                     "joint_trajectory_controller"],
             description="Robot controller to start.",
         ),
         DeclareLaunchArgument(
@@ -745,11 +763,14 @@ def generate_launch_description():
     single_arm_with_body = LaunchConfiguration("single_arm_with_body")
     kp_values = [LaunchConfiguration(f"kp{i}") for i in range(1, 8)]
     kd_values = [LaunchConfiguration(f"kd{i}") for i in range(1, 8)]
-    joint_send_can_ids = [LaunchConfiguration(f"joint{i}_send_can_id") for i in range(1, 8)]
-    joint_recv_can_ids = [LaunchConfiguration(f"joint{i}_recv_can_id") for i in range(1, 8)]
+    joint_send_can_ids = [LaunchConfiguration(
+        f"joint{i}_send_can_id") for i in range(1, 8)]
+    joint_recv_can_ids = [LaunchConfiguration(
+        f"joint{i}_recv_can_id") for i in range(1, 8)]
     gripper_send_can_id = LaunchConfiguration("gripper_send_can_id")
     gripper_recv_can_id = LaunchConfiguration("gripper_recv_can_id")
-    joint_enable_outputs = [LaunchConfiguration(f"joint{i}_enable_output") for i in range(1, 8)]
+    joint_enable_outputs = [LaunchConfiguration(
+        f"joint{i}_enable_output") for i in range(1, 8)]
     base_mount_values = [
         LaunchConfiguration("base_x"),
         LaunchConfiguration("base_y"),
@@ -819,9 +840,11 @@ def generate_launch_description():
         description_package_str = launch_value(
             context, description_package, "description_package", profile_values
         )
-        rviz_config_str = launch_value(context, rviz_config, "rviz_config", profile_values)
+        rviz_config_str = launch_value(
+            context, rviz_config, "rviz_config", profile_values)
         rviz_config_file = os.path.join(
-            get_package_share_directory(description_package_str), "rviz", rviz_config_str
+            get_package_share_directory(
+                description_package_str), "rviz", rviz_config_str
         )
         return [ExecuteProcess(
             cmd=[
@@ -853,7 +876,8 @@ def generate_launch_description():
         function=lambda context: [Node(
             package="controller_manager",
             executable="spawner",
-            arguments=["joint_state_broadcaster", "--controller-manager", "/controller_manager"],
+            arguments=["joint_state_broadcaster",
+                       "--controller-manager", "/controller_manager"],
         )]
     )
 
@@ -873,8 +897,11 @@ def generate_launch_description():
         declared_arguments + [
             robot_nodes_spawner_func,
             rviz_node,
-            TimerAction(period=launch_delay_seconds, actions=[joint_state_broadcaster_spawner]),
-            TimerAction(period=launch_delay_seconds, actions=[controller_spawner_func]),
-            TimerAction(period=launch_delay_seconds, actions=[gripper_controller_spawner_func]),
+            TimerAction(period=launch_delay_seconds, actions=[
+                        joint_state_broadcaster_spawner]),
+            TimerAction(period=launch_delay_seconds,
+                        actions=[controller_spawner_func]),
+            TimerAction(period=launch_delay_seconds, actions=[
+                        gripper_controller_spawner_func]),
         ]
     )

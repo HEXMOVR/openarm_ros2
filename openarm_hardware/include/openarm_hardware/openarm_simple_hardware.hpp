@@ -18,17 +18,16 @@
 #include <chrono>
 #include <cstdint>
 #include <memory>
+#include <openarm/can/socket/openarm.hpp>
 #include <string>
 #include <vector>
-
-#include <openarm/can/socket/openarm.hpp>
 
 #include "hardware_interface/handle.hpp"
 #include "hardware_interface/hardware_info.hpp"
 #include "hardware_interface/system_interface.hpp"
 #include "hardware_interface/types/hardware_interface_return_values.hpp"
-#include "openarm_hardware/motor_backend.hpp"
 #include "openarm_hardware/gravity_compensation.hpp"
+#include "openarm_hardware/motor_backend.hpp"
 #include "openarm_hardware/visibility_control.h"
 #include "rclcpp/macros.hpp"
 #include "rclcpp_lifecycle/state.hpp"
@@ -106,14 +105,14 @@ class OpenArmHW : public hardware_interface::SystemInterface {
   uint32_t hexmovr_gripper_recv_can_id_ = DEFAULT_HEXMOVR_GRIPPER_RECV_CAN_ID;
 
   // Gains
-  const std::vector<double> DEFAULT_DAMIAO_KP = {
-      70.0, 70.0, 70.0, 60.0, 10.0, 10.0, 10.0};
-  const std::vector<double> DEFAULT_DAMIAO_KD = {
-      2.75, 2.5, 2.0, 2.0, 0.7, 0.6, 0.5};
-  const std::vector<double> DEFAULT_HEXMOVR_KP = {
-      20.0, 20.0, 18.0, 15.0, 5.0, 5.0, 5.0};
-  const std::vector<double> DEFAULT_HEXMOVR_KD = {
-      1.0, 0.9, 0.8, 0.7, 0.3, 0.25, 0.2};
+  const std::vector<double> DEFAULT_DAMIAO_KP = {70.0, 70.0, 70.0, 60.0,
+                                                 10.0, 10.0, 10.0};
+  const std::vector<double> DEFAULT_DAMIAO_KD = {2.75, 2.5, 2.0, 2.0,
+                                                 0.7,  0.6, 0.5};
+  const std::vector<double> DEFAULT_HEXMOVR_KP = {20.0, 20.0, 18.0, 15.0,
+                                                  5.0,  5.0,  5.0};
+  const std::vector<double> DEFAULT_HEXMOVR_KD = {1.0, 0.9,  0.8, 0.7,
+                                                  0.3, 0.25, 0.2};
 
   std::vector<double> kp_ = DEFAULT_HEXMOVR_KP;
   std::vector<double> kd_ = DEFAULT_HEXMOVR_KD;

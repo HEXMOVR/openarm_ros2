@@ -34,7 +34,8 @@ class PoseCaptureNode(Node):
         if self.arm_mode in ("left", "right"):
             arm_label = self.arm_mode
             arm_prefix = f"{self.arm_mode}_"
-            arm_joint_names = [f"openarm_{arm_prefix}_joint{i}" for i in range(1, 8)]
+            arm_joint_names = [
+                f"openarm_{arm_prefix}_joint{i}" for i in range(1, 8)]
             gripper_joint_name = f"openarm_{arm_prefix}_finger_joint1"
         else:
             arm_label = "v10"
@@ -44,10 +45,12 @@ class PoseCaptureNode(Node):
         name_to_position = {
             name: pos for name, pos in zip(joint_state.name, joint_state.position)
         }
-        missing = [name for name in arm_joint_names if name not in name_to_position]
+        missing = [
+            name for name in arm_joint_names if name not in name_to_position]
         if missing:
             raise RuntimeError(
-                "Missing expected joints in /joint_states: " + ", ".join(missing)
+                "Missing expected joints in /joint_states: " +
+                ", ".join(missing)
             )
 
         pose = {
