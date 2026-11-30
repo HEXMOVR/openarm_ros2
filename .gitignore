@@ -17,6 +17,7 @@ build/
 /文档资料大全/
 /.开发备份/
 /.开发实验_ker共享CAN/
+/.开发记录_ker共享CAN/
 
 # Local archives and recorded motion data; publish only curated examples.
 /openarm_can.zip
@@ -26,3 +27,6 @@ build/
 /openarm/build/
 /openarm/install/
 /openarm/log/
+
+
+/.docker/
