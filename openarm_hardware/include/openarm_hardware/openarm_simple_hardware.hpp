@@ -28,6 +28,7 @@
 #include "hardware_interface/system_interface.hpp"
 #include "hardware_interface/types/hardware_interface_return_values.hpp"
 #include "openarm_hardware/motor_backend.hpp"
+#include "openarm_hardware/gravity_compensation.hpp"
 #include "openarm_hardware/visibility_control.h"
 #include "rclcpp/macros.hpp"
 #include "rclcpp_lifecycle/state.hpp"
@@ -77,14 +78,20 @@ class OpenArmHW : public hardware_interface::SystemInterface {
   hardware_interface::return_type write(
       const rclcpp::Time& time, const rclcpp::Duration& period) override;
 
+  struct JointLimit {
+    double lower;
+    double upper;
+  };
+
+  // V10 default configuration
+  static constexpr size_t ARM_DOF = 7;
+
  private:
   enum class MotorProtocol {
     Damiao,
     Hexmovr,
   };
 
-  // V10 default configuration
-  static constexpr size_t ARM_DOF = 7;
   static constexpr bool ENABLE_GRIPPER = true;
 
   const std::vector<uint32_t> DEFAULT_HEXMOVR_SEND_CAN_IDS = {
@@ -137,6 +144,26 @@ class OpenArmHW : public hardware_interface::SystemInterface {
   bool can_fd_;
   bool return_to_zero_on_activate_ = false;
   bool enable_motor_output_ = false;
+  bool gravity_compensation_enabled_ = false;
+  bool gravity_compensation_free_mode_ = false;
+  double gravity_compensation_scale_ = 0.0;
+  double gravity_compensation_torque_limit_ = 0.0;
+  double gravity_acceleration_ = 9.81;
+  double gravity_payload_mass_ = 0.0;
+  double gravity_payload_x_ = 0.0;
+  double gravity_payload_y_ = 0.0;
+  double gravity_payload_z_ = 0.0;
+  std::array<double, ARM_DOF> gravity_joint_scales_{};
+  std::array<double, ARM_DOF> gravity_joint_limits_{};
+  std::string gravity_model_file_;
+  std::string gravity_base_link_;
+  std::string gravity_tip_link_;
+  GravityCompensator gravity_compensator_;
+  // Number of consecutive HexMovr read cycles allowed without a complete,
+  // fresh response from every configured motor.
+  uint32_t feedback_timeout_cycles_ = 3;
+  uint32_t missed_feedback_cycles_ = 0;
+  bool feedback_fault_latched_ = false;
   bool commands_initialized_ = false;
 
   // OpenArm instance
@@ -154,6 +181,10 @@ class OpenArmHW : public hardware_interface::SystemInterface {
   std::vector<double> vel_states_;
   std::vector<double> tau_states_;
 
+  std::array<JointLimit, ARM_DOF> arm_joint_limits_;
+  std::array<double, ARM_DOF> hexmovr_raw_arm_positions_;
+  std::array<bool, ARM_DOF> hexmovr_raw_arm_position_valid_;
+
   static constexpr std::array<double, ARM_DOF> ZERO_POSITION = {
       0.0,  // joint1
       0.0,  // joint2
@@ -167,8 +198,14 @@ class OpenArmHW : public hardware_interface::SystemInterface {
   // Helper methods
   void return_to_zero();
   bool parse_config(const hardware_interface::HardwareInfo& info);
+  bool configure_gravity_compensation();
   void generate_joint_names();
+  void configure_arm_joint_limits();
   const char* motor_protocol_name() const;
+  double arm_motor_to_joint_position(size_t joint_index,
+                                     double motor_position) const;
+  double arm_joint_to_motor_position(size_t joint_index,
+                                     double joint_position) const;
 
   // Gripper mapping functions
   double joint_to_motor_radians(double joint_value);

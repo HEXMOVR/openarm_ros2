@@ -26,6 +26,8 @@ struct MotorStateSample {
   double position = 0.0;
   double velocity = 0.0;
   double effort = 0.0;
+  bool valid = false;
+  uint8_t fault_code = 0;
 };
 
 struct MotorCommandSample {

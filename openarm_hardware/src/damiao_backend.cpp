@@ -66,6 +66,7 @@ class DamiaoBackend : public MotorBackend {
       states[i].position = arm_motors[i].get_position();
       states[i].velocity = arm_motors[i].get_velocity();
       states[i].effort = arm_motors[i].get_torque();
+      states[i].valid = true;
     }
 
     if (hand && states.size() > kArmDof) {
@@ -74,6 +75,7 @@ class DamiaoBackend : public MotorBackend {
         states[kArmDof].position = gripper_motors[0].get_position();
         states[kArmDof].velocity = 0.0;
         states[kArmDof].effort = 0.0;
+        states[kArmDof].valid = true;
       }
     }
   }

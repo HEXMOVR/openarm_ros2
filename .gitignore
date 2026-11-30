@@ -4,6 +4,19 @@
 .开发记录文档/
 __pycache__/
 openarm_description/
-openarm_can/
 log/
 install/
+build/
+
+# Local/private packages and documents; keep them out of the public repository.
+/openarm_batch_test_ros2/
+/openarm_description
+/openarm_can/
+/openarm_hexmovr_dev/
+/openarm_motion_tools/
+/文档资料大全/
+/\.开发备份/
+
+# Local archives and recorded motion data; publish only curated examples.
+/openarm_can.zip
+/panacke_afford*.yaml

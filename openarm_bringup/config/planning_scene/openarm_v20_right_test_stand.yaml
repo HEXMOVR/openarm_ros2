@@ -1,0 +1,12 @@
+objects:
+  - id: openarm_v20_body_collision_for_right_arm_test
+    type: mesh
+    frame_id: world
+    mesh: package://openarm_description/assets/robot/openarm_v2.0/meshes/body/collision/body_link0_symp.stl
+    scale: [0.001, 0.001, 0.001]
+    pose:
+      # The single-right-arm preset places openarm_right_base_link at world.
+      # In the official v2 body, right_arm_mount_point is [0, -0.031, 0.698]
+      # in body_link0, so place the body at the inverse transform.
+      position: [0.0, 0.031, -0.698]
+      orientation_rpy: [0.0, 0.0, 0.0]

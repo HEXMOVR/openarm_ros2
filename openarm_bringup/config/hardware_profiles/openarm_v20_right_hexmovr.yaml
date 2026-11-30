@@ -20,9 +20,14 @@ launch_arguments:
   moveit_joint_limits: config/moveit/openarm_v20_right_single_joint_limits.yaml
   moveit_kinematics: config/moveit/openarm_v20_right_single_kinematics.yaml
   moveit_ompl_planning: config/moveit/openarm_v20_right_single_ompl_planning.yaml
+  moveit_pilz_planning: config/moveit/pilz_industrial_motion_planner_planning.yaml
+  moveit_pilz_joint_limits: config/moveit/openarm_v20_right_single_pilz_joint_limits.yaml
+  moveit_pilz_cartesian_limits: config/moveit/openarm_v20_right_single_pilz_cartesian_limits.yaml
   moveit_controllers: config/moveit/openarm_v20_right_single_moveit_controllers.yaml
   rviz_config_package: openarm_bimanual_moveit_config
   rviz_config: config/openarm_v2.0/moveit.rviz
+  launch_planning_scene_objects: true
+  planning_scene_objects: config/planning_scene/openarm_v20_right_test_stand.yaml
 
   joint1_send_can_id: 0x01
   joint1_recv_can_id: 0x01
