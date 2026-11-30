@@ -26,9 +26,15 @@ DEFAULT_PROFILE_VALUES = {
     "moveit_joint_limits": "",
     "moveit_kinematics": "",
     "moveit_ompl_planning": "",
+    "moveit_pilz_planning": "",
+    "moveit_pilz_joint_limits": "",
+    "moveit_pilz_cartesian_limits": "",
     "moveit_controllers": "",
     "rviz_config_package": "openarm_bimanual_moveit_config",
     "rviz_config": "config/openarm_v1.0/moveit.rviz",
+    "planning_scene_objects": "",
+    "launch_planning_scene_objects": "false",
+    "enable_pilz_sequence": "false",
 }
 
 
@@ -52,8 +58,18 @@ def load_yaml(package_name: str, relative_path: str):
         return yaml.safe_load(handle)
 
 
+def deep_update(base: dict, overlay: dict) -> dict:
+    for key, value in overlay.items():
+        if isinstance(value, dict) and isinstance(base.get(key), dict):
+            deep_update(base[key], value)
+        else:
+            base[key] = value
+    return base
+
+
 def load_hardware_profile(context: LaunchContext) -> dict[str, str]:
-    profile_name = context.perform_substitution(LaunchConfiguration("profile")).strip()
+    profile_name = context.perform_substitution(
+        LaunchConfiguration("profile")).strip()
     profile_values = DEFAULT_PROFILE_VALUES.copy()
     if not profile_name:
         return profile_values
@@ -130,6 +146,9 @@ def default_moveit_files(profile_values: dict[str, str]) -> dict[str, str]:
         "moveit_joint_limits": f"config/{config_dir}/joint_limits.yaml",
         "moveit_kinematics": f"config/{config_dir}/kinematics.yaml",
         "moveit_ompl_planning": f"config/{config_dir}/ompl_planning.yaml",
+        "moveit_pilz_planning": "config/moveit/pilz_industrial_motion_planner_planning.yaml",
+        "moveit_pilz_joint_limits": "",
+        "moveit_pilz_cartesian_limits": f"config/{config_dir}/pilz_cartesian_limits.yaml",
         "moveit_controllers": f"config/{config_dir}/moveit_controllers.yaml",
     }
 
@@ -141,7 +160,8 @@ def moveit_file(profile_values: dict[str, str], name: str) -> str:
 
 
 def build_robot_description(profile_values: dict[str, str]) -> str:
-    description_pkg_path = get_package_share_directory(profile_values["description_package"])
+    description_pkg_path = get_package_share_directory(
+        profile_values["description_package"])
     folder_name, file_name = resolve_arm_config(profile_values["arm_type"])
     xacro_path = os.path.join(
         description_pkg_path,
@@ -176,8 +196,10 @@ def build_robot_description(profile_values: dict[str, str]) -> str:
 
 def build_moveit_nodes(context: LaunchContext):
     profile_values = load_hardware_profile(context)
-    robot_description = {"robot_description": build_robot_description(profile_values)}
-    config_package = context.perform_substitution(LaunchConfiguration("config_package"))
+    robot_description = {
+        "robot_description": build_robot_description(profile_values)}
+    config_package = context.perform_substitution(
+        LaunchConfiguration("config_package"))
 
     robot_description_semantic = {
         "robot_description_semantic": load_file(
@@ -201,12 +223,59 @@ def build_moveit_nodes(context: LaunchContext):
     moveit_controllers = load_yaml(
         config_package, moveit_file(profile_values, "moveit_controllers")
     )
+    enable_pilz_sequence = (
+        context.perform_substitution(
+            LaunchConfiguration("enable_pilz_sequence")).lower()
+        == "true"
+        or profile_values.get("enable_pilz_sequence", "false").lower() == "true"
+    )
+    planning_pipelines = ["ompl"]
+    pilz_planning = {}
+    pilz_capabilities = {}
+    if enable_pilz_sequence:
+        pilz_planning_file = moveit_file(
+            profile_values, "moveit_pilz_planning")
+        pilz_planning = load_yaml(config_package, pilz_planning_file)
+        planning_pipelines.append("pilz_industrial_motion_planner")
+
+        pilz_joint_limits_file = profile_values.get(
+            "moveit_pilz_joint_limits", "")
+        if pilz_joint_limits_file:
+            deep_update(
+                robot_description_planning["robot_description_planning"],
+                load_yaml(config_package, pilz_joint_limits_file),
+            )
+
+        pilz_cartesian_limits_file = moveit_file(
+            profile_values, "moveit_pilz_cartesian_limits"
+        )
+        if pilz_cartesian_limits_file:
+            deep_update(
+                robot_description_planning["robot_description_planning"],
+                load_yaml(config_package, pilz_cartesian_limits_file)
+            )
+
+        pilz_capabilities = {
+            "capabilities": (
+                "pilz_industrial_motion_planner/MoveGroupSequenceAction "
+                "pilz_industrial_motion_planner/MoveGroupSequenceService"
+            )
+        }
+    default_planning_pipeline = context.perform_substitution(
+        LaunchConfiguration("default_planning_pipeline")
+    )
     planning_pipeline = {
-        "planning_pipelines": ["ompl"],
-        "default_planning_pipeline": "ompl",
+        "planning_pipelines": planning_pipelines,
+        "default_planning_pipeline": default_planning_pipeline,
     }
     trajectory_execution = {
         "trajectory_execution.allowed_start_tolerance": 0.02,
+    }
+    planning_scene_monitor = {
+        "publish_planning_scene": True,
+        "publish_geometry_updates": True,
+        "publish_state_updates": True,
+        "publish_transforms_updates": True,
     }
 
     common_params = [
@@ -215,15 +284,39 @@ def build_moveit_nodes(context: LaunchContext):
         robot_description_kinematics,
         robot_description_planning,
         ompl_planning,
+        pilz_planning,
         moveit_controllers,
         planning_pipeline,
+        pilz_capabilities,
         trajectory_execution,
+        planning_scene_monitor,
     ]
 
     rviz_config = os.path.join(
         get_package_share_directory(profile_values["rviz_config_package"]),
         profile_values["rviz_config"],
     )
+    planning_scene_objects = profile_values.get("planning_scene_objects", "")
+    planning_scene_object_nodes = []
+    if (
+        profile_values.get("launch_planning_scene_objects",
+                           "false").lower() == "true"
+        and planning_scene_objects
+    ):
+        object_config = planning_scene_objects
+        if not os.path.isabs(object_config):
+            object_config = os.path.join(
+                get_package_share_directory("openarm_bringup"), object_config
+            )
+        planning_scene_object_nodes.append(
+            Node(
+                package="openarm_bringup",
+                executable="openarm_apply_planning_scene.py",
+                arguments=["--config", object_config,
+                           "--delay", "5.0", "--timeout", "60.0"],
+                output="screen",
+            )
+        )
 
     rviz_runtime_dir = os.environ.get(
         "XDG_RUNTIME_DIR", "/tmp/runtime-" + os.environ.get("USER", "user")
@@ -302,14 +395,18 @@ def build_moveit_nodes(context: LaunchContext):
             ),
             condition=IfCondition(LaunchConfiguration("launch_rviz")),
         ),
-    ]
+    ] + planning_scene_object_nodes
 
 
 def generate_launch_description():
     declared_arguments = [
         DeclareLaunchArgument("profile", default_value=""),
-        DeclareLaunchArgument("config_package", default_value="openarm_bringup"),
+        DeclareLaunchArgument(
+            "config_package", default_value="openarm_bringup"),
         DeclareLaunchArgument("launch_rviz", default_value="true"),
+        DeclareLaunchArgument("default_planning_pipeline",
+                              default_value="ompl"),
+        DeclareLaunchArgument("enable_pilz_sequence", default_value="false"),
     ]
 
     return LaunchDescription(declared_arguments + [OpaqueFunction(function=build_moveit_nodes)])

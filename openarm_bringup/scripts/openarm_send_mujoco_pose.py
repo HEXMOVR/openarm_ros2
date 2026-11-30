@@ -30,7 +30,8 @@ def extract_positions(payload):
             return payload["joint_positions"]
     if isinstance(payload, list):
         return payload
-    raise RuntimeError("Input must be a list of 7 positions or a dict with 'positions'/'qpos'.")
+    raise RuntimeError(
+        "Input must be a list of 7 positions or a dict with 'positions'/'qpos'.")
 
 
 class MujocoPoseClient(Node):
@@ -44,7 +45,8 @@ class MujocoPoseClient(Node):
 
     def build_goal(self, positions, duration: float, wrap: bool) -> FollowJointTrajectory.Goal:
         if len(positions) != 7:
-            raise RuntimeError(f"Expected 7 joint positions, got {len(positions)}.")
+            raise RuntimeError(
+                f"Expected 7 joint positions, got {len(positions)}.")
 
         point = JointTrajectoryPoint()
         if wrap:
@@ -63,7 +65,8 @@ class MujocoPoseClient(Node):
 
     def send_goal_and_wait(self, goal: FollowJointTrajectory.Goal) -> int:
         if not self.action_client.wait_for_server(timeout_sec=3.0):
-            raise RuntimeError("Timed out waiting for joint trajectory action server.")
+            raise RuntimeError(
+                "Timed out waiting for joint trajectory action server.")
 
         future = self.action_client.send_goal_async(goal)
         rclpy.spin_until_future_complete(self, future)
@@ -125,10 +128,12 @@ def load_positions(args):
     try:
         payload = json.loads(pose_path.read_text())
     except Exception as exc:
-        raise RuntimeError(f"Failed to read JSON '{pose_path}': {exc}") from exc
+        raise RuntimeError(
+            f"Failed to read JSON '{pose_path}': {exc}") from exc
     positions = extract_positions(payload)
     if len(positions) != 7:
-        raise RuntimeError(f"File '{pose_path}' does not contain exactly 7 positions.")
+        raise RuntimeError(
+            f"File '{pose_path}' does not contain exactly 7 positions.")
     return positions
 
 
@@ -140,7 +145,8 @@ def main():
         print(f"Error: {exc}", file=sys.stderr)
         return 1
 
-    resolved = [wrap_to_pi(x) for x in positions] if not args.no_wrap else [float(x) for x in positions]
+    resolved = [wrap_to_pi(x) for x in positions] if not args.no_wrap else [
+        float(x) for x in positions]
 
     if args.dry_run:
         print(
@@ -161,7 +167,8 @@ def main():
         goal = node.build_goal(positions, args.duration, wrap=not args.no_wrap)
         error_code = node.send_goal_and_wait(goal)
         if error_code != 0:
-            raise RuntimeError(f"Trajectory execution failed with error_code={error_code}.")
+            raise RuntimeError(
+                f"Trajectory execution failed with error_code={error_code}.")
         print(
             f"Sent MuJoCo pose: duration={args.duration:.2f}s positions="
             + " ".join(f"{x:.6f}" for x in resolved)

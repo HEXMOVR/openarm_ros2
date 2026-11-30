@@ -17,8 +17,10 @@ class DescriptionPublisher(Node):
             reliability=ReliabilityPolicy.RELIABLE,
             durability=DurabilityPolicy.TRANSIENT_LOCAL,
         )
-        self.robot_pub = self.create_publisher(String, "robot_description", qos)
-        self.semantic_pub = self.create_publisher(String, "robot_description_semantic", qos)
+        self.robot_pub = self.create_publisher(
+            String, "robot_description", qos)
+        self.semantic_pub = self.create_publisher(
+            String, "robot_description_semantic", qos)
 
         self.robot_msg = String(data=robot_description)
         self.semantic_msg = String(data=robot_description_semantic)

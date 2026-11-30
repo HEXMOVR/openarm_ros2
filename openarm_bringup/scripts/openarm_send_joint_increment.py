@@ -56,11 +56,14 @@ class JointIncrementClient(Node):
             f"openarm_{self.arm_prefix}_joint{i}" for i in range(1, 8)
         ]
 
-        name_to_position = {name: pos for name, pos in zip(joint_state.name, joint_state.position)}
-        missing = [name for name in desired_joint_names if name not in name_to_position]
+        name_to_position = {name: pos for name, pos in zip(
+            joint_state.name, joint_state.position)}
+        missing = [
+            name for name in desired_joint_names if name not in name_to_position]
         if missing:
             raise RuntimeError(
-                "Missing expected joints in /joint_states: " + ", ".join(missing)
+                "Missing expected joints in /joint_states: " +
+                ", ".join(missing)
             )
 
         positions = [name_to_position[name] for name in desired_joint_names]
@@ -153,10 +156,12 @@ def parse_args():
 
     if args.move:
         if args.joint is not None or args.delta is not None:
-            parser.error("Use either --move ... or the legacy --joint/--delta pair, not both.")
+            parser.error(
+                "Use either --move ... or the legacy --joint/--delta pair, not both.")
     else:
         if args.joint is None or args.delta is None:
-            parser.error("Provide either --move JOINT:DELTA (repeatable) or both --joint and --delta.")
+            parser.error(
+                "Provide either --move JOINT:DELTA (repeatable) or both --joint and --delta.")
 
     return args
 
@@ -176,7 +181,8 @@ def parse_increments(args) -> dict[int, float]:
                 ) from exc
 
             if joint_index < 1 or joint_index > 7:
-                raise ValueError(f"Joint index out of range in --move '{move}'. Expected 1..7.")
+                raise ValueError(
+                    f"Joint index out of range in --move '{move}'. Expected 1..7.")
 
             increments[joint_index] = increments.get(joint_index, 0.0) + delta
     else:
@@ -233,8 +239,10 @@ def main():
 
         error_code = node.send_goal_and_wait(goal)
         if error_code != 0:
-            raise RuntimeError(f"Trajectory execution failed with error_code={error_code}.")
-        print(f"Sent increment: arm={args.arm} {move_summary} duration={args.duration:.2f}s")
+            raise RuntimeError(
+                f"Trajectory execution failed with error_code={error_code}.")
+        print(
+            f"Sent increment: arm={args.arm} {move_summary} duration={args.duration:.2f}s")
     except Exception as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1

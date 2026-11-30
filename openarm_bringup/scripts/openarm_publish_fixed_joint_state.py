@@ -35,7 +35,8 @@ def main():
     if len(positions) == 1:
         positions *= len(args.joint_name)
     if len(positions) != len(args.joint_name):
-        parser.error("--position must be specified once or once for each --joint-name")
+        parser.error(
+            "--position must be specified once or once for each --joint-name")
 
     rclpy.init(args=None)
     node = FixedJointStatePublisher(args.joint_name, positions, args.rate)

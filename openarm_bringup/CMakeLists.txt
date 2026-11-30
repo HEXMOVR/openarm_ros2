@@ -49,6 +49,8 @@ install(PROGRAMS
   scripts/openarm_send_mujoco_pose.py
   scripts/openarm_publish_description.py
   scripts/openarm_publish_fixed_joint_state.py
+  scripts/openarm_apply_planning_scene.py
+  scripts/openarm_plan_pilz_sequence_example.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

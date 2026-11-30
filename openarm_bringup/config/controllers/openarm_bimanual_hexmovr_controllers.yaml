@@ -120,6 +120,10 @@ left_gripper_controller:
       - position
 
     interpolation_method: "splines"
+    # On activation, seed the controller from the measured gripper state.
+    # The URDF initial value is zero, which is the closed limit of the V2
+    # pinch gripper and must not be sent to a manually open gripper.
+    set_last_command_interface_value_as_state_on_activation: false
     constraints:
       stopped_velocity_tolerance: 0.0
       goal_time: 0.0
@@ -200,6 +204,8 @@ right_gripper_controller:
       - position
 
     interpolation_method: "splines"
+    # Use feedback rather than the stale command-interface value at startup.
+    set_last_command_interface_value_as_state_on_activation: false
     constraints:
       stopped_velocity_tolerance: 0.0
       goal_time: 0.0

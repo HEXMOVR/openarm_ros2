@@ -1,0 +1,10 @@
+# Cartesian limits for the Pilz Industrial Motion Planner.
+#
+# These values are intentionally conservative for the OpenArm v2.0 right-arm
+# HexMovr test profile. Per-request velocity and acceleration scaling can still
+# reduce them further.
+cartesian_limits:
+  max_trans_vel: 0.25
+  max_trans_acc: 0.5
+  max_trans_dec: -0.5
+  max_rot_vel: 0.5

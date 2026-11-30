@@ -1,0 +1,17 @@
+# V2 bimanual gravity-compensation launch profile.
+# SocketCAN interface names are supplied by launch arguments; this file records
+# the gravity-tuning defaults used by this package.
+profile_name: openarm_v20_bimanual_hexmovr_gravity
+arm_type: openarm_v2.0
+motor_protocol: hexmovr
+can_fd: false
+hand: true
+gravity_compensation:
+  enabled: true
+  free_mode: false
+  left_scale: 0.40
+  right_scale: 0.45
+  joint_scales: [1.5, 1.5, 1.1, 1.3, 1.3, 0.75, 0.8]
+  torque_limit_nm: 1.0
+  payload_mass_kg: 0.239699
+  payload_com_xyz: [-0.01408, 0.0, -0.09348]

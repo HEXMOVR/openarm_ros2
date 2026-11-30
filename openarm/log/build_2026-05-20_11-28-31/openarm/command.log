@@ -1,6 +1,0 @@
-Invoking command in '/home/hexmovr02/openarm_ros2/openarm/build/openarm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/openarm/install/openarm
-Invoked command in '/home/hexmovr02/openarm_ros2/openarm/build/openarm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hexmovr02/openarm_ros2/openarm -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hexmovr02/openarm_ros2/openarm/install/openarm
-Invoking command in '/home/hexmovr02/openarm_ros2/openarm/build/openarm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/openarm/build/openarm -- -j32 -l32
-Invoked command in '/home/hexmovr02/openarm_ros2/openarm/build/openarm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hexmovr02/openarm_ros2/openarm/build/openarm -- -j32 -l32
-Invoking command in '/home/hexmovr02/openarm_ros2/openarm/build/openarm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/openarm/build/openarm
-Invoked command in '/home/hexmovr02/openarm_ros2/openarm/build/openarm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hexmovr02/openarm_ros2/openarm/build/openarm

@@ -7,7 +7,8 @@ from launch_ros.substitutions import FindPackageShare
 
 def generate_launch_description():
     moveit_launch = PathJoinSubstitution(
-        [FindPackageShare("openarm_bringup"), "launch", "openarm_moveit.launch.py"]
+        [FindPackageShare("openarm_bringup"), "launch",
+         "openarm_moveit.launch.py"]
     )
 
     return LaunchDescription(

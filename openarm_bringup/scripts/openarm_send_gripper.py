@@ -11,9 +11,12 @@ from trajectory_msgs.msg import JointTrajectoryPoint
 
 
 GRIPPER_PRESETS = {
-    "open": 1.0,
-    "mid": 1.7,
-    "close": 2.3,
+    # v2 pinch-gripper joint conventions: left is positive, right is
+    # negative; zero is the closed reference position.
+    "left": {"open": 0.785398, "mid": 0.392699, "close": 0.0},
+    "right": {"open": -0.785398, "mid": -0.392699, "close": 0.0},
+    # Preserve the validated v1 single-arm presets.
+    "v10": {"open": 1.0, "mid": 1.7, "close": 2.3},
 }
 
 
@@ -25,11 +28,13 @@ class GripperClient(Node):
             self.joint_name = "openarm_finger_joint1"
         else:
             self.joint_name = f"openarm_{arm}_finger_joint1"
-        self.action_client = ActionClient(
-            self,
-            FollowJointTrajectory,
-            "/gripper_controller/follow_joint_trajectory",
+        action_name = (
+            "/gripper_controller/follow_joint_trajectory"
+            if arm == "v10"
+            else f"/{arm}_gripper_controller/follow_joint_trajectory"
         )
+        self.action_client = ActionClient(
+            self, FollowJointTrajectory, action_name)
 
     def build_goal(self, position: float, duration: float) -> FollowJointTrajectory.Goal:
         point = JointTrajectoryPoint()
@@ -46,7 +51,8 @@ class GripperClient(Node):
 
     def send_goal_and_wait(self, goal: FollowJointTrajectory.Goal) -> int:
         if not self.action_client.wait_for_server(timeout_sec=3.0):
-            raise RuntimeError("Timed out waiting for gripper trajectory action server.")
+            raise RuntimeError(
+                "Timed out waiting for gripper trajectory action server.")
 
         future = self.action_client.send_goal_async(goal)
         rclpy.spin_until_future_complete(self, future)
@@ -74,8 +80,8 @@ def parse_args():
     )
     parser.add_argument(
         "--preset",
-        choices=sorted(GRIPPER_PRESETS.keys()),
-        help="Named gripper target based on the validated real-arm working range.",
+        choices=("open", "mid", "close"),
+        help="Named gripper target based on the selected arm's working range.",
     )
     parser.add_argument(
         "--position",
@@ -103,7 +109,11 @@ def parse_args():
 
 def main():
     args = parse_args()
-    position = args.position if args.position is not None else GRIPPER_PRESETS[args.preset]
+    position = (
+        args.position
+        if args.position is not None
+        else GRIPPER_PRESETS[args.arm][args.preset]
+    )
 
     if args.dry_run:
         source = f"preset={args.preset}" if args.preset is not None else "manual"
@@ -118,7 +128,8 @@ def main():
         goal = node.build_goal(position, args.duration)
         error_code = node.send_goal_and_wait(goal)
         if error_code != 0:
-            raise RuntimeError(f"Gripper execution failed with error_code={error_code}.")
+            raise RuntimeError(
+                f"Gripper execution failed with error_code={error_code}.")
         source = f"preset={args.preset}" if args.preset is not None else "manual"
         print(
             f"Sent gripper target: arm={args.arm} {source} position={position:.4f} duration={args.duration:.2f}s"
